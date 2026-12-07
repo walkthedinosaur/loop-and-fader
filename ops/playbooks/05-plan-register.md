@@ -8,7 +8,7 @@ Christmas and search "how do I set it up" from 25 Dec, then New Year "learn to D
 
 | # | Item | Owner | Due | Status |
 |---|---|---|---|---|
-| L-00 | One setup chat (Dylan pastes ops/team/SETUP-CHAT.md into a new Claude chat with GitHub): repo created and pushed, Pages on, the 3 team tasks created, Portfolio manager covers Loop & Fader | DYLAN | Wed 9 Dec 2026 | OPEN |
+| L-00 | One setup chat (Dylan pastes ops/team/SETUP-CHAT.md into a new Claude chat with GitHub): repo created and pushed, Pages on, the 3 team tasks created, Portfolio manager covers Loop & Fader | DYLAN | Wed 9 Dec 2026 | DONE 7 Dec 2026 – repo walkthedinosaur/loop-and-fader pushed, Pages on main /docs, tasks "Loop & Fader – Content producer", "Loop & Fader – Operator", "Loop & Fader – Weekly review" created, Portfolio manager covers Loop & Fader |
 | L-01 | Name + domain: approve "Loop & Fader" (or pick Cue & Crate) and buy loopandfader.co.uk on his Cloudflare account (DNS only – never proxied). Spend: yearly .co.uk fee, price not verified | DYLAN | Fri 11 Dec 2026 | OPEN |
 | L-02 | Domain bought → DNS for GitHub Pages (4 A records + www CNAME; give Dylan the exact records if he must enter them), custom domain set, HTTPS enforced, site returns 200 | OPERATOR | first run after L-01 | OPEN |
 | L-03 | Amazon: create tracking ID loopandfader-21 on the shared Associates account and add loopandfader.co.uk to the account's website list (account setting → Dylan's yes; can be done by Claude in Chrome on his Mac in one chat) | DYLAN | before launch (Mon 21 Dec) | OPEN |
