@@ -1,0 +1,48 @@
+# Loop & Fader – content plan (keyword map and order)
+
+Set up 7 Dec 2026. CONTENT works top to bottom, 2 guides a run, and ticks each line with the date and slug.
+Search volumes are NOT verified – order is by buying intent and timing, not data. The weekly review re-orders this
+file once Search Console shows real queries. Model names and prices below come from pages read on 7 Dec 2026
+(MusicRadar beginner controllers, updated 13 May 2026; We Are Crossfader beginner equipment, updated Mar 2026) –
+re-check each on the manufacturer's site before writing (e.g. Pioneer DJ products now appear under AlphaTheta).
+
+Pillars (also future Pinterest boards): DJ gear · Learn to DJ · Home studio · Make music (production/arrangement).
+
+## Wave 1 – launch, by Sat 19 Dec 2026 (people unwrapping kit on 25 Dec, New Year learners)
+1. How to set up the DDJ-FLX4 (laptop and phone; rekordbox and Serato; first 10 minutes) – UK beginner guide
+2. Best beginner DJ controllers UK – the budget ladder (about £80 → £350), what you gain at each step
+3. Your first DJ mix, step by step (tempo, beatmatching vs sync, EQ, phrasing basics)
+4. rekordbox vs Serato vs djay vs VirtualDJ for beginners – free tiers, paid costs, which controllers they work with
+5. Where to get music to DJ with legally in the UK (download stores, streaming integrations and their limits, promos)
+6. How to set up the Hercules DJControl Inpulse 300/500 (or the most-gifted Hercules model in 2026 – check)
+7. Do I need DJ headphones? What matters on a budget (closed-back, swivel, cable, comfort)
+8. Speakers for a bedroom DJ or producer setup – monitors vs computer speakers vs PA, neighbours and volume
+
+## Wave 2 – buying ladders (from Wed 23 Dec)
+9. From bedroom to club: the DJ gear ladder (controller → standalone all-in-one → club players and mixer) and when to step up
+10. DJ controller vs all-in-one vs turntables – which first?
+11. Learning on club gear: what UK clubs typically have in the booth, and how to practise for it (sourced, no claims about named venues unless their own page says so)
+12. How to set up the Numark Mixtrack (current model – check) – UK beginner guide
+13. Best laptop for DJing on a budget – minimum specs from software makers' published requirements
+
+## Wave 3 – home studio (from early January)
+14. Home studio for beginners under £500 – the minimum kit list
+15. Audio interfaces for beginners – what the numbers mean, 2-in/2-out is enough to start
+16. Studio monitors vs headphones in a small UK room or flat
+17. Free and cheap DAWs (GarageBand, Cakewalk/free tiers, bundled "Lite/Intro" versions) and choosing a paid one
+18. MIDI keyboards for beginners – 25 vs 49 keys, pads, bundled software
+19. Quieter home studio: reducing noise to neighbours and room echo without drilling (renting-friendly)
+20. Microphones for home vocals and podcasts – dynamic vs condenser for untreated rooms
+
+## Wave 4 – make better music (January–February)
+21. Song arrangement for electronic music – intro, build, drop, breakdown; 8/16/32-bar phrases
+22. How to finish tracks – getting past the 8-bar loop
+23. Chords for producers who can't play – scales, simple progressions, MIDI tricks
+24. Gain staging and avoiding clipping – a beginner's checklist
+25. Phrasing for DJs – mixing in and out at the right moment
+26. Hearing: safe listening levels for DJs and producers (recognised hearing-health sources; "see a GP or audiologist")
+
+## Always-on rules
+- Each guide links to 2–3 related guides (build.py adds a related block; add in-text links too).
+- Every gear guide shows a 3-step budget table: Starter / Step-up / Serious, with dated UK prices.
+- "You don't need this yet" advice is a feature – it builds trust and still links the right first purchase.
