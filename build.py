@@ -30,6 +30,7 @@ BRAND = "Loop &amp; Fader"          # HTML-escaped
 BRAND_PLAIN = "Loop & Fader"
 TAGLINE = "Plain-English gear and how-to guides for new DJs and producers"
 DOMAIN = "loopandfader.co.uk"
+DOMAIN_LIVE = False  # True only once loopandfader.co.uk is bought and DNS is set (register L-02); writes docs/CNAME
 INSTAGRAM = ""   # set when an account exists (not planned before launch)
 PINTEREST = ""   # set when the account exists (register L-08)
 GOATCOUNTER = ""  # set when Dylan adds the site to GoatCounter (register L-04)
@@ -407,7 +408,8 @@ def main():
         item["out"].parent.mkdir(parents=True, exist_ok=True)
         item["out"].write_text(page(item, inner))
 
-    (OUT / "CNAME").write_text(DOMAIN + "\n")
+    if DOMAIN_LIVE:  # a CNAME file makes GitHub Pages use the custom domain; off until L-02
+        (OUT / "CNAME").write_text(DOMAIN + "\n")
     (OUT / ".nojekyll").write_text("")
     (OUT / "robots.txt").write_text(
         "User-agent: *\nAllow: /\nDisallow: /social/\n\n"
