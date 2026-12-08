@@ -13,8 +13,8 @@ Set up 7 Dec 2026 by the portfolio manager, copying Saddle & Sundry's architectu
   given a controller for Christmas or a birthday, bedroom producers in small UK homes, parents buying a first setup.
 - Not covered: celebrity/scene news, piracy or cracked software (never), detailed medical advice (hearing: general
   guidance from recognised bodies + "see a GP or audiologist").
-- Brand: **Loop & Fader** (working name chosen 7 Dec 2026; "loop" = production, "fader" = DJing). Domain planned:
-  **loopandfader.co.uk** – NOT BOUGHT YET (register L-01). Runner-up name if Dylan prefers: Cue & Crate
+- Brand: **Loop & Fader** (working name chosen 7 Dec 2026; "loop" = production, "fader" = DJing). Domain:
+  **loopandfader.co.uk** – bought and live since 8 Dec 2026 (L-01 done)
   (cueandcrate.co.uk was free on 7 Dec). Country UK, currency £, UK English. Never use Dylan's name publicly.
 - Money: affiliate commission. **Amazon UK first** (shared Associates account, own tracking ID – L-03).
   Later, once traffic qualifies: Gear4music (Awin, 30-day cookie, commission not published – checked 7 Dec 2026),
@@ -88,7 +88,7 @@ Set up 7 Dec 2026 by the portfolio manager, copying Saddle & Sundry's architectu
   section-img src (build.py hero_src handles both forms). Still confirm the photo is free (not Unsplash+) and log it in CREDITS.md. No product photos copied from retailers or brands.
 
 ## Accounts and IDs (fill in as they go live – never guess)
-- Domain: not bought (L-01). GoatCounter: not set up (L-04). Amazon tracking ID loopandfader-21: not created (L-03).
+- Domain: loopandfader.co.uk bought 8 Dec 2026 (Cloudflare, DNS only) and live over HTTPS (L-01, L-02 done). GoatCounter: not set up (L-04). Amazon tracking ID loopandfader-21: not created (L-03).
 - Pinterest: @loopandfader business account (8 Dec 2026), boards DJ Gear for Beginners, Learn to DJ, Home Studio Setup,
   Music Production Tips; domain not claimed yet. Instagram: @loopandfader (Business profile, 8 Dec 2026). Facebook:
   Page "Loop & Fader" (8 Dec 2026). All three connected to a free Buffer account (3 channels, 10 queued posts each).
