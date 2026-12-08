@@ -88,8 +88,10 @@ Set up 7 Dec 2026 by the portfolio manager, copying Saddle & Sundry's architectu
 
 ## Accounts and IDs (fill in as they go live – never guess)
 - Domain: not bought (L-01). GoatCounter: not set up (L-04). Amazon tracking ID loopandfader-21: not created (L-03).
-- Pinterest: none yet (L-08). Instagram/TikTok/YouTube: none – not planned before the weekly review shows Google and
-  Pinterest working.
+- Pinterest: @loopandfader business account (8 Dec 2026), boards DJ Gear for Beginners, Learn to DJ, Home Studio Setup,
+  Music Production Tips; domain not claimed yet. Instagram: @loopandfader (Business profile, 8 Dec 2026). Facebook:
+  Page "Loop & Fader" (8 Dec 2026). All three connected to a free Buffer account (3 channels, 10 queued posts each).
+  TikTok/YouTube: none.
 - Never use The Rented Nest's, Saddle & Sundry's or Ledgerly's Pinterest, Tailwind, Instagram or Awin accounts for
   Loop & Fader (the Amazon Associates account is shared on purpose, with its own tracking ID).
 
