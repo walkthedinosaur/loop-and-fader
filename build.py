@@ -25,12 +25,12 @@ ROOT = Path(__file__).parent
 CONTENT = ROOT / "content"
 OUT = ROOT / "docs"
 # ---- Brand config (edit here only) ----
-SITE = "https://loopandfader.co.uk"   # working name/domain chosen 7 Dec 2026 – domain not bought yet (register L-01)
+SITE = "https://loopandfader.co.uk"   # domain bought 8 Dec 2026 (Cloudflare Registrar)
 BRAND = "Loop &amp; Fader"          # HTML-escaped
 BRAND_PLAIN = "Loop & Fader"
 TAGLINE = "Plain-English gear and how-to guides for new DJs and producers"
 DOMAIN = "loopandfader.co.uk"
-DOMAIN_LIVE = False  # True only once loopandfader.co.uk is bought and DNS is set (register L-02); writes docs/CNAME
+DOMAIN_LIVE = True  # loopandfader.co.uk bought 8 Dec 2026 (Cloudflare), DNS set; writes docs/CNAME (L-02)
 INSTAGRAM = ""   # set when an account exists (not planned before launch)
 PINTEREST = ""   # set when the account exists (register L-08)
 GOATCOUNTER = ""  # set when Dylan adds the site to GoatCounter (register L-04)
