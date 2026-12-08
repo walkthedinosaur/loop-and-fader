@@ -1,4 +1,4 @@
-# Scheduled task: "Loop & Fader – Social producer" (DRAFT – created once Dylan's accounts + Buffer are connected)
+# Scheduled task: "Loop & Fader – Social producer" (created 8 Dec 2026 – trig_01Rp1GbeTwXu8V9R2KR16tk9; the live prompt is in the task)
 Schedule: CRON_TZ=Europe/London 37 15 * * 2,6   (Tue and Sat 15:37 – avoids Fri and Tue mornings). Connector: Buffer.
 
 ## Prompt
