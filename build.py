@@ -71,6 +71,13 @@ def awin_link(m, slug="site"):
             f'data-goatcounter-click="awin-{mid}-{slug}">{label} →</a>')
 
 
+def hero_src(h, absolute=False):
+    """hero may be a file in static/photos/ or a full https URL (Unsplash hotlink – cloud runs can't download images)."""
+    if h.startswith("http"):
+        return h
+    return f"{SITE if absolute else ''}/photos/{h}"
+
+
 def parse(path):
     slug = "home" if path.stem == "index" and path.parent == CONTENT else path.stem
     raw = SHORTCODE.sub(lambda m: amazon_link(m, slug), path.read_text())
@@ -81,7 +88,7 @@ def parse(path):
     for line in head.strip().splitlines():
         key, _, val = line.partition(":")
         meta[key.strip()] = val.strip()
-    if meta.get("hero") and "." not in meta["hero"]:
+    if meta.get("hero") and "." not in meta["hero"] and not meta["hero"].startswith("http"):
         meta["hero"] += ".jpg"
     meta["body"] = body
     rel = path.relative_to(CONTENT).with_suffix(".html")
@@ -119,7 +126,7 @@ def page(meta, inner):
 <meta property="og:type" content="{'article' if meta.get('kind') == 'guide' else 'website'}">
 <meta property="og:url" content="{SITE}{meta['url']}">
 <meta property="og:site_name" content="{BRAND}">
-{f'<meta property="og:image" content="{SITE}/photos/{meta["hero"]}">' if meta.get("hero") else f'<meta property="og:image" content="{SITE}/profile-picture.png">'}
+{f'<meta property="og:image" content="{hero_src(meta["hero"], True)}">' if meta.get("hero") else f'<meta property="og:image" content="{SITE}/profile-picture.png">'}
 {jsonld(meta)}
 <link rel="icon" href="/logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -175,7 +182,7 @@ def jsonld(meta):
             "@context": "https://schema.org", "@type": "Article",
             "headline": meta["title"], "description": meta.get("description", ""),
             "datePublished": meta.get("date", ""), "dateModified": meta.get("updated", meta.get("date", "")),
-            "image": [f"{SITE}/photos/{meta['hero']}"] if meta.get("hero") else [],
+            "image": [hero_src(meta['hero'], True)] if meta.get("hero") else [],
             "author": org, "publisher": org,
             "mainEntityOfPage": SITE + meta["url"],
         }, {
@@ -201,7 +208,7 @@ def related_block(g, guides):
     rest = [o for o in others if group_of(o["url"]) != mine]
     pick = (same + rest)[:3]
     def thumb(o):
-        return (f'<img src="/photos/{o["hero"]}" alt="" loading="lazy" width="600" height="400">'
+        return (f'<img src="{hero_src(o["hero"])}" alt="" loading="lazy" width="600" height="400">'
                 if o.get("hero") else '<span class="rel-swatch"></span>')
     items = "\n".join(f'<li><a href="{o["url"]}">{thumb(o)}<span class="rel-text"><span class="rel-title">{html.escape(o["title"])}</span> <span class="rel-desc">{html.escape(o["description"])}</span></span></a></li>' for o in pick)
     follow = (f'<p class="follow">New guides every week – follow us on {SOCIAL_LINKS}.</p>' if SOCIAL_LINKS else "")
@@ -263,7 +270,7 @@ def visual_blocks(body):
 
 
 def render_guide(g, guides=()):
-    hero = (f'<img class="hero" src="/photos/{g["hero"]}" alt="{html.escape(g.get("hero_alt", g["title"]))}" width="1200" height="800" loading="eager">'
+    hero = (f'<img class="hero" src="{hero_src(g["hero"])}" alt="{html.escape(g.get("hero_alt", g["title"]))}" width="1200" height="800" loading="eager">'
             if g.get("hero") else "")
     return f"""<article class="guide{' has-hero' if hero else ''}"><div class="guide-wrap">
 <header class="guide-head"><div class="guide-intro">
@@ -324,7 +331,7 @@ def render_home(home, guides):
         for l in order[:7])
     cards = "\n".join(
         f"""<a class="card" href="{g['url']}" data-label="{html.escape(g.get('label', 'Guide'))}" style="--c:{label_colour(g.get('label', 'Guide'), order)[0]};--t:{label_colour(g.get('label', 'Guide'), order)[1]}">
-  <div class="swatch {g.get('card', 'sw-sage')}"{f' style="background:url(/photos/{g["hero"]}) center/cover"' if g.get("hero") else ""}><span>{html.escape(g.get('label', 'Guide'))}</span></div>
+  <div class="swatch {g.get('card', 'sw-sage')}"{f' style="background:url({hero_src(g["hero"])}) center/cover"' if g.get("hero") else ""}><span>{html.escape(g.get('label', 'Guide'))}</span></div>
   <div class="body"><h3>{html.escape(g['title'])}</h3><p>{html.escape(g['description'])}</p><span class="go">Read the guide →</span></div>
 </a>"""
         for g in guides

@@ -80,7 +80,11 @@ Set up 7 Dec 2026 by the portfolio manager, copying Saddle & Sundry's architectu
   unlicensed music; explain legal music sources.
 - Photos: Unsplash free licence only (never Unsplash+). Method: find the photo page via WebSearch, WebFetch it,
   confirm "free to use under the Unsplash License", download images.unsplash.com/photo-…?fm=jpg&q=75&w=1200&auto=format&fit=crop
-  to static/photos/<id>.jpg and log it in static/photos/CREDITS.md. No product photos copied from retailers or brands.
+  to static/photos/<id>.jpg and log it in static/photos/CREDITS.md.
+  **8 Dec 2026: images.unsplash.com is blocked from cloud runs AND from Dylan's Mac VM**, so guides now hotlink
+  the Unsplash CDN (allowed by the Unsplash licence): use the full URL
+  https://images.unsplash.com/photo-<id>?fm=jpg&amp;q=75&amp;w=1200&amp;auto=format&amp;fit=crop as the `hero` value and as
+  section-img src (build.py hero_src handles both forms). Still confirm the photo is free (not Unsplash+) and log it in CREDITS.md. No product photos copied from retailers or brands.
 
 ## Accounts and IDs (fill in as they go live – never guess)
 - Domain: not bought (L-01). GoatCounter: not set up (L-04). Amazon tracking ID loopandfader-21: not created (L-03).

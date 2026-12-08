@@ -9,10 +9,10 @@ re-check each on the manufacturer's site before writing (e.g. Pioneer DJ product
 Pillars (also future Pinterest boards): DJ gear · Learn to DJ · Home studio · Make music (production/arrangement).
 
 ## Wave 1 – launch, by Sat 19 Dec 2026 (people unwrapping kit on 25 Dec, New Year learners)
-1. How to set up the DDJ-FLX4 (laptop and phone; rekordbox and Serato; first 10 minutes) – UK beginner guide
+1. [x] 8 Dec 2026 how-to-set-up-ddj-flx4 – How to set up the DDJ-FLX4 (laptop and phone; rekordbox and Serato; first 10 minutes) – UK beginner guide
 2. Best beginner DJ controllers UK – the budget ladder (about £80 → £350), what you gain at each step
-3. Your first DJ mix, step by step (tempo, beatmatching vs sync, EQ, phrasing basics)
-4. rekordbox vs Serato vs djay vs VirtualDJ for beginners – free tiers, paid costs, which controllers they work with
+3. [x] 8 Dec 2026 your-first-dj-mix – Your first DJ mix, step by step (tempo, beatmatching vs sync, EQ, phrasing basics)
+4. [x] 8 Dec 2026 rekordbox-vs-serato-vs-djay-vs-virtualdj – rekordbox vs Serato vs djay vs VirtualDJ for beginners – free tiers, paid costs, which controllers they work with
 5. Where to get music to DJ with legally in the UK (download stores, streaming integrations and their limits, promos)
 6. How to set up the Hercules DJControl Inpulse 300/500 (or the most-gifted Hercules model in 2026 – check)
 7. Do I need DJ headphones? What matters on a budget (closed-back, swivel, cable, comfort)
