@@ -14,3 +14,4 @@ One entry per content run: date, guides published (slug), photos added, links ch
 - Cross-link added from your-first-dj-mix to the legal-music guide. Brand check OK. Pushed. IndexNow failed: api.indexnow.org blocked by the cloud proxy (403) – Operator to ping the 3 URLs from a run that can reach it. L-05: 5 of 8.
 
 - 9 Dec 2026: Traktor Play / Traktor Pro 4 added to the DJ software comparison at Dylan's request (UK store prices £44 / £129, both on sale at half price when checked; free Play with DDJ-FLX2/FLX4). Slug kept so shared links keep working; title now includes Traktor. Traktor photo moved to the Traktor section.
+- 9 Dec 2026: Traktor MX2 (£295–£299, Traktor Pro 4 included) and the older Kontrol S2 MK3 (hard to buy new) added to best-beginner-dj-controllers-uk at Dylan's request. Headings switched to Manrope (Dylan found Space Grotesk clunky).
