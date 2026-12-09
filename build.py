@@ -50,7 +50,7 @@ DISCLOSURE = (
 AMAZON_TAG = "loopandfader-21"  # created 9 Dec 2026 on the shared Associates account (register L-03)
 SHORTCODE = re.compile(r"\{\{amazon:([^|}]+)\|([^}]+)\}\}")
 # {{awin:<advertiser id>|<destination url>|<label>}} -> Awin tracked deep link
-AWIN_PUBLISHER = "3120264"
+AWIN_PUBLISHER = "3120264"  # shared publisher account; loopandfader.co.uk is its own promotional space (9 Dec 2026)
 AWIN_SHORTCODE = re.compile(r"\{\{awin:(\d+)\|([^|}]+)\|([^}]+)\}\}")
 
 

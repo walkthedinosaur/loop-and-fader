@@ -93,8 +93,9 @@ Set up 7 Dec 2026 by the portfolio manager, copying Saddle & Sundry's architectu
   Music Production Tips; domain not claimed yet. Instagram: @loopandfader (Business profile, 8 Dec 2026). Facebook:
   Page "Loop & Fader" (8 Dec 2026). All three connected to a free Buffer account (3 channels, 10 queued posts each).
   TikTok/YouTube: none.
-- Never use The Rented Nest's, Saddle & Sundry's or Ledgerly's Pinterest, Tailwind, Instagram or Awin accounts for
-  Loop & Fader (the Amazon Associates account is shared on purpose, with its own tracking ID).
+- Never use The Rented Nest's, Saddle & Sundry's or Ledgerly's Pinterest, Tailwind or Instagram accounts for
+  Loop & Fader. Shared on purpose: the Amazon Associates account (own tracking ID loopandfader-21) and the Awin
+  publisher account 3120264 (Dylan chose 9 Dec 2026; loopandfader.co.uk added as its own promotional space).
 
 ## Approvals – what needs Dylan (batched once a week in weekly-*.md, never drip-fed)
 Spending money (domain, any plan or tool), accepting terms (joining an affiliate programme or network), creating
