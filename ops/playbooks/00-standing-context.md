@@ -17,7 +17,8 @@ Set up 7 Dec 2026 by the portfolio manager, copying Saddle & Sundry's architectu
   **loopandfader.co.uk** – bought and live since 8 Dec 2026 (L-01 done)
   (cueandcrate.co.uk was free on 7 Dec). Country UK, currency £, UK English. Never use Dylan's name publicly.
 - Money: affiliate commission. **Amazon UK first** (shared Associates account, own tracking ID – L-03).
-  Later, once traffic qualifies: Gear4music (Awin, 30-day cookie, commission not published – checked 7 Dec 2026),
+  Later, once traffic qualifies: Gear4music (Awin advertiser 1117, 30-day cookie, commission not published, 60-day pending, ~96-day average
+  payment, no brand-keyword PPC, no cashback/voucher sites; needs placement lists and proof of sales – checked 9 Dec 2026),
   Thomann (Clickfire network; 3.5% for websites, 14-day cookie, needs 500+ unique daily visits – checked 7 Dec 2026),
   other UK music retailers on Awin (check each programme page before applying). Applying = accepting terms →
   Dylan's yes, batched.
