@@ -47,7 +47,7 @@ DISCLOSURE = (
 )
 
 
-AMAZON_TAG = "loopandfader-21"  # PLANNED tracking ID on the shared Associates account – must be created before launch (register L-03); until then links earn nothing
+AMAZON_TAG = "loopandfader-21"  # created 9 Dec 2026 on the shared Associates account (register L-03)
 SHORTCODE = re.compile(r"\{\{amazon:([^|}]+)\|([^}]+)\}\}")
 # {{awin:<advertiser id>|<destination url>|<label>}} -> Awin tracked deep link
 AWIN_PUBLISHER = "3120264"
