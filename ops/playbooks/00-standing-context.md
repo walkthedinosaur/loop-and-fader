@@ -41,7 +41,7 @@ Set up 7 Dec 2026 by the portfolio manager, copying Saddle & Sundry's architectu
 
 ## Look and feel
 - "Studio look" block at the end of static/style.css: light page, graphite ink (#1d1f22), one warm amber accent
-  (#c46a12 / #e0a030) and a teal second colour (#1f6f6b); Space Grotesk headings + Inter body. No neon, no rainbow.
+  (#c46a12 / #e0a030) and a teal second colour (#1f6f6b); Manrope headings (800) + Inter body – switched from Space Grotesk 9 Dec 2026 at Dylan's request. No neon, no rainbow.
 - Pin palettes in tools/make_pins.py are still Saddle & Sundry's country colours – restyle before the first pin
   (register L-12).
 

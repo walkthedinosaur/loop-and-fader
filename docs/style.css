@@ -536,12 +536,12 @@ article h1 { font-size: clamp(30px, 5vw, 42px); }
 
 /* ===== Studio look (Loop & Fader, 7 Dec 2026) =====
    Light page, graphite ink, one warm amber accent (VU-meter amber) and a cool teal second colour.
-   Space Grotesk headings + Inter body. No neon, no rainbow strips. Overrides the inherited blocks above. */
+   Manrope headings + Inter body (Space Grotesk dropped 9 Dec 2026 – Dylan found it clunky). No neon, no rainbow strips. Overrides the inherited blocks above. */
 :root {
   --cream: #f4f4f1; --paper: #ffffff; --ink: #1d1f22; --muted: #5b6068;
   --sage: #1f6f6b; --sage-deep: #164e4b; --clay: #c46a12; --line: #dcdcd6;
   --pink: #c46a12; --sun: #e0a030; --blue: #1f6f6b; --lime: #f2d49b; --violet: #2b2f36; --navy: #1d1f22;
-  --serif: "Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --serif: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
   --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 .site-header::after { background: linear-gradient(90deg, var(--ink) 0 70%, var(--clay) 70% 85%, var(--sun) 85% 100%); height: 4px; }
@@ -557,3 +557,10 @@ body { background-image: none; background-color: var(--cream); }
 .card .go { border-bottom: 1.5px solid var(--stitch); }
 .season-in { outline: 0; }
 .tip::before { color: var(--sage-deep); }
+
+/* 9 Dec 2026: Manrope headings – tighter, cleaner hero */
+h1, h2, h3 { font-weight: 800; letter-spacing: -0.035em; }
+h2, h3 { font-weight: 700; letter-spacing: -0.025em; }
+.hero h1 { line-height: 1.06; max-width: 15ch; }
+.hero h1 .mark { color: var(--clay); background: none; }
+.brand span { font-weight: 800; letter-spacing: -0.03em; }
