@@ -12,3 +12,5 @@ One entry per content run: date, guides published (slug), photos added, links ch
 - UK prices from retailer pages opened 9 Dec (Andertons, Bax-shop, The DJ Shop, Scan, Thomann UK, Rubadub); specs from hercules.com, alphatheta.com, pioneerdj.com opened 9 Dec. DDJ-FLX6-GT dropped from the ladder: Simply Sound & Lighting lists it as discontinued (not verified with AlphaTheta).
 - Photos: 12 new Unsplash hotlinks, logged in CREDITS.md. images.unsplash.com unreachable from cloud, so image loading not verified here – Operator to eyeball in the Mac browser.
 - Cross-link added from your-first-dj-mix to the legal-music guide. Brand check OK. Pushed. IndexNow failed: api.indexnow.org blocked by the cloud proxy (403) – Operator to ping the 3 URLs from a run that can reach it. L-05: 5 of 8.
+
+- 9 Dec 2026: Traktor Play / Traktor Pro 4 added to the DJ software comparison at Dylan's request (UK store prices £44 / £129, both on sale at half price when checked; free Play with DDJ-FLX2/FLX4). Slug kept so shared links keep working; title now includes Traktor. Traktor photo moved to the Traktor section.
