@@ -88,7 +88,7 @@ Set up 7 Dec 2026 by the portfolio manager, copying Saddle & Sundry's architectu
   section-img src (build.py hero_src handles both forms). Still confirm the photo is free (not Unsplash+) and log it in CREDITS.md. No product photos copied from retailers or brands.
 
 ## Accounts and IDs (fill in as they go live – never guess)
-- Domain: loopandfader.co.uk bought 8 Dec 2026 (Cloudflare, DNS only) and live over HTTPS (L-01, L-02 done). GoatCounter: not set up (L-04). Amazon tracking ID loopandfader-21: not created (L-03).
+- Domain: loopandfader.co.uk bought 8 Dec 2026 (Cloudflare, DNS only) and live over HTTPS (L-01, L-02 done). GoatCounter: not set up (L-04). Amazon tracking ID loopandfader-21: created 9 Dec 2026, site on the website list (L-03 done).
 - Pinterest: @loopandfader business account (8 Dec 2026), boards DJ Gear for Beginners, Learn to DJ, Home Studio Setup,
   Music Production Tips; domain not claimed yet. Instagram: @loopandfader (Business profile, 8 Dec 2026). Facebook:
   Page "Loop & Fader" (8 Dec 2026). All three connected to a free Buffer account (3 channels, 10 queued posts each).
