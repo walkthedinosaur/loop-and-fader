@@ -14,8 +14,8 @@ Pillars (also future Pinterest boards): DJ gear · Learn to DJ · Home studio ·
 3. [x] 8 Dec 2026 your-first-dj-mix – Your first DJ mix, step by step (tempo, beatmatching vs sync, EQ, phrasing basics)
 4. [x] 8 Dec 2026 rekordbox-vs-serato-vs-djay-vs-virtualdj – rekordbox vs Serato vs djay vs VirtualDJ for beginners – free tiers, paid costs, which controllers they work with
 5. [x] 9 Dec 2026 where-to-get-music-to-dj-with-legally-uk (date 10 Dec) – Where to get music to DJ with legally in the UK (download stores, streaming integrations and their limits, promos)
-6. How to set up the Hercules DJControl Inpulse 300/500 (or the most-gifted Hercules model in 2026 – check)
-7. Do I need DJ headphones? What matters on a budget (closed-back, swivel, cable, comfort)
+6. [x] 12 Dec 2026 how-to-set-up-hercules-djcontrol-inpulse-300-mk2 – How to set up the Hercules DJControl Inpulse 300 MK2 (and Inpulse 500 differences) – most-gifted model not verified; 300 MK2 chosen as Hercules' current mid model
+7. [x] 12 Dec 2026 do-i-need-dj-headphones (date 13 Dec) – Do I need DJ headphones? What matters on a budget (closed-back, swivel, cable, comfort)
 8. Speakers for a bedroom DJ or producer setup – monitors vs computer speakers vs PA, neighbours and volume
 
 ## Wave 2 – buying ladders (from Wed 23 Dec)

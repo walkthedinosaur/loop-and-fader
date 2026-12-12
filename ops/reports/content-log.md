@@ -15,3 +15,11 @@ One entry per content run: date, guides published (slug), photos added, links ch
 
 - 9 Dec 2026: Traktor Play / Traktor Pro 4 added to the DJ software comparison at Dylan's request (UK store prices £44 / £129, both on sale at half price when checked; free Play with DDJ-FLX2/FLX4). Slug kept so shared links keep working; title now includes Traktor. Traktor photo moved to the Traktor section.
 - 9 Dec 2026: Traktor MX2 (£295–£299, Traktor Pro 4 included) and the older Kontrol S2 MK3 (hard to buy new) added to best-beginner-dj-controllers-uk at Dylan's request. Headings switched to Manrope (Dylan found Space Grotesk clunky).
+
+## Sat 12 Dec 2026 – scheduled content run
+- Wrote plan items 6 and 7: how-to-set-up-hercules-djcontrol-inpulse-300-mk2 (date 12 Dec; Inpulse 500 differences section, 1 Amazon shortcode) and do-i-need-dj-headphones (date 13 Dec; Starter HDJ-CUE1 / Step-up Sennheiser HD 25 / Serious HDJ-X10 budget table, 3 Amazon shortcodes, NHS hearing advice).
+- "Most-gifted Hercules model in 2026" not verified – chose the Inpulse 300 MK2 as Hercules' current mid model (in stock at UK shops).
+- One-a-day rule: build.py still doesn't hold back future-dated guides, so both went live today; the headphones guide carries date 13 Dec.
+- Specs from hercules.com (300 MK2 and 500 pages), the 300 MK2 manual, serato.com, djuced.com, pioneerdj.com, sennheiser.com; hearing advice from nhs.uk – all opened 12 Dec. UK prices from Hercules UK, Bax-shop, Andertons, Thomann UK opened 12 Dec. Conflict noted in the guide: Hercules' manual says the 300 MK2 isn't iPad/iPhone compatible, Serato's page says it works with Serato DJ for iOS in free mode.
+- Photos: 12 new Unsplash hotlinks (free licence, logged in CREDITS.md). To avoid wrong-brand controllers (9 Dec issue) the Hercules guide uses no controller photos (laptop, cables, speakers, headphones). Images can't be viewed from the cloud – Operator to eyeball both pages for visible brands.
+- Cross-links: best-beginner-dj-controllers-uk → Hercules guide; your-first-dj-mix → headphones guide. Brand check OK. L-05: 7 of 8 (item 8 speakers next run). L-12 not due (no pins planned; socials go via Buffer).
