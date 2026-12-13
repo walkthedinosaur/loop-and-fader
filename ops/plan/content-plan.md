@@ -17,12 +17,13 @@ Pillars (also future Pinterest boards): DJ gear · Learn to DJ · Home studio ·
 6. [x] 12 Dec 2026 how-to-set-up-hercules-djcontrol-inpulse-300-mk2 – How to set up the Hercules DJControl Inpulse 300 MK2 (and Inpulse 500 differences) – most-gifted model not verified; 300 MK2 chosen as Hercules' current mid model
 7. [x] 12 Dec 2026 do-i-need-dj-headphones (date 13 Dec) – Do I need DJ headphones? What matters on a budget (closed-back, swivel, cable, comfort)
 8. Speakers for a bedroom DJ or producer setup – monitors vs computer speakers vs PA, neighbours and volume
+8a. (moved up from wave 2 by the 13 Dec weekly review – judgement, no query data yet: Christmas set-up searches) How to set up the Numark Mixtrack (current model – check numark.com) – UK beginner guide. Write with item 8 on Wed 16 Dec.
 
 ## Wave 2 – buying ladders (from Wed 23 Dec)
 9. From bedroom to club: the DJ gear ladder (controller → standalone all-in-one → club players and mixer) and when to step up
 10. DJ controller vs all-in-one vs turntables – which first?
 11. Learning on club gear: what UK clubs typically have in the booth, and how to practise for it (sourced, no claims about named venues unless their own page says so)
-12. How to set up the Numark Mixtrack (current model – check) – UK beginner guide
+12. (moved to 8a on 13 Dec) Numark Mixtrack set-up
 13. Best laptop for DJing on a budget – minimum specs from software makers' published requirements
 
 ## Wave 3 – home studio (from early January)
