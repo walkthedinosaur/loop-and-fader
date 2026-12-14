@@ -399,6 +399,15 @@ def main():
     shutil.copytree(ROOT / "static", OUT, dirs_exist_ok=True)
 
     items = [parse(p) for p in sorted(CONTENT.rglob("*.html"))]
+    # L-15: hold back guides dated in the future (London date), so the one-a-day rule holds.
+    # They publish on the first build on/after their date (each Operator run rebuilds).
+    import datetime
+    from zoneinfo import ZoneInfo
+    today = datetime.datetime.now(ZoneInfo("Europe/London")).date().isoformat()
+    held = [i for i in items if i.get("kind") == "guide" and str(i.get("date", "")) > today]
+    for h in held:
+        print(f"Held back (future date {h['date']}): {h['url']}")
+    items = [i for i in items if i not in held]
     guides = sorted((i for i in items if i.get("kind") == "guide"),
                     key=lambda g: g.get("date", ""), reverse=True)
 
