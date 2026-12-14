@@ -155,6 +155,7 @@ def page(meta, inner):
     <a href="/disclosure.html">Affiliate disclosure</a>
     <a href="/editorial-policy.html">Editorial policy</a>
     <a href="/privacy.html">Privacy</a>
+    <a href="mailto:walkthedinosaur+tempokey@gmail.com">Contact</a>
     {SOCIAL_LINKS}
   </nav>
 </div></footer>
