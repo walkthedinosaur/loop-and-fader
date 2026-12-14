@@ -34,6 +34,7 @@ DOMAIN_LIVE = True  # loopandfader.co.uk bought 8 Dec 2026 (Cloudflare), DNS set
 INSTAGRAM = ""   # set when an account exists (not planned before launch)
 PINTEREST = ""   # set when the account exists (register L-08)
 GOATCOUNTER = ""  # set when Dylan adds the site to GoatCounter (register L-04)
+ADSENSE_CLIENT = ""  # e.g. "ca-pub-1234567890123456"; set when Dylan's AdSense account exists. Adds the AdSense head code to every page (Tempokey included) and writes ads.txt.
 PIN_VERIFY = ""   # Pinterest domain claim – set later
 # Pinterest RSS feeds: one feed per board (board id -> short name). Empty until the account exists.
 PIN_FEEDS = {}
@@ -443,6 +444,15 @@ def main():
         f"{urls}\n  <url><loc>{SITE}/tempokey/</loc></url>\n</urlset>\n"
     )
     pin_feeds()
+    if ADSENSE_CLIENT:
+        pub = ADSENSE_CLIENT.removeprefix("ca-")
+        tag = (f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADSENSE_CLIENT}" '
+               'crossorigin="anonymous"></script>')
+        for f in OUT.rglob("*.html"):
+            t = f.read_text()
+            if "adsbygoogle.js" not in t and "</head>" in t:
+                f.write_text(t.replace("</head>", tag + "\n</head>", 1))
+        (OUT / "ads.txt").write_text(f"google.com, {pub}, DIRECT, f08c47fec0942fa0\n")
     print(f"Built {len(items)} pages ({len(guides)} guides) into {OUT}")
     # Brand guard (S-14): old sister-site brand/accounts, neon or unreadable palettes, unknown pin/post themes.
     import subprocess, sys
