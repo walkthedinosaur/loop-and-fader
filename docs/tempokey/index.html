@@ -279,19 +279,20 @@ $('tapReset').onclick=()=>{taps=[];$('tapBpm').textContent='– BPM';$('tapInfo'
 
 // ---- Pro ----
 // Fill in ONE provider once Dylan's account exists. Until then Pro shows "coming soon".
-const PRO={stripeMonthly:'',stripeYearly:'',paddleToken:'',paddleMonthly:'',paddleYearly:''};
-const FREE_MAX=3;
+const PRO={live:false,stripeMonthly:'',stripeYearly:'',paddleToken:'live_e1a32c7b3228dbe7523a21427bf',paddleMonthly:'pri_01m9trrtggjnnyaqk0nf5ypzt9',paddleYearly:'pri_01m9trsm82svza6f8ywc08wbr8'};
+// live:true only once Paddle has approved loopandfader.co.uk; until then Pro shows prices but no checkout and free has no track limit.
+const FREE_MAX=PRO.live?3:Infinity;
 let pro=store.get('pro',null);
 const qs=new URLSearchParams(location.search);
 if(qs.get('pro')=='success'){pro={via:'stripe',id:qs.get('session_id')||'',at:Date.now()};store.set('pro',pro);history.replaceState(null,'',location.pathname+'#pro');setTimeout(()=>toast('Thanks! Pro is unlocked in this browser.'),300)}
 const gate=msg=>{const d=document.createElement('div');d.className='gate';d.innerHTML=`<div role="dialog" aria-modal="true"><h3 style="margin-bottom:8px">That's a Pro feature</h3><p>${esc(msg)}</p><div class="row"><a class="btn" href="#pro" id="gGo">See Pro</a><button class="ghost" id="gX">Not now</button></div></div>`;document.body.appendChild(d);const close=()=>d.remove();d.querySelector('#gX').onclick=close;d.querySelector('#gGo').onclick=close;d.onclick=e=>{if(e.target==d)close()}};
 function proUI(){document.querySelectorAll('.pt').forEach(e=>e.hidden=!!pro);const s=document.querySelector('.shop');if(s)s.hidden=!!pro;
- const b=$('buy');const live=PRO.stripeMonthly||PRO.paddleToken;
+ const b=$('buy');const live=PRO.live&&(PRO.stripeMonthly||PRO.paddleToken);
  if(pro){$('proTitle').textContent='You have Tempokey Pro';$('proLead').textContent='Thanks for supporting Tempokey. Every Pro feature is unlocked in this browser.';b.innerHTML='';return}
  b.innerHTML=live?'<button id="buyM">Get Pro, £3.99 a month</button><button class="ghost" id="buyY" style="background:var(--mist);color:var(--ink)">£24 a year</button>':'<span class="small" style="font-weight:600">Pro launches soon.</span> <a class="btn" href="https://www.instagram.com/loopandfader/" target="_blank" rel="noopener">Follow @loopandfader</a>';
  if(live){$('buyM').onclick=()=>buy('m');$('buyY').onclick=()=>buy('y')}}
 function buy(k){if(PRO.paddleToken&&window.Paddle){Paddle.Checkout.open({items:[{priceId:k=='m'?PRO.paddleMonthly:PRO.paddleYearly,quantity:1}],settings:{successUrl:location.origin+location.pathname+'?pro=success'}})}else{const u=k=='m'?PRO.stripeMonthly:PRO.stripeYearly;if(u)location.href=u}}
-if(PRO.paddleToken){const s=document.createElement('script');s.src='https://cdn.paddle.com/paddle/v2/paddle.js';s.onload=()=>{Paddle.Initialize({token:PRO.paddleToken,eventCallback:e=>{if(e.name=='checkout.completed'){pro={via:'paddle',id:e.data?.transaction_id||'',at:Date.now()};store.set('pro',pro);proUI();toast('Thanks! Pro is unlocked in this browser.')}}})};document.head.appendChild(s)}
+if(PRO.live&&PRO.paddleToken){const s=document.createElement('script');s.src='https://cdn.paddle.com/paddle/v2/paddle.js';s.onload=()=>{Paddle.Initialize({token:PRO.paddleToken,eventCallback:e=>{if(e.name=='checkout.completed'){pro={via:'paddle',id:e.data?.transaction_id||'',at:Date.now()};store.set('pro',pro);proUI();toast('Thanks! Pro is unlocked in this browser.')}}})};document.head.appendChild(s)}
 $('pickFolder').onclick=()=>pro?$('folder').click():gate('Pro analyses a whole folder of tracks in one go.');
 $('folder').onchange=e=>{const f=[...e.target.files].filter(f=>/^audio\//.test(f.type)||/\.(mp3|wav|flac|m4a|aac|ogg)$/i.test(f.name));if(f.length)run(f);else toast('No audio files found in that folder');e.target.value=''};
 $('dlCsv').onclick=()=>{if(!pro)return gate('Pro downloads your whole library as a CSV file you can open in a spreadsheet.');const csv='Track,Key,Code,BPM,Seconds\n'+lib.map(t=>`"${t.name.replace(/"/g,'""')}",${keyOf(t.code)},${t.code},${t.bpm},${Math.round(t.dur)}`).join('\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='tempokey-library.csv';document.body.appendChild(a);a.click();a.remove()};
