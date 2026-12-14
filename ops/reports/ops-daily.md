@@ -13,7 +13,7 @@ Newest entries at the bottom.
 - Blocked: L-04 GoatCounter (Dylan). L-06 Search Console (Weekly review records → Dylan).
 
 ## 2026-12-14 (Mon, Operator)
-- Checks: build passes (13 pages, 7 guides, brand check OK). **Last Pages deployment (b5787b6, weekly review 13 Dec) FAILED** – the "Deploy to GitHub Pages" step hit GitHub's 10-minute timeout (build and upload were fine; run 49151856244). The previous deploy (ffa0b99, 12 Dec) succeeded, so the site should still be serving the 12 Dec build; the 13 Dec internal-link changes were not live. This run's push triggers a fresh deployment (result below). Direct 200 checks of home, /links.html and guides: **not verified** – the cloud proxy refuses loopandfader.co.uk (403).
+- Checks: build passes (13 pages, 7 guides, brand check OK). **Last Pages deployment (b5787b6, weekly review 13 Dec) FAILED** – the "Deploy to GitHub Pages" step hit GitHub's 10-minute timeout (build and upload were fine; run 49151856244). The previous deploy (ffa0b99, 12 Dec) succeeded, so the site should still be serving the 12 Dec build; the 13 Dec internal-link changes were not live. This run's push (b8a19e0) redeployed successfully, so the 13 Dec changes are now live too. Direct 200 checks of home, /links.html and guides: **not verified** – the cloud proxy refuses loopandfader.co.uk (403).
 - Numbers: none – GoatCounter not set up (L-04, waiting on Dylan for the site + read-only token).
 - Growth action: L-15 (past-due today) done – build.py now holds back guides with a future `date`, so the Content producer can queue guides ahead and they publish one a day on the next build on/after their date.
 - Blocked: L-04 GoatCounter, L-06 Search Console, L-16 Buffer connector – all on Dylan (weekly-2026-12-13.md approval list).
