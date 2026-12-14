@@ -112,7 +112,7 @@ footer .wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between;
    <div><small>Tempo</small><b id="rBpm">–</b></div>
   </div>
   <div class="row"><span class="mixes" id="mixes">Analyse a track to see which keys it mixes with.</span></div>
-  <div class="row"><button class="ghost sm" id="half" disabled>Half tempo</button><button class="ghost sm" id="dbl" disabled>Double tempo</button></div>
+  <div class="row"><button class="ghost sm" id="half" disabled>Half tempo</button><button class="ghost sm" id="dbl" disabled>Double tempo</button><label for="range" class="status" style="margin-left:auto">Tempo range</label><select id="range" style="min-height:36px;padding:4px 8px;background:#2a2c30;color:#fff;border-color:#3a3d42"><option value="85">85–170 (most music)</option><option value="100">100–200 (drum and bass)</option><option value="70">70–140 (hip-hop, downtempo)</option></select></div>
   <ul class="q" id="queue"></ul>
  </div>
 </div></section>
@@ -153,7 +153,7 @@ footer .wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between;
  <h2 id="proTitle">Tempokey Pro</h2>
  <p class="lead" id="proLead">The analyser stays free. Pro is for DJs with big libraries.</p>
  <div class="plans">
-  <div class="plan"><h3>Free</h3><p><b class="price">£0</b></p><ul><li>Key, mixing code and BPM for any track</li><li>Up to 3 tracks at a time</li><li>Mixing wheel and tap tempo</li><li>Library saved in your browser</li></ul></div>
+  <div class="plan"><h3>Free</h3><p><b class="price">£0</b></p><ul><li>Key, mixing code and BPM for any track</li><li>Up to 10 tracks at a time</li><li>Mixing wheel and tap tempo</li><li>Library saved in your browser</li></ul></div>
   <div class="plan hi"><h3>Pro</h3><p><b class="price">£3.99</b> a month, or £24 a year</p><ul><li>Analyse a whole folder in one go</li><li>Set builder: puts your tracks in a mixable order by key and tempo</li><li>Download your library as a CSV file</li><li>No ads</li></ul>
    <div class="row" id="buy"></div>
    <p class="small" style="margin-top:10px">Pro is unlocked in the browser you buy it in. Cancel any time. <a href="/tempokey/terms.html">Terms and refunds</a></p></div>
@@ -180,7 +180,8 @@ for(let len=2;len<=n;len<<=1){const a=-2*Math.PI/len,wr=Math.cos(a),wi=Math.sin(
 function hann(n){const w=new Float32Array(n);for(let i=0;i<n;i++)w[i]=.5-.5*Math.cos(2*Math.PI*i/(n-1));return w}
 function mags(x,start,n,w,re,im){for(let i=0;i<n;i++){re[i]=(x[start+i]||0)*w[i];im[i]=0}fft(re,im);const m=new Float32Array(n/2);for(let i=0;i<n/2;i++)m[i]=Math.hypot(re[i],im[i]);return m}
 const NAMES=['C','C♯','D','E♭','E','F','F♯','G','A♭','A','B♭','B'];
-const MAJ=[6.35,2.23,3.48,2.33,4.38,4.09,2.52,5.19,2.39,3.66,2.29,2.88],MIN=[6.33,2.68,3.52,5.38,2.6,3.53,2.54,4.75,3.98,2.69,3.34,3.17];
+// Temperley key profiles (tested better than Krumhansl-Kessler on our test set, 14 Dec 2026)
+const MAJ=[5,2,3.5,2,4.5,4,2,4.5,2,3.5,1.5,4],MIN=[5,2,3.5,4.5,2,4,2,4.5,3.5,2,1.5,4];
 function corr(a,b){const n=a.length,ma=a.reduce((s,v)=>s+v,0)/n,mb=b.reduce((s,v)=>s+v,0)/n;let s=0,sa=0,sb=0;for(let i=0;i<n;i++){const da=a[i]-ma,db=b[i]-mb;s+=da*db;sa+=da*da;sb+=db*db}return s/Math.sqrt(sa*sb||1)}
 function wheel(pc,minor){const rel=minor?(pc+3)%12:pc;return((rel*7)%12+7)%12+1+(minor?'A':'B')}
 function detectKey(x,sr){const N=4096,H=2048,w=hann(N),re=new Float64Array(N),im=new Float64Array(N),ch=new Float64Array(12);
@@ -190,7 +191,7 @@ function detectKey(x,sr){const N=4096,H=2048,w=hann(N),re=new Float64Array(N),im
  let best={r:-2};const all=[];for(let p=0;p<12;p++)for(const minor of[0,1]){const prof=minor?MIN:MAJ;const rot=Array.from({length:12},(_,i)=>prof[(i-p+12)%12]);const r=corr(Array.from(ch),rot);all.push(r);if(r>best.r)best={r,p,minor}}
  all.sort((a,b)=>b-a);const conf=Math.max(0,Math.min(1,(all[0]-all[1])*6+ .35));
  return{name:NAMES[best.p]+(best.minor?' minor':' major'),pc:best.p,minor:!!best.minor,wheel:wheel(best.p,best.minor),conf,chroma:Array.from(ch)}}
-function detectBPM(x,sr){const N=1024,H=128,w=hann(N),re=new Float64Array(N),im=new Float64Array(N);let prev=null;const env=[];
+function detectBPM(x,sr,lo){lo=lo||85;const N=1024,H=128,w=hann(N),re=new Float64Array(N),im=new Float64Array(N);let prev=null;const env=[];
  for(let s=0;s+N<=x.length;s+=H){const m=mags(x,s,N,w,re,im);let fl=0;for(let b=1;b<N/2;b++){const v=Math.log1p(100*m[b]);if(prev){const d=v-prev[b];if(d>0)fl+=d}m[b]=v}prev=m;env.push(fl)}
  const fps=sr/H,n=env.length;if(n<fps*4)return{bpm:NaN,conf:0};
  // remove local mean
@@ -199,7 +200,7 @@ function detectBPM(x,sr){const N=1024,H=128,w=hann(N),re=new Float64Array(N),im=
  for(let L=minL;L<=maxL+1;L++){let s=0;for(let i=0;i+L<n;i++)s+=e[i]*e[i+L];ac[L]=s/(n-L)}
  let bestL=0,bestS=-1;for(let L=minL;L<=maxL;L++){const bpm=60*fps/L;const wgt=Math.exp(-.5*(Math.log2(bpm/122)/.9)**2);const s=(ac[L]+.5*(ac[2*L]||0)+.5*(ac[Math.round(L/2)]||0))*wgt;if(s>bestS){bestS=s;bestL=L}}
  const a=ac[bestL-1],b=ac[bestL],c=ac[bestL+1],d=(a-2*b+c)?.5*(a-c)/(a-2*b+c):0;let bpm=60*fps/(bestL+Math.max(-.5,Math.min(.5,d)));
- while(bpm<78)bpm*=2;while(bpm>185)bpm/=2;
+ while(bpm<lo)bpm*=2;while(bpm>=lo*2)bpm/=2;
  let mean=0;for(let L=minL;L<=maxL;L++)mean+=ac[L];mean/=maxL-minL+1;
  return{bpm:Math.round(bpm*10)/10,conf:Math.max(0,Math.min(1,(ac[bestL]/(mean||1)-1)/3))}}
 if(typeof module!=='undefined')module.exports={detectKey,detectBPM,wheel,NAMES};
@@ -219,8 +220,9 @@ const keyOf=c=>{const{n,m}=parse(c);const maj=(((n-8)%12+12)%12*7)%12;return m?N
 const col=c=>{const{n,m}=parse(c),l=n%2?0:6;return m?`hsl(177 56% ${24+l}%)`:`hsl(28 83% ${36+l}%)`};
 const compat=c=>{const{n,m}=parse(c),L=m?'A':'B',O=m?'B':'A',w=k=>((k-1+12)%12)+1;return[c,w(n-1)+L,w(n+1)+L,n+O]};
 // worker
-let worker=null;try{worker=new Worker(URL.createObjectURL(new Blob([src+'\nonmessage=e=>{const{x,sr}=e.data;postMessage({key:detectKey(x,sr),bpm:detectBPM(x,sr)})}'],{type:'text/javascript'})))}catch(e){worker=null}
-const analyse=(x,sr)=>new Promise(res=>{if(worker){worker.onmessage=e=>res(e.data);worker.onerror=()=>{worker=null;res({key:A.detectKey(x,sr),bpm:A.detectBPM(x,sr)})};worker.postMessage({x,sr})}else setTimeout(()=>res({key:A.detectKey(x,sr),bpm:A.detectBPM(x,sr)}),30)});
+let worker=null;try{worker=new Worker(URL.createObjectURL(new Blob([src+'\nonmessage=e=>{const{x,sr,lo}=e.data;postMessage({key:detectKey(x,sr),bpm:detectBPM(x,sr,lo)})}'],{type:'text/javascript'})))}catch(e){worker=null}
+const tlo=()=>+($('range')?.value||85);
+const analyse=(x,sr)=>new Promise(res=>{const lo=tlo();if(worker){worker.onmessage=e=>res(e.data);worker.onerror=()=>{worker=null;res({key:A.detectKey(x,sr),bpm:A.detectBPM(x,sr,lo)})};worker.postMessage({x,sr,lo})}else setTimeout(()=>res({key:A.detectKey(x,sr),bpm:A.detectBPM(x,sr,lo)}),30)});
 const SR=11025;let ctx=null;
 async function decode(buf){ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();const b=await ctx.decodeAudioData(buf);
  const off=new OfflineAudioContext(1,Math.ceil(b.duration*SR),SR);const s=off.createBufferSource();s.buffer=b;s.connect(off.destination);s.start();const r=await off.startRendering();return{x:r.getChannelData(0),dur:b.duration}}
@@ -255,9 +257,10 @@ $('file').onchange=e=>{const f=[...e.target.files];if(f.length)run(f);e.target.v
 ['dragleave','drop'].forEach(t=>$('drop').addEventListener(t,e=>{e.preventDefault();$('drop').classList.remove('over')}));
 $('drop').addEventListener('drop',e=>{const f=[...e.dataTransfer.files].filter(f=>/^audio\//.test(f.type)||/\.(mp3|wav|flac|m4a|aac|ogg)$/i.test(f.name));if(f.length)run(f);else toast('That does not look like an audio file')});
 const tweak=k=>{if(!cur)return;cur.bpm=Math.round(cur.bpm*k*10)/10;const t=lib.find(x=>x.id==cur.id);if(t)t.bpm=cur.bpm;save();render();show(cur)};
+{const r=$('range');r.value=String(store.get('range',85));r.onchange=()=>store.set('range',+r.value)}
 $('half').onclick=()=>tweak(.5);$('dbl').onclick=()=>tweak(2);
 // demo: synthesise a 30s loop at 124 BPM in A minor
-$('demoBtn').onclick=async()=>{const bpm=124,n=SR*30,x=new Float32Array(n),prog=[[0,3,7],[5,8,12],[7,10,14],[3,7,10]],root=9,beat=60/bpm;
+$('demoBtn').onclick=async()=>{const bpm=124,n=SR*30,x=new Float32Array(n),prog=[[0,3,7],[5,8,12],[7,10,14],[0,3,7]],root=9,beat=60/bpm;
  for(let i=0;i<n;i++){const t=i/SR,bar=Math.floor(t/(beat*4))%4;let s=0;for(const iv of prog[bar]){const f=261.63*2**((root+iv-12)/12);s+=.15*Math.sin(2*Math.PI*f*t)+.05*Math.sin(4*Math.PI*f*t)}s+=.2*Math.sin(2*Math.PI*261.63*2**((root+prog[bar][0]-24)/12)*t);const ph=t%beat;s+=Math.exp(-ph*30)*Math.sin(2*Math.PI*60*ph)*.9;x[i]=s*.6}
  $('title').textContent='Demo tone';$('status').textContent='Analysing';lastX=x;draw(x);const r=await analyse(x,SR);const t={id:'demo-'+Date.now(),name:'Demo tone (124 BPM, A minor)',code:r.key.wheel,bpm:r.bpm.bpm,dur:30};addTrack(t);show(t);$('status').textContent='Done'};
 // wheel
@@ -280,17 +283,18 @@ $('tapReset').onclick=()=>{taps=[];$('tapBpm').textContent='– BPM';$('tapInfo'
 // Fill in ONE provider once Dylan's account exists. Until then Pro shows "coming soon".
 const PRO={live:false,stripeMonthly:'',stripeYearly:'',paddleToken:'live_e1a32c7b3228dbe7523a21427bf',paddleMonthly:'pri_01m9trrtggjnnyaqk0nf5ypzt9',paddleYearly:'pri_01m9trsm82svza6f8ywc08wbr8'};
 // live:true only once Paddle has approved loopandfader.co.uk; until then Pro shows prices but no checkout and free has no track limit.
-const FREE_MAX=PRO.live?3:Infinity;
+const FREE_MAX=PRO.live?10:Infinity;
 let pro=store.get('pro',null);
 const qs=new URLSearchParams(location.search);
-if(qs.get('pro')=='success'){pro={via:'stripe',id:qs.get('session_id')||'',at:Date.now()};store.set('pro',pro);history.replaceState(null,'',location.pathname+'#pro');setTimeout(()=>toast('Thanks! Pro is unlocked in this browser.'),300)}
+if(false&&qs.get('pro')=='success'){ // URL unlock disabled: anyone could type it. Paddle unlocks via checkout.completed instead.
+pro={via:'stripe',id:qs.get('session_id')||'',at:Date.now()};store.set('pro',pro);history.replaceState(null,'',location.pathname+'#pro');setTimeout(()=>toast('Thanks! Pro is unlocked in this browser.'),300)}
 const gate=msg=>{const d=document.createElement('div');d.className='gate';d.innerHTML=`<div role="dialog" aria-modal="true"><h3 style="margin-bottom:8px">That's a Pro feature</h3><p>${esc(msg)}</p><div class="row"><a class="btn" href="#pro" id="gGo">See Pro</a><button class="ghost" id="gX">Not now</button></div></div>`;document.body.appendChild(d);const close=()=>d.remove();d.querySelector('#gX').onclick=close;d.querySelector('#gGo').onclick=close;d.onclick=e=>{if(e.target==d)close()}};
 function proUI(){document.querySelectorAll('.pt').forEach(e=>e.hidden=!!pro);const s=document.querySelector('.shop');if(s)s.hidden=!!pro;
  const b=$('buy');const live=PRO.live&&(PRO.stripeMonthly||PRO.paddleToken);
  if(pro){$('proTitle').textContent='You have Tempokey Pro';$('proLead').textContent='Thanks for supporting Tempokey. Every Pro feature is unlocked in this browser.';b.innerHTML='';return}
  b.innerHTML=live?'<button id="buyM">Get Pro, £3.99 a month</button><button class="ghost" id="buyY" style="background:var(--mist);color:var(--ink)">£24 a year</button>':'<span class="small" style="font-weight:600">Pro launches soon.</span> <a class="btn" href="https://www.instagram.com/loopandfader/" target="_blank" rel="noopener">Follow @loopandfader</a>';
  if(live){$('buyM').onclick=()=>buy('m');$('buyY').onclick=()=>buy('y')}}
-function buy(k){if(PRO.paddleToken&&window.Paddle){Paddle.Checkout.open({items:[{priceId:k=='m'?PRO.paddleMonthly:PRO.paddleYearly,quantity:1}],settings:{successUrl:location.origin+location.pathname+'?pro=success'}})}else{const u=k=='m'?PRO.stripeMonthly:PRO.stripeYearly;if(u)location.href=u}}
+function buy(k){if(PRO.paddleToken&&window.Paddle){Paddle.Checkout.open({items:[{priceId:k=='m'?PRO.paddleMonthly:PRO.paddleYearly,quantity:1}]})}else{const u=k=='m'?PRO.stripeMonthly:PRO.stripeYearly;if(u)location.href=u}}
 if(PRO.live&&PRO.paddleToken){const s=document.createElement('script');s.src='https://cdn.paddle.com/paddle/v2/paddle.js';s.onload=()=>{Paddle.Initialize({token:PRO.paddleToken,eventCallback:e=>{if(e.name=='checkout.completed'){pro={via:'paddle',id:e.data?.transaction_id||'',at:Date.now()};store.set('pro',pro);proUI();toast('Thanks! Pro is unlocked in this browser.')}}})};document.head.appendChild(s)}
 $('pickFolder').onclick=()=>pro?$('folder').click():gate('Pro analyses a whole folder of tracks in one go.');
 $('folder').onchange=e=>{const f=[...e.target.files].filter(f=>/^audio\//.test(f.type)||/\.(mp3|wav|flac|m4a|aac|ogg)$/i.test(f.name));if(f.length)run(f);else toast('No audio files found in that folder');e.target.value=''};
