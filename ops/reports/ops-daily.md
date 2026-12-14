@@ -17,3 +17,5 @@ Newest entries at the bottom.
 - Numbers: none – GoatCounter not set up (L-04, waiting on Dylan for the site + read-only token).
 - Growth action: L-15 (past-due today) done – build.py now holds back guides with a future `date`, so the Content producer can queue guides ahead and they publish one a day on the next build on/after their date.
 - Blocked: L-04 GoatCounter, L-06 Search Console, L-16 Buffer connector – all on Dylan (weekly-2026-12-13.md approval list).
+
+- 14 Dec 2026: Tempokey free key & BPM finder added at /tempokey/ (static/tempokey/index.html, built into docs). Nav link + sitemap entry in build.py. Amazon links use loopandfader-21 with Ad label. Pro section is a "coming soon" teaser only (no payments).

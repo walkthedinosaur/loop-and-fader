@@ -139,6 +139,7 @@ def page(meta, inner):
   <a class="brand" href="/">{LOGO}<span>{BRAND}</span></a>
   <nav class="nav" aria-label="Main">
     <a href="/#guides">Guides</a>
+    <a href="/tempokey/">Key &amp; BPM finder</a>
     <a href="/about.html">About</a>
     <a href="/disclosure.html">How we make money</a>
   </nav>
@@ -439,7 +440,7 @@ def main():
     (OUT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        f"{urls}\n</urlset>\n"
+        f"{urls}\n  <url><loc>{SITE}/tempokey/</loc></url>\n</urlset>\n"
     )
     pin_feeds()
     print(f"Built {len(items)} pages ({len(guides)} guides) into {OUT}")
