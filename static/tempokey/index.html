@@ -74,7 +74,7 @@ td .tag{font-size:12px;color:var(--soft);display:block}
 .tap{display:grid;place-items:center;width:min(260px,70vw);aspect-ratio:1;border-radius:50%;background:var(--co);color:#fff;font:800 22px Manrope,sans-serif;border:0;margin:0 auto;box-shadow:0 14px 0 #8f4c0c;transition:transform .05s,box-shadow .05s}
 .tap:active,.tap.hit{transform:translateY(8px);box-shadow:0 6px 0 #8f4c0c}
 .big{font:800 clamp(44px,7vw,72px)/1 Manrope,sans-serif;color:var(--co)}
-.shop{margin-top:28px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}.gears{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px;margin:12px 0}.gear{display:grid;gap:4px;padding:14px;border-radius:12px;background:var(--mist);text-decoration:none}.gear span{color:var(--co);font-weight:600;font-size:14px}.gear:hover{outline:2px solid var(--co)}.adtag{font-size:12px;border:1px solid var(--line);border-radius:6px;padding:2px 6px;color:var(--soft)}.small{font-size:13px;color:var(--soft);margin:0}
+.shop{margin-top:28px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}.gears{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px;margin:12px 0}.gear{display:grid;gap:4px;padding:14px;border-radius:12px;background:var(--mist);text-decoration:none}.gear span{color:var(--co);font-weight:600;font-size:14px}.gear:hover{outline:2px solid var(--co)}.adtag{font-size:12px;border:1px solid var(--line);border-radius:6px;padding:2px 6px;color:var(--soft)}.small{font-size:13px;color:var(--soft);margin:0}.pt{font-size:11px;font-weight:700;background:var(--amb);color:#1d1f22;border-radius:5px;padding:1px 5px;margin-left:6px}.price{font:800 28px Manrope,sans-serif}.plan.hi .small{color:#5b6068}#set ol{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 16px 16px 44px;margin:16px 0 0}#set li{padding:6px 0;border-bottom:1px solid var(--line)}#set li span{color:var(--soft);font-size:14px;display:block}.gate{position:fixed;inset:0;background:#1d1f22aa;display:grid;place-items:center;z-index:20;padding:16px}.gate div{background:var(--card);color:var(--ink);border-radius:16px;padding:24px;max-width:420px}
 .pro{background:var(--plum);color:#fff}.pro .lead{color:#d6d8dc}.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px}.plan{background:#ffffff12;border-radius:16px;padding:22px}.plan.hi{background:#fff;color:#1d1f22}.plan ul{padding-left:18px;margin:12px 0}.plan li{margin:6px 0}.plan h3{font-size:20px;margin-bottom:6px}
 .ad{border:1.5px dashed var(--line);border-radius:12px;display:grid;place-items:center;color:var(--soft);font-size:13px;min-height:90px;margin-top:28px}
 details{border-top:1px solid var(--line);padding:14px 0}summary{cursor:pointer;font-weight:600;font-size:17px;min-height:28px}
@@ -99,11 +99,11 @@ footer .wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between;
  <div>
   <h1>Find the key and BPM of any track</h1>
   <p>Drop in your music and Tempokey works out the key, its mixing wheel code and the tempo in seconds. Your files are analysed on your device and never uploaded.</p>
-  <div class="row"><button id="pick">Choose audio files</button><button class="ghost" id="demoBtn">Try a demo tone</button></div>
+  <div class="row"><button id="pick">Choose audio files</button><button class="ghost" id="pickFolder">Analyse a folder <span class="pt">Pro</span></button><button class="ghost" id="demoBtn">Try a demo tone</button></div>
   <p class="status" style="margin-top:10px">MP3, WAV, AAC, FLAC and OGG, as far as your browser supports them.</p>
  </div>
  <div class="drop" id="drop">
-  <input type="file" id="file" accept="audio/*,.mp3,.wav,.flac,.m4a,.aac,.ogg" multiple hidden>
+  <input type="file" id="file" accept="audio/*,.mp3,.wav,.flac,.m4a,.aac,.ogg" multiple hidden><input type="file" id="folder" webkitdirectory multiple hidden>
   <div class="row" style="justify-content:space-between"><h3 id="title">Drop a track here</h3><span class="status" id="status"></span></div>
   <canvas id="wave" aria-label="Waveform of the analysed track"></canvas>
   <div class="res">
@@ -131,9 +131,10 @@ footer .wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between;
 <section class="band lib lt" id="library"><div class="wrap">
  <h2>My library</h2>
  <p class="lead">Every track you analyse is saved here in this browser. Pick a track to find what mixes with it: compatible key and tempo within 6%.</p>
- <div class="tools"><input id="search" type="search" placeholder="Search tracks" aria-label="Search tracks"><button class="ghost" id="clearMatch" hidden>Show all tracks</button><button class="ghost" id="copyCsv">Copy as CSV</button><button class="ghost" id="clearLib">Clear library</button></div>
+ <div class="tools"><input id="search" type="search" placeholder="Search tracks" aria-label="Search tracks"><button class="ghost" id="clearMatch" hidden>Show all tracks</button><button class="ghost" id="copyCsv">Copy as CSV</button><button class="ghost" id="setBtn">Build a set <span class="pt">Pro</span></button><button class="ghost" id="dlCsv">Download CSV <span class="pt">Pro</span></button><button class="ghost" id="clearLib">Clear library</button></div>
  <p class="status" id="libNote" style="color:var(--soft)"></p>
  <div class="tbl"><table class="stack"><thead><tr><th><button data-s="name">Track</button></th><th><button data-s="code">Key</button></th><th><button data-s="bpm">BPM</button></th><th><button data-s="dur">Length</button></th><th></th></tr></thead><tbody id="rows"></tbody></table></div>
+ <div id="set"></div>
  <div class="shop"><div class="row" style="justify-content:space-between"><h3>Kit for mixing in key</h3><span class="adtag">Ad</span></div><div class="gears"><a class="gear" href="https://www.amazon.co.uk/s?k=closed+back+DJ+headphones&amp;tag=loopandfader-21" target="_blank" rel="sponsored nofollow noopener"><b>DJ headphones</b><span>Shop on Amazon UK →</span></a><a class="gear" href="https://www.amazon.co.uk/s?k=DJ+controller+2+channel&amp;tag=loopandfader-21" target="_blank" rel="sponsored nofollow noopener"><b>Beginner DJ controller</b><span>Shop on Amazon UK →</span></a><a class="gear" href="https://www.amazon.co.uk/s?k=studio+monitors+pair&amp;tag=loopandfader-21" target="_blank" rel="sponsored nofollow noopener"><b>Studio monitor speakers</b><span>Shop on Amazon UK →</span></a><a class="gear" href="https://www.amazon.co.uk/s?k=USB+audio+interface+2+channel&amp;tag=loopandfader-21" target="_blank" rel="sponsored nofollow noopener"><b>USB audio interface</b><span>Shop on Amazon UK →</span></a></div><p class="small">As an Amazon Associate, Loop &amp; Fader earns from qualifying purchases. <a href="/disclosure.html">How we make money</a></p></div>
 </div></section>
 
@@ -149,11 +150,13 @@ footer .wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between;
 </div></section>
 
 <section class="band pro" id="pro"><div class="wrap">
- <h2>Tempokey Pro is coming</h2>
- <p class="lead">The free analyser stays free. Pro is for DJs with big libraries. We're building it now.</p>
+ <h2 id="proTitle">Tempokey Pro</h2>
+ <p class="lead" id="proLead">The analyser stays free. Pro is for DJs with big libraries.</p>
  <div class="plans">
-  <div class="plan"><h3>Free</h3><p><b style="font:800 28px Manrope,sans-serif">£0</b></p><p>Everything on this page.</p><ul><li>Key, mixing code and BPM for any track</li><li>Mixing wheel and tap tempo</li><li>Library saved in your browser</li></ul></div>
-  <div class="plan hi"><h3>Pro</h3><p><b style="font:800 28px Manrope,sans-serif">£3.99</b> a month, or £24 a year. Launch price, not on sale yet.</p><p>Planned features:</p><ul><li>Analyse a whole folder in one go</li><li>Export results to your DJ software</li><li>Library synced across your devices</li><li>No ads</li></ul><a class="btn" href="https://www.instagram.com/loopandfader/" target="_blank" rel="noopener">Follow @loopandfader for the launch</a></div>
+  <div class="plan"><h3>Free</h3><p><b class="price">£0</b></p><ul><li>Key, mixing code and BPM for any track</li><li>Up to 3 tracks at a time</li><li>Mixing wheel and tap tempo</li><li>Library saved in your browser</li></ul></div>
+  <div class="plan hi"><h3>Pro</h3><p><b class="price">£3.99</b> a month, or £24 a year</p><ul><li>Analyse a whole folder in one go</li><li>Set builder: puts your tracks in a mixable order by key and tempo</li><li>Download your library as a CSV file</li><li>No ads</li></ul>
+   <div class="row" id="buy"></div>
+   <p class="small" style="margin-top:10px">Pro is unlocked in the browser you buy it in. Cancel any time. <a href="/tempokey/terms.html">Terms and refunds</a></p></div>
  </div>
 </div></section>
 <section class="band" id="faq" style="background:var(--mist)"><div class="wrap">
@@ -242,7 +245,7 @@ $('search').oninput=render;$('clearMatch').onclick=()=>{match=null;render()};
 $('clearLib').onclick=()=>{if(!$('clearLib').dataset.armed){$('clearLib').dataset.armed=1;$('clearLib').textContent='Tap again to clear';setTimeout(()=>{delete $('clearLib').dataset.armed;$('clearLib').textContent='Clear library'},3000);return}lib=[];match=null;save();render();toast('Library cleared')};
 $('copyCsv').onclick=async()=>{const csv='Track,Key,Code,BPM,Seconds\n'+lib.map(t=>`"${t.name.replace(/"/g,'""')}",${keyOf(t.code)},${t.code},${t.bpm},${Math.round(t.dur)}`).join('\n');try{await navigator.clipboard.writeText(csv);toast('Library copied as CSV')}catch(e){toast('Copy is not available here')}};
 function addTrack(t){if(lib.some(x=>x.sample))lib=[];lib.unshift(t);save();render()}
-async function run(files){const qu=$('queue');qu.innerHTML=files.map((f,i)=>`<li id="q${i}"><span>${esc(f.name)}</span><span>Waiting</span></li>`).join('');
+async function run(files){if(!pro&&files.length>FREE_MAX){toast(`Free analyses ${FREE_MAX} tracks at a time. Pro does whole folders.`);files=files.slice(0,FREE_MAX)}const qu=$('queue');qu.innerHTML=files.map((f,i)=>`<li id="q${i}"><span>${esc(f.name)}</span><span>Waiting</span></li>`).join('');
  for(let i=0;i<files.length;i++){const f=files[i],li=$('q'+i).lastChild;try{li.textContent='Decoding';$('status').textContent=`Track ${i+1} of ${files.length}`;const {x,dur}=await decode(await f.arrayBuffer());lastX=x;draw(x);li.textContent='Analysing';
   const r=await analyse(x,SR);const t={id:Date.now()+'-'+i,name:f.name.replace(/\.[^.]+$/,''),code:r.key.wheel,bpm:r.bpm.bpm,dur};addTrack(t);show(t);li.textContent=`${t.code} · ${t.bpm.toFixed(1)}`}
  catch(e){li.textContent='Could not read this file'}}$('status').textContent='Done';if(files.length<2)setTimeout(()=>qu.innerHTML='',1500)}
@@ -272,7 +275,29 @@ let taps=[];const tap=()=>{const now=performance.now();if(taps.length&&now-taps.
 $('tap').addEventListener('pointerdown',e=>{e.preventDefault();tap()});$('tap').addEventListener('keydown',e=>{if(e.key=='Enter'){e.preventDefault();tap()}});
 addEventListener('keydown',e=>{if(e.code=='Space'&&!/INPUT|BUTTON|SELECT|TEXTAREA/.test(document.activeElement.tagName)&&document.activeElement.getAttribute('role')!='button'){const r=$('tap-sec').getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0){e.preventDefault();tap()}}});
 $('tapReset').onclick=()=>{taps=[];$('tapBpm').textContent='– BPM';$('tapInfo').textContent='Tap at least four times.'};
-draw(null);render();
+
+// ---- Pro ----
+// Fill in ONE provider once Dylan's account exists. Until then Pro shows "coming soon".
+const PRO={stripeMonthly:'',stripeYearly:'',paddleToken:'',paddleMonthly:'',paddleYearly:''};
+const FREE_MAX=3;
+let pro=store.get('pro',null);
+const qs=new URLSearchParams(location.search);
+if(qs.get('pro')=='success'){pro={via:'stripe',id:qs.get('session_id')||'',at:Date.now()};store.set('pro',pro);history.replaceState(null,'',location.pathname+'#pro');setTimeout(()=>toast('Thanks! Pro is unlocked in this browser.'),300)}
+const gate=msg=>{const d=document.createElement('div');d.className='gate';d.innerHTML=`<div role="dialog" aria-modal="true"><h3 style="margin-bottom:8px">That's a Pro feature</h3><p>${esc(msg)}</p><div class="row"><a class="btn" href="#pro" id="gGo">See Pro</a><button class="ghost" id="gX">Not now</button></div></div>`;document.body.appendChild(d);const close=()=>d.remove();d.querySelector('#gX').onclick=close;d.querySelector('#gGo').onclick=close;d.onclick=e=>{if(e.target==d)close()}};
+function proUI(){document.querySelectorAll('.pt').forEach(e=>e.hidden=!!pro);const s=document.querySelector('.shop');if(s)s.hidden=!!pro;
+ const b=$('buy');const live=PRO.stripeMonthly||PRO.paddleToken;
+ if(pro){$('proTitle').textContent='You have Tempokey Pro';$('proLead').textContent='Thanks for supporting Tempokey. Every Pro feature is unlocked in this browser.';b.innerHTML='';return}
+ b.innerHTML=live?'<button id="buyM">Get Pro, £3.99 a month</button><button class="ghost" id="buyY" style="background:var(--mist);color:var(--ink)">£24 a year</button>':'<span class="small" style="font-weight:600">Pro launches soon.</span> <a class="btn" href="https://www.instagram.com/loopandfader/" target="_blank" rel="noopener">Follow @loopandfader</a>';
+ if(live){$('buyM').onclick=()=>buy('m');$('buyY').onclick=()=>buy('y')}}
+function buy(k){if(PRO.paddleToken&&window.Paddle){Paddle.Checkout.open({items:[{priceId:k=='m'?PRO.paddleMonthly:PRO.paddleYearly,quantity:1}],settings:{successUrl:location.origin+location.pathname+'?pro=success'}})}else{const u=k=='m'?PRO.stripeMonthly:PRO.stripeYearly;if(u)location.href=u}}
+if(PRO.paddleToken){const s=document.createElement('script');s.src='https://cdn.paddle.com/paddle/v2/paddle.js';s.onload=()=>{Paddle.Initialize({token:PRO.paddleToken,eventCallback:e=>{if(e.name=='checkout.completed'){pro={via:'paddle',id:e.data?.transaction_id||'',at:Date.now()};store.set('pro',pro);proUI();toast('Thanks! Pro is unlocked in this browser.')}}})};document.head.appendChild(s)}
+$('pickFolder').onclick=()=>pro?$('folder').click():gate('Pro analyses a whole folder of tracks in one go.');
+$('folder').onchange=e=>{const f=[...e.target.files].filter(f=>/^audio\//.test(f.type)||/\.(mp3|wav|flac|m4a|aac|ogg)$/i.test(f.name));if(f.length)run(f);else toast('No audio files found in that folder');e.target.value=''};
+$('dlCsv').onclick=()=>{if(!pro)return gate('Pro downloads your whole library as a CSV file you can open in a spreadsheet.');const csv='Track,Key,Code,BPM,Seconds\n'+lib.map(t=>`"${t.name.replace(/"/g,'""')}",${keyOf(t.code)},${t.code},${t.bpm},${Math.round(t.dur)}`).join('\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='tempokey-library.csv';document.body.appendChild(a);a.click();a.remove()};
+function buildSet(start){const left=lib.filter(t=>t.id!=start.id),out=[start];let cur=start;while(left.length){const ok=compat(cur.code);let best=null,bs=1e9;for(const t of left){const keyCost=t.code==cur.code?0:ok.includes(t.code)?1:5;const s=keyCost*10+Math.abs(t.bpm-cur.bpm);if(s<bs){bs=s;best=t}}out.push(best);left.splice(left.indexOf(best),1);cur=best}return out}
+$('setBtn').onclick=()=>{if(!pro)return gate('Pro puts your library in a mixable order, moving between compatible keys with small tempo changes.');if(lib.length<2)return toast('Analyse at least two tracks first');const s=buildSet(match||lib[0]);
+ $('set').innerHTML='<h3 style="margin-top:20px">Your set, in mixable order</h3><ol>'+s.map((t,i)=>{const p=s[i-1];const note=!p?'Start':(compat(p.code).includes(t.code)?'Harmonic match':'Key change')+`, ${t.bpm>=p.bpm?'+':''}${(t.bpm-p.bpm).toFixed(1)} BPM`;return`<li><b>${esc(t.name)}</b> ${esc(t.code)} · ${(+t.bpm).toFixed(1)} BPM<span>${note}</span></li>`}).join('')+'</ol>'};
+proUI();draw(null);render();
 const ro=new ResizeObserver(()=>draw(lastX));ro.observe($('wave'));
 }
 </script>
