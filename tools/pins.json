@@ -1,1 +1,61 @@
-[]
+[
+  {
+    "slug": "dj-headphones-beginners",
+    "headline": "DJ headphones for beginners: what actually matters",
+    "sub": "Do you need them, why earbuds won't do, and three UK price steps.",
+    "label": "DJ Gear",
+    "guide": "https://loopandfader.co.uk/guides/do-i-need-dj-headphones.html",
+    "board": "DJ Gear for Beginners",
+    "layout": "checklist",
+    "points": [
+      "Why DJs need headphones at all",
+      "Why Bluetooth earbuds don't work",
+      "What matters when you buy",
+      "Look after your hearing"
+    ],
+    "palette": "graphite",
+    "font": "manrope",
+    "title": "DJ headphones for beginners – do you need them, and what matters on a budget",
+    "description": "Ad – this guide contains affiliate links. Do you really need DJ headphones to start mixing? Why wireless earbuds don't work for cueing, what actually matters when you buy, three UK price steps and how to look after your hearing."
+  },
+  {
+    "slug": "hercules-inpulse-300-setup",
+    "headline": "Hercules Inpulse 300 MK2 setup, step by step",
+    "sub": "Software, speakers, headphones and your first mix.",
+    "label": "Set-up guide",
+    "guide": "https://loopandfader.co.uk/guides/how-to-set-up-hercules-djcontrol-inpulse-300-mk2.html",
+    "board": "Learn to DJ",
+    "layout": "numbered",
+    "num": "5",
+    "palette": "teal",
+    "font": "inter",
+    "title": "Hercules Inpulse 300 MK2 setup – a beginner's step-by-step guide",
+    "description": "Ad – this guide contains affiliate links. Got a Hercules DJControl Inpulse 300 MK2 (or Inpulse 500)? What's in the box, installing DJUCED or Serato DJ Lite, plugging in speakers and headphones, and your first mix with the Beatmatch Guide."
+  },
+  {
+    "slug": "music-to-dj-with-legally-uk",
+    "headline": "Where to get music to DJ with – legally",
+    "sub": "Streaming in DJ apps v buying downloads, explained for UK beginners.",
+    "label": "Learn to DJ",
+    "guide": "https://loopandfader.co.uk/guides/where-to-get-music-to-dj-with-legally-uk.html",
+    "board": "Learn to DJ",
+    "layout": "poster",
+    "palette": "amber",
+    "font": "manrope7",
+    "title": "Where to get music to DJ with legally in the UK – streaming v downloads",
+    "description": "Which streaming services work inside DJ software, the catches with streaming, why bought downloads are yours for good, recording mixes and playing in public, plus a simple plan for your first month."
+  },
+  {
+    "slug": "best-dj-software-beginners",
+    "headline": "rekordbox v Serato v Traktor v djay v VirtualDJ",
+    "sub": "What's free, what costs extra, and which to pick first.",
+    "label": "DJ software",
+    "guide": "https://loopandfader.co.uk/guides/rekordbox-vs-serato-vs-djay-vs-virtualdj.html",
+    "board": "Learn to DJ",
+    "layout": "frame",
+    "palette": "paper",
+    "font": "manrope",
+    "title": "Best DJ software for beginners – rekordbox v Serato v Traktor v djay v VirtualDJ",
+    "description": "A plain-English comparison of the main DJ apps for beginners: what's free at a glance, where each one fits, and which to pick for your controller."
+  }
+]

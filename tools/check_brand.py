@@ -157,8 +157,14 @@ def check_data(errs, pins_c, ig_c):
             errs.append(f"unknown layout/theme '{p.get('layout')}/{p.get('theme')}' in {where}")
         if boards and str(p.get("board")) not in boards:
             errs.append(f"board {p.get('board')} is not a Loop & Fader board (build.py PIN_FEEDS) in {where}")
-        if not str(p.get("description", "")).startswith("Ad – "):
-            errs.append(f"description doesn't start 'Ad – ' in {where}")
+        # "Ad – " only when the guide carries affiliate links (Amazon/sponsored); never on a guide without them (15 Dec 2026)
+        gpage = ROOT / "docs" / "guides" / str(p.get("guide", "")).rsplit("/", 1)[-1]
+        has_aff = gpage.exists() and any(k in gpage.read_text() for k in ("amazon.co.uk", "amzn.to", 'rel="sponsored'))
+        is_ad = str(p.get("description", "")).startswith("Ad – ")
+        if has_aff and not is_ad:
+            errs.append(f"description doesn't start 'Ad – ' (guide has affiliate links) in {where}")
+        if is_ad and not has_aff:
+            errs.append(f"description starts 'Ad – ' but the guide has no affiliate links in {where}")
         guide_ok(p.get("guide"), errs, where)
     posts_f = ROOT / "ops" / "instagram" / "posts.json"
     posts = json.loads(posts_f.read_text()) if posts_f.exists() else []
