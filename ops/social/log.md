@@ -26,3 +26,6 @@ One line per queued post: date queued · channel · pillar · guide slug · sche
 - 15 Dec 2026 · Pinterest · Learn to DJ · rekordbox-vs-serato-vs-djay-vs-virtualdj · Sun 20 Dec 15:10 · 6b2137004cf9744b83bce3a5
 
 Graphics: ops/social/ig_posts.json → python3 tools/make_ig.py → static/social/<week>/<slug>/ (live under /social/).
+- 15 Dec 2026 (extra run) · Pinterest · DJ Gear for Beginners (Ad) · how-to-set-up-ddj-flx4 · Sat 19 Dec 13:40 · 6b21377eb7759daa2b420b36
+- 15 Dec 2026 (extra run) · Facebook · guide link (Ad) · do-i-need-dj-headphones · Thu 17 Dec 12:15 · 6b213780ca9abb0f9ab849bf
+Note (extra run): actual send times in Buffer for this morning's batch – IG humour 15 Dec 11:33 (shareNow), FB best-beginner-dj-controllers-uk 12:33, FB how-to-set-up-ddj-flx4 12:33, IG bass-swap / Christmas checklist / this-or-that 12:38. IG this week = 4 sent today + tips Fri 18 Dec. Pinterest this week = 5 pins (16–20 Dec).
