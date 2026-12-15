@@ -86,6 +86,21 @@ footer .wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between;
 @media(max-width:860px){.hero .wrap,.two{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:calc(8em + 12px);text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--soft)}.stack td:empty{display:none}.res{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+/* Photo-led look (15 Dec 2026, Dylan: "Tempokey still looks really dull") */
+header{background:#16181b;color:#fbf6ea;border-bottom:0}header .logo{color:#fbf6ea}header nav a{color:#d9d3c6}header nav a:hover{background:#ffffff1a;color:#e3a54a}
+.ph{position:relative;isolation:isolate;overflow:hidden;color:#fbf6ea}
+.ph>img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.ph::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(22,24,27,.92) 0%,rgba(22,24,27,.72) 55%,rgba(22,24,27,.45) 100%)}
+.hero.ph{background:#16181b;color:#fbf6ea;padding-block:clamp(48px,7vw,110px)}
+.hero.ph h1{font-size:clamp(36px,6vw,68px);max-width:12ch}.hero.ph p{color:#e7e0d2}.hero.ph .status{color:#c9c2b4}
+.hero.ph button.ghost{background:#ffffff24;color:#fbf6ea;backdrop-filter:blur(6px)}
+.hero.ph .drop{background:#16181bd9;border-color:#ffffff22;backdrop-filter:blur(10px);box-shadow:0 24px 60px #0008}
+.ph.lt h2,.ph .big{color:#fbf6ea}.ph .big{color:#e3a54a}.ph .lead,.ph .status{color:#ddd6c8!important}.ph.lt button.ghost{background:#ffffff24;color:#fbf6ea}
+.pro.ph::before{background:linear-gradient(180deg,rgba(22,24,27,.9),rgba(22,24,27,.82))}
+.pro.ph .plan{backdrop-filter:blur(6px)}
+.pics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:22px}.pics img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block}
+@media(max-width:600px){.pics{grid-template-columns:repeat(2,minmax(0,1fr))}.ph::before{background:linear-gradient(180deg,rgba(22,24,27,.86),rgba(22,24,27,.9))}}
+footer{background:#16181b;color:#b9b2a4;border-top:0}footer .logo{color:#fbf6ea}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3744296624924588" crossorigin="anonymous"></script>
@@ -96,7 +111,7 @@ footer .wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between;
  <nav><a href="#top">Analyser</a><a href="#wheel-sec">Mixing wheel</a><a href="#library">My library</a><a href="#tap-sec">Tap tempo</a><a href="#pro">Pro</a><a href="#faq">FAQ</a></nav>
 </div></header>
 <main>
-<section class="band hero" id="top"><div class="wrap">
+<section class="band hero ph" id="top"><img class="bg" src="https://images.unsplash.com/photo-1571266028243-d220c6a7edbf?fm=jpg&amp;q=75&amp;w=2000&amp;auto=format&amp;fit=crop" alt="" fetchpriority="high"><div class="wrap">
  <div>
   <h1>Find the key and BPM of any track</h1>
   <p>Drop in your music and Tempokey works out the key, its mixing wheel code and the tempo in seconds. Your files are analysed on your device and never uploaded.</p>
@@ -125,7 +140,8 @@ footer .wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between;
   <p class="lead">Each key has a number from 1 to 12 and a letter: A for minor, B for major. Tracks mix smoothly with the same code, one step either side on the same ring, or the same number on the other ring. Tap a key to see its matches.</p>
   <h3 id="wSel">8A · A minor</h3>
   <div class="chips" id="wMatch"></div>
-  <p class="lead" style="font-size:14px">Numbers run in fifths: each step clockwise is the key a perfect fifth up. New to mixing? Start with <a href="/guides/your-first-dj-mix.html">your first DJ mix</a>.</p>
+  <div class="pics" aria-hidden="true"><img src="https://images.unsplash.com/photo-1618409698966-6caa2b95733a?fm=jpg&amp;q=75&amp;w=500&amp;auto=format&amp;fit=crop" alt="" loading="lazy"><img src="https://images.unsplash.com/photo-1488841714725-bb4c32d1ac94?fm=jpg&amp;q=75&amp;w=500&amp;auto=format&amp;fit=crop" alt="" loading="lazy"><img src="https://images.unsplash.com/photo-1648738673511-16dd92b30d3b?fm=jpg&amp;q=75&amp;w=500&amp;auto=format&amp;fit=crop" alt="" loading="lazy"><img src="https://images.unsplash.com/photo-1520757054960-d60bc90c6d79?fm=jpg&amp;q=75&amp;w=500&amp;auto=format&amp;fit=crop" alt="" loading="lazy"></div>
+ <p class="lead" style="font-size:14px">Numbers run in fifths: each step clockwise is the key a perfect fifth up. New to mixing? Start with <a href="/guides/your-first-dj-mix.html">your first DJ mix</a>.</p>
  </div>
 </div></section>
 
@@ -139,7 +155,7 @@ footer .wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between;
  <div class="shop"><div class="row" style="justify-content:space-between"><h3>Kit for mixing in key</h3><span class="adtag">Ad</span></div><div class="gears"><a class="gear" href="https://www.amazon.co.uk/s?k=closed+back+DJ+headphones&amp;tag=loopandfader-21" target="_blank" rel="sponsored nofollow noopener"><b>DJ headphones</b><span>Shop on Amazon UK →</span></a><a class="gear" href="https://www.amazon.co.uk/s?k=DJ+controller+2+channel&amp;tag=loopandfader-21" target="_blank" rel="sponsored nofollow noopener"><b>Beginner DJ controller</b><span>Shop on Amazon UK →</span></a><a class="gear" href="https://www.amazon.co.uk/s?k=studio+monitors+pair&amp;tag=loopandfader-21" target="_blank" rel="sponsored nofollow noopener"><b>Studio monitor speakers</b><span>Shop on Amazon UK →</span></a><a class="gear" href="https://www.amazon.co.uk/s?k=USB+audio+interface+2+channel&amp;tag=loopandfader-21" target="_blank" rel="sponsored nofollow noopener"><b>USB audio interface</b><span>Shop on Amazon UK →</span></a></div><p class="small">As an Amazon Associate, Loop &amp; Fader earns from qualifying purchases. <a href="/disclosure.html">How we make money</a></p></div>
 </div></section>
 
-<section class="band lt" id="tap-sec"><div class="wrap two">
+<section class="band lt ph" id="tap-sec"><img class="bg" src="https://images.unsplash.com/photo-1544785349-c4a5301826fd?fm=jpg&amp;q=75&amp;w=1800&amp;auto=format&amp;fit=crop" alt="" loading="lazy"><div class="wrap two">
  <div>
   <h2>Tap tempo</h2>
   <p class="lead">No file to hand? Tap along to the beat, or press the space bar. Tempokey averages your last eight taps and resets after two seconds without a tap.</p>
@@ -150,7 +166,7 @@ footer .wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between;
  <button class="tap" id="tap">TAP</button>
 </div></section>
 
-<section class="band pro" id="pro"><div class="wrap">
+<section class="band pro ph" id="pro"><img class="bg" src="https://images.unsplash.com/photo-1530014671970-707f86eb10f5?fm=jpg&amp;q=75&amp;w=1800&amp;auto=format&amp;fit=crop" alt="" loading="lazy"><div class="wrap">
  <h2 id="proTitle">Tempokey Pro</h2>
  <p class="lead" id="proLead">The analyser stays free. Pro is for DJs with big libraries.</p>
  <div class="plans">
