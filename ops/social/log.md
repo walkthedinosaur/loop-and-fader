@@ -3,8 +3,9 @@
 ## Content mix (Instagram pillars, running tally)
 | Week of | Humour (a) | Transition (b) | Gear (c) | Tips (d) | Community (e) |
 |---|---|---|---|---|---|
-| 14 Dec 2026 | 1 | 1 | 1 | 0 | 1 |
-Order so far: b → a → c → e. Next: d (tips) for Mon 21 Dec, then rotate without back-to-back repeats.
+| 14 Dec 2026 | 1 | 1 | 1 | 1 | 1 |
+Order so far: b → a → c → e → d. Next: b (transition) for Mon 21 Dec, then rotate without back-to-back repeats.
+15 Dec 2026 (afternoon run): the 4 IG posts + 2 FB posts queued this morning for 16–19 Dec were all PUBLISHED on 15 Dec between 11:31 and 12:38 UTC (Buffer shows status sent; the humour post as shareNow). Cause unknown from here – flagged to Dylan. Their times below are what was planned, not what happened. Only FB Sun 20 Dec stayed queued.
 Metrics: none yet – start leaning the mix once 2+ weeks of IG posts have metrics (from ~29 Dec).
 
 ## Queued posts
@@ -17,6 +18,11 @@ One line per queued post: date queued · channel · pillar · guide slug · sche
 - 15 Dec 2026 · Facebook · guide link (Ad) · best-beginner-dj-controllers-uk · Wed 16 Dec 12:15 · 6b21245fcd457ad548a4953e
 - 15 Dec 2026 · Facebook · guide link (Ad) · how-to-set-up-ddj-flx4 · Fri 18 Dec 12:10 · 6b21245fbc6befd01e35fa96
 - 15 Dec 2026 · Facebook · guide link · your-first-dj-mix · Sun 20 Dec 12:20 · 6b212460a0b0df7bdac057ad
-- 15 Dec 2026 · Pinterest · none – Buffer shows no boards on the channel (register L-17)
+- 15 Dec 2026 · Pinterest · none – Buffer showed no boards on the channel (register L-17; boards visible again in the afternoon run)
+- 15 Dec 2026 · Instagram · d Tips (count in 32s – phrasing) · – · Fri 18 Dec 18:20 · 6b2136f14cf9744b83bcdc7f
+- 15 Dec 2026 · Pinterest · DJ Gear for Beginners (Ad) · do-i-need-dj-headphones · Wed 16 Dec 14:12 · 6b2136fe4cf9744b83bcdf71
+- 15 Dec 2026 · Pinterest · Learn to DJ (Ad) · how-to-set-up-hercules-djcontrol-inpulse-300-mk2 · Thu 17 Dec 20:55 · 6b2136ffb7759daa2b41cf15
+- 15 Dec 2026 · Pinterest · Learn to DJ · where-to-get-music-to-dj-with-legally-uk · Fri 18 Dec 16:55 · 6b2136ff9bfeeb7aabaf2444
+- 15 Dec 2026 · Pinterest · Learn to DJ · rekordbox-vs-serato-vs-djay-vs-virtualdj · Sun 20 Dec 15:10 · 6b2137004cf9744b83bce3a5
 
 Graphics: ops/social/ig_posts.json → python3 tools/make_ig.py → static/social/<week>/<slug>/ (live under /social/).
