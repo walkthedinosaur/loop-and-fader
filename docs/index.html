@@ -22,7 +22,7 @@
 <link rel="stylesheet" href="/style.css">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3744296624924588" crossorigin="anonymous"></script>
 </head>
-<body>
+<body class="k-home">
 <header class="site-header"><div class="wrap">
   <a class="brand" href="/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Loop &amp; Fader"><rect width="64" height="64" rx="14" fill="#1d1f22"/><circle cx="24" cy="32" r="12" fill="none" stroke="#e0a030" stroke-width="5"/><rect x="42" y="12" width="5" height="40" rx="2.5" fill="#5b6068"/><rect x="37" y="34" width="15" height="8" rx="2" fill="#c46a12"/></svg>
 <span>Loop &amp; Fader</span></a>
@@ -34,25 +34,30 @@
   </nav>
 </div></header>
 <main>
-<section class="hero"><div class="wrap hero-grid">
-<div>
+<section class="phero">
+<img class="phero-bg" src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?fm=jpg&amp;q=75&amp;w=2000&amp;auto=format&amp;fit=crop" alt="A DJ silhouetted behind red-lit decks" width="2000" height="1333" fetchpriority="high">
+<div class="wrap phero-in">
 <p class="eyebrow">For new DJs, producers and musicians in the UK</p>
-<h1>Start mixing and making tracks <span class="mark">without wasting money.</span></h1>
-<p class="lead">Plain-English guides to DJ controllers, home studio kit, software and technique – from a first bedroom setup to club-standard gear, with UK prices and what actually matters at each step.</p>
-<p class="hero-ctas"><a class="pill pill-pink" href="#guides">Browse the guides</a></p>
+<h1>Start mixing <span>without wasting money.</span></h1>
+<p class="lead">Plain-English guides to DJ controllers, home studio kit, software and technique, with UK prices and what actually matters at each step.</p>
+<p class="hero-ctas"><a class="pbtn" href="#guides">Browse the guides</a><a class="pbtn ghost" href="#start">Got a controller for Christmas?</a></p>
 </div>
-</div></section>
+</section>
 
-<section class="season wrap" aria-label="Christmas set-up help"><div class="season-in">
-<p class="season-title">New DJ controller for Christmas? Start here</p>
-<p class="season-links"><a href="/guides/how-to-set-up-ddj-flx4.html">Set up a DDJ-FLX4</a><a href="/guides/rekordbox-vs-serato-vs-djay-vs-virtualdj.html">Pick your DJ software</a><a href="/guides/your-first-dj-mix.html">Your first mix</a><a href="/guides/where-to-get-music-to-dj-with-legally-uk.html">Get music legally</a><a href="/guides/best-beginner-dj-controllers-uk.html">Still choosing a controller?</a></p>
-</div></section>
+<section class="wrap tiles" id="start" aria-label="New DJ controller? Start here">
+<a class="tile" href="/guides/how-to-set-up-ddj-flx4.html"><img src="https://images.unsplash.com/photo-1553190842-24c3f93ba116?fm=jpg&amp;q=75&amp;w=700&amp;auto=format&amp;fit=crop" alt="" loading="lazy" width="700" height="933"><b><small>Step 1</small>Set up your controller</b></a>
+<a class="tile" href="/guides/rekordbox-vs-serato-vs-djay-vs-virtualdj.html"><img src="https://images.unsplash.com/photo-1713791326563-05d43383d939?fm=jpg&amp;q=75&amp;w=700&amp;auto=format&amp;fit=crop" alt="" loading="lazy" width="700" height="933"><b><small>Step 2</small>Pick your DJ software</b></a>
+<a class="tile" href="/guides/where-to-get-music-to-dj-with-legally-uk.html"><img src="https://images.unsplash.com/photo-1587731556938-38755b4803a6?fm=jpg&amp;q=75&amp;w=700&amp;auto=format&amp;fit=crop" alt="" loading="lazy" width="700" height="933"><b><small>Step 3</small>Get music legally</b></a>
+<a class="tile" href="/guides/your-first-dj-mix.html"><img src="https://images.unsplash.com/photo-1618409698966-6caa2b95733a?fm=jpg&amp;q=75&amp;w=700&amp;auto=format&amp;fit=crop" alt="" loading="lazy" width="700" height="933"><b><small>Step 4</small>Your first mix</b></a>
+</section>
+<p class="wrap still"><a href="/guides/best-beginner-dj-controllers-uk.html">Still choosing a controller? See the budget ladder →</a></p>
+
 
 <section class="wrap" id="guides">
 <h2 class="section-title">Latest guides</h2>
 <div class="chips" role="group" aria-label="Filter guides by topic"><button class="chip on" data-f="">All guides</button><button class="chip" data-f="DJ gear" style="--c:#6b4226;--t:#fdf8ee">DJ gear</button><button class="chip" data-f="Learn to DJ" style="--c:#4e6a3d;--t:#fdf8ee">Learn to DJ</button></div>
 <div class="grid">
-<a class="card" href="/guides/do-i-need-dj-headphones.html" data-label="DJ gear" style="--c:#6b4226;--t:#fdf8ee">
+<a class="card feat" href="/guides/do-i-need-dj-headphones.html" data-label="DJ gear" style="--c:#6b4226;--t:#fdf8ee">
   <div class="swatch sw-clay" style="background:url(https://images.unsplash.com/photo-1538505135222-6238e66e7acc?fm=jpg&amp;q=75&amp;w=1200&amp;auto=format&amp;fit=crop) center/cover"><span>DJ gear</span></div>
   <div class="body"><h3>Do I need DJ headphones? What matters on a budget</h3><p>Yes, you need headphones to DJ – but not expensive ones. What actually matters (wired, closed-back, swivel cups, cable, comfort), why Bluetooth doesn&#x27;t work, and three UK price steps checked December 2026.</p><span class="go">Read the guide →</span></div>
 </a>
@@ -89,6 +94,24 @@ document.querySelectorAll('.chip').forEach(function(b){b.addEventListener('click
   document.querySelectorAll('.grid .card').forEach(function(c){c.style.display=(!f||c.getAttribute('data-label')===f)?'':'none'});
 })});
 </script>
+
+
+<section class="wrap booth" aria-label="Photos from the booth">
+<h2 class="section-title">From the booth</h2>
+<div class="strip">
+<img src="https://images.unsplash.com/photo-1530014671970-707f86eb10f5?fm=jpg&amp;q=75&amp;w=1200&amp;auto=format&amp;fit=crop" alt="A DJ at the turntables at night" loading="lazy" width="1200" height="800">
+<img src="https://images.unsplash.com/photo-1488841714725-bb4c32d1ac94?fm=jpg&amp;q=75&amp;w=600&amp;auto=format&amp;fit=crop" alt="Hands holding vinyl records" loading="lazy" width="600" height="400">
+<img src="https://images.unsplash.com/photo-1648738673511-16dd92b30d3b?fm=jpg&amp;q=75&amp;w=600&amp;auto=format&amp;fit=crop" alt="Headphones resting on DJ decks" loading="lazy" width="600" height="400">
+<img src="https://images.unsplash.com/photo-1544785349-c4a5301826fd?fm=jpg&amp;q=75&amp;w=600&amp;auto=format&amp;fit=crop" alt="A DJ mixer lit up in the dark" loading="lazy" width="600" height="400">
+<img src="https://images.unsplash.com/photo-1520757054960-d60bc90c6d79?fm=jpg&amp;q=75&amp;w=600&amp;auto=format&amp;fit=crop" alt="A music producer at an audio interface" loading="lazy" width="600" height="400">
+</div>
+</section>
+
+<section class="band"><div class="wrap band-in">
+<div class="band-ph"><img src="https://images.unsplash.com/photo-1641573481523-3e0447d7ba86?fm=jpg&amp;q=75&amp;w=1000&amp;auto=format&amp;fit=crop" alt="A person playing music on a controller" loading="lazy" width="1000" height="750"></div>
+<div><h2>Key &amp; BPM finder</h2><p>Drop in a track and see its key and tempo in seconds, so you know what will mix.</p><a class="pbtn" href="/tempokey/">Try it free</a></div>
+</div></section>
+
 </main>
 <footer class="site-footer"><div class="wrap">
   <div>© 2026 Loop &amp; Fader · Plain-English gear and how-to guides for new DJs and producers<br>As an Amazon Associate we earn from qualifying purchases.</div>

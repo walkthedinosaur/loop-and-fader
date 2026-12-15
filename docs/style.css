@@ -564,3 +564,92 @@ h2, h3 { font-weight: 700; letter-spacing: -0.025em; }
 .hero h1 { line-height: 1.06; max-width: 15ch; }
 .hero h1 .mark { color: var(--clay); background: none; }
 .brand span { font-weight: 800; letter-spacing: -0.03em; }
+
+/* ===== Photo-led look (15 Dec 2026) =====
+   Dylan: "visual style is boring … needs more pictures and photos". Approved from the preview the same day.
+   Graphite header/footer on every page; the home page is dark and photo-led (full-bleed hero, photo step tiles,
+   photo-top guide cards, booth photo strip, Key & BPM band). Guide reading areas stay light for legibility.
+   Brand colours unchanged: graphite, amber, teal. */
+:root { --night: #16181b; --night2: #1f2226; --amber: #e3a54a; --teal: #1f6f6b; --mist: #b9b2a4; --creamtxt: #fbf6ea; }
+.site-header { background: var(--night); border-bottom: 0; }
+.site-header::after { display: none; }
+.site-header .brand, .site-header .brand span { color: var(--creamtxt); }
+.site-header .nav a { color: #e9e3d6; }
+.site-header .nav a:hover { color: var(--amber); }
+.site-footer { background: var(--night); color: var(--mist); }
+.site-footer a { color: var(--creamtxt); }
+.site-footer a:hover { color: var(--amber); }
+
+/* Home: dark, photo-led */
+body.k-home { background: var(--night); color: var(--creamtxt); }
+body.k-home .section-title { color: var(--creamtxt); }
+body.k-home .section-title::after { border-top-color: var(--amber); }
+.phero { position: relative; min-height: min(82vh, 720px); display: flex; align-items: flex-end; overflow: hidden; }
+.phero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.phero::after { content: ""; position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(22,24,27,.45) 0%, rgba(22,24,27,.15) 35%, rgba(22,24,27,.94) 100%); }
+.phero-in { position: relative; z-index: 1; width: 100%; padding-top: 110px; padding-bottom: 96px; }
+.phero .eyebrow { color: var(--amber); }
+.phero h1 { font-size: clamp(40px, 7vw, 80px); line-height: 1.02; max-width: 13ch; margin: 0 0 18px; color: var(--creamtxt); }
+.phero h1 span { color: var(--amber); }
+.phero .lead { font-size: clamp(17px, 2vw, 20px); color: #efe8da; max-width: 52ch; margin: 0; }
+.pbtn { display: inline-flex; align-items: center; min-height: 48px; background: var(--amber); color: var(--night) !important;
+  font-weight: 700; padding: 12px 22px; border-radius: 10px; text-decoration: none; }
+.pbtn:hover { background: #f0b862; }
+.pbtn.ghost { background: rgba(255,255,255,.14); color: var(--creamtxt) !important; backdrop-filter: blur(6px); }
+.pbtn.ghost:hover { background: rgba(255,255,255,.24); }
+.tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: -48px; position: relative; z-index: 2; }
+.tile { position: relative; display: block; aspect-ratio: 3 / 4; border-radius: 16px; overflow: hidden; text-decoration: none; background: var(--night2); }
+.tile img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .4s ease; }
+.tile:hover img { transform: scale(1.05); }
+.tile::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 40%, rgba(10,10,12,.9)); }
+.tile b { position: absolute; left: 16px; right: 16px; bottom: 14px; z-index: 1; font: 800 20px/1.15 var(--serif); color: var(--creamtxt); }
+.tile small { display: block; font: 600 13px var(--sans); color: var(--amber); margin-bottom: 4px; }
+.still { margin-top: 16px; margin-bottom: 8px; }
+.still a { color: var(--amber); font-weight: 700; text-decoration: none; }
+body.k-home #guides { padding-top: 48px; }
+body.k-home .chip { background: transparent; color: var(--creamtxt); border-color: #4a4f57; }
+body.k-home .chip.on, body.k-home .chip:hover { background: var(--amber); color: var(--night); border-color: var(--amber); }
+body.k-home .card { background: var(--night2); border: 0; border-radius: 16px; color: var(--creamtxt); box-shadow: none; }
+body.k-home .card:hover { box-shadow: 0 12px 28px rgba(0,0,0,.4); color: var(--creamtxt); }
+body.k-home .card .swatch { height: auto; aspect-ratio: 16 / 10; align-items: flex-start; }
+body.k-home .card .swatch span { background: var(--amber); color: var(--night); border-radius: 999px; text-transform: none; letter-spacing: 0; font-size: 13px; }
+body.k-home .card h3 { color: var(--creamtxt); }
+body.k-home .card p { color: var(--mist); }
+body.k-home .card .go { color: var(--amber); border-bottom: 0; }
+@media (min-width: 900px) {
+  body.k-home .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  body.k-home .card.feat { grid-column: span 2; flex-direction: row; }
+  body.k-home .card.feat .swatch { flex: 1.3; aspect-ratio: auto; min-height: 340px; }
+  body.k-home .card.feat .body { flex: 1; align-self: center; padding: 28px; }
+  body.k-home .card.feat h3 { font-size: 30px; }
+}
+.booth { padding: 24px 16px 0; }
+.strip { display: grid; grid-template-columns: 2fr 1fr 1fr; grid-template-rows: 220px 220px; gap: 10px; }
+.strip img { width: 100%; height: 100%; object-fit: cover; border-radius: 14px; }
+.strip img:first-child { grid-row: span 2; }
+.band { background: var(--teal); margin-top: 72px; padding: 56px 0; }
+.band-in { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: center; }
+.band-ph img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 16px; display: block; }
+.band h2 { font-size: clamp(28px, 4vw, 44px); margin: 0 0 10px; color: var(--creamtxt); }
+.band p { color: #dfeee9; font-size: 18px; margin: 0 0 20px; }
+body.k-home .site-footer { margin-top: 0; }
+@media (max-width: 900px) {
+  .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .band-in { grid-template-columns: 1fr; }
+  .strip { grid-template-rows: 160px 160px; }
+}
+@media (max-width: 560px) {
+  .phero { min-height: 560px; }
+  .phero-in { padding-bottom: 76px; }
+  .tile b { font-size: 17px; left: 12px; right: 12px; }
+  .strip { grid-template-columns: 1fr 1fr; grid-template-rows: 200px 130px 130px; }
+  .strip img:first-child { grid-column: span 2; grid-row: auto; }
+}
+
+/* Guides: bigger photo hero, no offset shadow */
+@media (min-width: 1024px) {
+  .guide.has-hero .guide-head .hero { box-shadow: 0 20px 40px rgba(22,24,27,.18); border-radius: 20px; aspect-ratio: 4 / 3; }
+}
+article .hero { box-shadow: none; }
+.site-header .brand svg > rect:first-child { fill: #2a2d31; }

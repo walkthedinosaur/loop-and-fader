@@ -135,7 +135,7 @@ def page(meta, inner):
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body class="k-{meta.get('kind', 'page')}">
 <header class="site-header"><div class="wrap">
   <a class="brand" href="/">{LOGO}<span>{BRAND}</span></a>
   <nav class="nav" aria-label="Main">
@@ -333,13 +333,14 @@ def render_home(home, guides):
         f'<button class="chip" data-f="{html.escape(l)}" style="--c:{label_colour(l, order)[0]};--t:{label_colour(l, order)[1]}">{html.escape(l)}</button>'
         for l in order[:7])
     cards = "\n".join(
-        f"""<a class="card" href="{g['url']}" data-label="{html.escape(g.get('label', 'Guide'))}" style="--c:{label_colour(g.get('label', 'Guide'), order)[0]};--t:{label_colour(g.get('label', 'Guide'), order)[1]}">
+        f"""<a class="card{' feat' if n == 0 else ''}" href="{g['url']}" data-label="{html.escape(g.get('label', 'Guide'))}" style="--c:{label_colour(g.get('label', 'Guide'), order)[0]};--t:{label_colour(g.get('label', 'Guide'), order)[1]}">
   <div class="swatch {g.get('card', 'sw-sage')}"{f' style="background:url({hero_src(g["hero"])}) center/cover"' if g.get("hero") else ""}><span>{html.escape(g.get('label', 'Guide'))}</span></div>
   <div class="body"><h3>{html.escape(g['title'])}</h3><p>{html.escape(g['description'])}</p><span class="go">Read the guide →</span></div>
 </a>"""
-        for g in guides
+        for n, g in enumerate(guides)
     )
-    return f"""{home['body']}
+    head, _, tail = home['body'].partition("<!--GUIDES-->")
+    return f"""{head}
 <section class="wrap" id="guides">
 <h2 class="section-title">Latest guides</h2>
 <div class="chips" role="group" aria-label="Filter guides by topic">{chips}</div>
@@ -353,7 +354,8 @@ document.querySelectorAll('.chip').forEach(function(b){{b.addEventListener('clic
   document.querySelectorAll('.chip').forEach(function(x){{x.classList.toggle('on',x===b)}});
   document.querySelectorAll('.grid .card').forEach(function(c){{c.style.display=(!f||c.getAttribute('data-label')===f)?'':'none'}});
 }})}});
-</script>"""
+</script>
+{tail}"""
 
 
 def pin_feeds():
