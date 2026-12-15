@@ -1,226 +1,228 @@
 #!/usr/bin/env python3
-"""Render Instagram carousel posts (1080x1350 PNG slides) from ops/instagram/posts.json.
+"""Render Loop & Fader Instagram posts (1080x1350 PNG slides) with Pillow – studio look (15 Dec 2026, register L-12).
 
-Each post: {"slug", "week" (YYYY-MM-DD), "theme" (country – default | saddle|moss|bottle|tweed|claret|navy | halloween), "photo" (file in static/photos, cover),
-            "label", "headline", "sub", "tips": [{"title","text","photo"?}, ...] (3-6; tip photo optional, shown top half), "guide", "caption"}
-            optional "story_hook" (one line under "Tap the link below" on the Story; defaults to "sub")
-Output: static/social/<week>/<slug>/01.png ... + story.png (1080x1920 Story for a Link sticker) + caption.txt,
-        and static/social/index.html (phone-friendly page for Dylan)
-Run: python3 tools/make_ig.py [slug ...]            slides + story (needs Playwright + Chromium)
-     python3 tools/make_ig.py --story [slug ...]    story.png only (skips posts with a hand-made "story" unless named)
+Posts live in ops/social/ig_posts.json (ops/instagram/posts.json is the old sister-site format, kept empty).
+Each post: {"slug", "week" (YYYY-MM-DD), "theme" (studio | teal), "label", "headline", "sub",
+            "slides": [{"title", "text", "diagram"?}, ...] (3-6), "guide"? (full URL), "guide_label"?, "caption"}
+  diagram (optional, drawn by hand – no third-party artwork):
+    {"type": "mixer", "a": {"hi":.5,"mid":.5,"low":.5,"fader":1}, "b": {...}, "note"?: "..."}
+      knob values 0..1 (0.5 = 12 o'clock / flat, 0 = fully cut), fader 0..1
+    {"type": "big", "text": "?"} – one huge word/number, e.g. "1" or "VS"
+Output: static/social/<week>/<slug>/01.png ... + caption.txt  (build.py copies static/ → docs/, so they go live at
+        https://loopandfader.co.uk/social/<week>/<slug>/01.png – robots-disallowed)
+Run: python3 tools/make_ig.py [slug ...]      (Pillow only; fonts in tools/fonts from npm @fontsource, OFL)
 """
-import base64
-import datetime as dt
-import html
 import json
+import math
 import sys
 from pathlib import Path
 
-from playwright.sync_api import sync_playwright
+from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "static" / "social"  # served at /social/ (noindex, robots-disallowed)
-LOGO = (ROOT / "static" / "logo.svg").read_text()
-THEMES = {  # (light/accent, dark panel) – cream text sits on the dark one, so keep it >= 4.5:1 (tools/check_brand.py)
-    "country": ("#c98a4b", "#6b4226"),   # default: one earthy colour per tip slide (COUNTRY cycle)
-    "saddle": ("#c98a4b", "#6b4226"),
-    "moss": ("#a9b07c", "#4e6a3d"),
-    "bottle": ("#7f9a83", "#2f4a32"),
-    "tweed": ("#d8c7a0", "#8b5a2b"),
-    "claret": ("#e6c36a", "#7a2e2a"),
-    "navy": ("#d9b25a", "#26324a"),
-    # names from the sister site's tools, kept so old entries still render – mapped to country colours (S-14)
-    "sage": ("#a9b07c", "#4e6a3d"),
-    "clay": ("#c98a4b", "#6b4226"),
-    "oat": ("#efe3cf", "#8b5a2b"),
-    "pine": ("#7f9a83", "#2f4a32"),
-    "pop": ("#c98a4b", "#6b4226"),  # old name, renders the country palette
-    "halloween": ("#b5652a", "#2e2419"),
+OUT = ROOT / "static" / "social"
+POSTS = ROOT / "ops" / "social" / "ig_posts.json"
+FONT_DIR = Path(__file__).resolve().parent / "fonts"
+W, H = 1080, 1350
+
+# Brand (00-standing-context): graphite, amber, teal. Constant names are read by tools/check_brand.py.
+GRAPHITE = "#1d1f22"
+CREAM = "#fbf6ea"
+AMBER = "#c46a12"        # fills/strokes only – too dark for text on graphite
+AMBER_LIGHT = "#e3a54a"  # text/accent on graphite (softened #e0a030 so it passes the no-neon rule)
+TEAL = "#1f6f6b"
+THEMES = {  # (accent, dark panel) – cream text sits on the dark panel, keep >= 4.5:1
+    "studio": ("#e3a54a", "#1d1f22"),
+    "teal": ("#e3a54a", "#1f6f6b"),
 }
-# Country palette (30 Nov 2026, Dylan: "lose the neon, go with browns and greens"):
-# saddle leather, moss, brass, bottle green, tweed oat, claret – one colour per slide
-COUNTRY = [("#6b4226", "#fdf8ee"), ("#4e6a3d", "#fdf8ee"), ("#b8893f", "#2e2419"), ("#2f4a32", "#fdf8ee"),
-           ("#d8c7a0", "#2e2419"), ("#7a2e2a", "#fdf8ee")]
-SPOOKY = [("#9a4f22", "#fdf8ee"), ("#4b2e3f", "#fdf8ee"), ("#5f6b2e", "#fdf8ee"), ("#2e2419", "#e0a050"),
-          ("#7a2e2a", "#fdf8ee"), ("#d9b25a", "#2e2419")]  # theme "halloween" (muted autumn)
-CYCLES = {"country": COUNTRY, "pop": COUNTRY, "halloween": SPOOKY}
-CSS = """
-@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Nunito+Sans:wght@600;700;800&display=swap');
-* { margin:0; padding:0; box-sizing:border-box; }
-body { width:1080px; height:1350px; font-family:'Nunito Sans', sans-serif; color:#2e2419; }
-.s { width:1080px; height:1350px; position:relative; overflow:hidden; display:flex; flex-direction:column; }
-.label { font-weight:700; letter-spacing:.16em; text-transform:uppercase; font-size:28px; }
-h1, h2 { font-family:'Libre Baskerville', Georgia, serif; font-weight:700; line-height:1.12; letter-spacing:-.01em; }
-p { font-size:40px; line-height:1.4; font-weight:500; }
-.foot { display:flex; align-items:center; gap:16px; font-size:30px; font-weight:700; }
-.foot svg { width:60px; height:60px; }
-.num { font-family:'Libre Baskerville', Georgia, serif; font-weight:700; font-size:150px; line-height:1; }
-"""
+COUNTRY = [  # tip-slide (background, text) cycle – name kept for check_brand.py; studio colours now
+    ("#1d1f22", "#fbf6ea"),
+    ("#1f6f6b", "#fbf6ea"),
+    ("#2a2d31", "#fbf6ea"),
+]
+SPOOKY = []  # retired seasonal cycle (sister site); kept empty so check_brand.py still finds the name
+CYCLES = {"studio": COUNTRY, "teal": COUNTRY}
 
 
-def wrap(body):
-    return f"<!doctype html><html><head><meta charset='utf-8'><style>{CSS}</style></head><body>{body}</body></html>"
+def font(name, size):
+    files = {"head": "manrope-latin-800-normal.woff", "head7": "manrope-latin-700-normal.woff",
+             "body": "inter-latin-400-normal.woff", "semi": "inter-latin-600-normal.woff",
+             "bold": "inter-latin-700-normal.woff"}
+    return ImageFont.truetype(str(FONT_DIR / files[name]), size)
 
 
-def cover(p, a, b):
-    img = ""
-    if p.get("photo"):
-        data = base64.b64encode((ROOT / "static" / "photos" / p["photo"]).read_bytes()).decode()
-        img = f"background:url(data:image/jpeg;base64,{data}) center/cover;"
-    return wrap(f"""
-<div class="s" style="{img or f'background:{a};'}">
-  <div style="background:#fbf6ea;margin:70px;padding:64px 60px;border-radius:32px;border-bottom:12px solid {b};">
-    <div class="label" style="color:{b};">{html.escape(p['label'])}</div>
-    <h1 style="font-size:{p.get('size', 96)}px;margin-top:24px;">{html.escape(p['headline'])}</h1>
-    <p style="margin-top:24px;color:#6b665d;font-size:36px;">{html.escape(p['sub'])}</p>
-  </div>
-  <div style="flex:1"></div>
-  <div class="foot" style="margin:0 0 56px 70px;align-self:flex-start;background:rgba(250,246,239,.95);border-radius:999px;padding:12px 28px 12px 14px;">{LOGO}<span>Swipe for the list →</span></div>
-</div>""")
+def wrap(d, text, f, width):
+    lines = []
+    for para in text.split("\n"):
+        cur = ""
+        for w in para.split():
+            t = (cur + " " + w).strip()
+            if d.textlength(t, font=f) <= width:
+                cur = t
+            else:
+                if cur:
+                    lines.append(cur)
+                cur = w
+        lines.append(cur)
+    return lines
 
 
-def photo_css(name):
-    data = base64.b64encode((ROOT / "static" / "photos" / name).read_bytes()).decode()
-    return f"background:url(data:image/jpeg;base64,{data}) center/cover;"
+def block(d, xy, text, f, fill, width, gap=1.18):
+    x, y = xy
+    for ln in wrap(d, text, f, width):
+        d.text((x, y), ln, font=f, fill=fill)
+        y += int(f.size * gap)
+    return y
 
 
-def tip(i, n, t, a, b, pop=None):
-    bg, fg, sub = "#fbf6ea", "#2e2419", "#4a4740"
-    if pop:
-        bg, fg = pop[(i - 1) % len(pop)]
-        sub = fg
-    foot = f'''<div class="foot" style="justify-content:space-between;color:{fg};"><span style="display:flex;align-items:center;gap:16px;">{LOGO}Loop &amp; Fader</span><span style="opacity:.75;">{i}/{n}</span></div>'''
-    badge_bg, badge_fg, badge_bd = ("#fbf6ea", "#2e2419", "#b8893f") if pop else ("#fbf6ea", b, a)
-    if t.get("photo"):  # photo top, text below
-        return wrap(f"""
-<div class="s" style="background:{bg};">
-  <div style="height:780px;{photo_css(t['photo'])}position:relative;">
-    <div class="num" style="position:absolute;left:70px;bottom:-60px;background:{badge_bg};color:{badge_fg};font-size:110px;width:170px;height:170px;border-radius:50%;display:flex;align-items:center;justify-content:center;border:8px solid {badge_bd};transform:rotate(-8deg);">{i}</div>
-  </div>
-  <div style="flex:1;display:flex;flex-direction:column;padding:130px 80px 70px;color:{fg};">
-    <h2 style="font-size:72px;">{html.escape(t['title'])}</h2>
-    <p style="color:{sub};font-size:42px;margin-top:28px;">{html.escape(t['text'])}</p>
-    <div style="flex:1"></div>
-    {foot}
-  </div>
-</div>""")
-    return wrap(f"""
-<div class="s" style="background:{bg};color:{fg};padding:110px 90px 80px;">
-  <div style="flex:.6"></div>
-  <div class="num" style="background:{badge_bg};color:{badge_fg};width:200px;height:200px;border-radius:50%;display:flex;align-items:center;justify-content:center;border:8px solid {badge_bd};transform:rotate(-8deg);">{i}</div>
-  <h2 style="font-size:84px;margin-top:50px;">{html.escape(t['title'])}</h2>
-  <p style="color:{sub};font-size:46px;margin-top:40px;">{html.escape(t['text'])}</p>
-  <div style="flex:1"></div>
-  {foot}
-</div>""")
+def fit(d, text, name, size, width, max_lines, minimum=44):
+    while size > minimum:
+        f = font(name, size)
+        if len(wrap(d, text, f, width)) <= max_lines:
+            return f
+        size -= 4
+    return font(name, minimum)
 
 
-def end(p, a, b):
-    return wrap(f"""
-<div class="s" style="background:{b};color:#fbf6ea;padding:120px 90px 90px;">
-  <h2 style="font-size:88px;">The full guide is one tap away</h2>
-  <p style="margin-top:44px;opacity:.95;">{html.escape(p.get("end_text", "Prices, retailers and the details are on our website – tap the link in our bio."))}</p>
-  <p style="margin-top:36px;opacity:.95;">Save this post for later ↓</p>
-  <div style="flex:1"></div>
-  <div class="foot" style="background:#fbf6ea;color:#2e2419;border-radius:999px;padding:12px 28px 12px 14px;align-self:flex-start;">{LOGO}<span>loopandfader.co.uk</span></div>
-</div>""")
+def logo(d, x, y, s=64):
+    """The site logo (static/logo.svg) redrawn: loop ring + fader cap."""
+    k = s / 64
+    d.rounded_rectangle([x, y, x + s, y + s], radius=14 * k, fill=GRAPHITE, outline="#3a3d42", width=2)
+    d.ellipse([x + 12 * k, y + 20 * k, x + 36 * k, y + 44 * k], outline="#e0a030", width=max(3, int(5 * k)))
+    d.rounded_rectangle([x + 42 * k, y + 12 * k, x + 47 * k, y + 52 * k], radius=2.5 * k, fill="#5b6068")
+    d.rounded_rectangle([x + 37 * k, y + 34 * k, x + 52 * k, y + 42 * k], radius=2 * k, fill=AMBER)
 
 
-def story(p, a, b):
-    """1080x1920 Story built around a Link sticker. Business Suite drops the sticker at the image
-    centre (~y 960) and agents can't drag it, so the layout leaves that band clear:
-    headline card (top) -> "Tap the link" + arrow -> empty sticker band (~880-1040) -> photo panel.
-    Safe zones: nothing important in the top 120px or bottom 250px (Instagram UI)."""
-    bg = photo_css(p["photo"]) if p.get("photo") else f"background:{a};"
-    hook = p.get("story_hook") or f"All {len(p['tips'])} ideas + the details in our full guide"
-    return f"""<!doctype html><html><head><meta charset='utf-8'><style>{CSS}
-body {{ height:1920px; background:#fbf6ea; }}</style></head><body>
-<div style="width:1080px;height:1920px;position:relative;overflow:hidden;background:#fbf6ea;">
-  <div style="position:absolute;left:0;right:0;top:0;height:10px;background:#2f4a32;border-bottom:4px dashed #b8893f;"></div>
-  <div style="position:absolute;left:60px;right:60px;top:140px;background:#fff;padding:48px 52px 52px;border-radius:34px;box-shadow:12px 12px 0 {b};">
-    <div class="label" style="color:{b};font-size:26px;">{html.escape(p['label'])}</div>
-    <h1 style="font-size:{min(p.get('size', 96), 84)}px;margin-top:20px;">{html.escape(p['headline'])}</h1>
-    <p style="margin-top:18px;color:#6b665d;font-size:32px;">{html.escape(p['sub'])}</p>
-  </div>
-  <div style="position:absolute;left:60px;right:60px;top:700px;text-align:center;">
-    <h2 style="font-size:78px;color:#2e2419;">Tap the link <span style="color:#8b5a2b;">↓</span></h2>
-    <p style="margin-top:10px;font-size:34px;line-height:1.25;color:#2e2419;font-weight:700;">{html.escape(hook)}</p>
-  </div>
-  <div style="position:absolute;left:40px;right:40px;top:1080px;height:600px;border-radius:44px;{bg}box-shadow:14px 14px 0 {b};"></div>
-</div></body></html>"""
+def footer(d, n=None, total=None):
+    logo(d, 72, H - 132, 60)
+    d.text((150, H - 124), "Loop & Fader", font=font("head", 30), fill=CREAM)
+    d.text((150, H - 84), "loopandfader.co.uk", font=font("body", 24), fill="#c9ccd1")
+    if n:
+        t = f"{n}/{total}"
+        d.text((W - 72 - d.textlength(t, font=font("semi", 28)), H - 108), t, font=font("semi", 28), fill="#c9ccd1")
+
+
+def fader_motif(d, x, y, h, pos, colour):
+    d.rounded_rectangle([x - 5, y, x + 5, y + h], radius=5, fill="#3a3d42")
+    cy = y + h * (1 - pos)
+    d.rounded_rectangle([x - 30, cy - 16, x + 30, cy + 16], radius=6, fill=colour)
+    d.line([x - 22, cy, x + 22, cy], fill=GRAPHITE, width=3)
+
+
+def cover(post):
+    acc, bg = THEMES[post.get("theme", "studio")]
+    im = Image.new("RGB", (W, H), bg)
+    d = ImageDraw.Draw(im)
+    for i, p in enumerate((0.85, 0.35, 0.6)):  # decorative channel faders
+        fader_motif(d, 840 + i * 75, 140, 300, p, AMBER if i != 1 else ("#5b6068" if bg == TEAL else TEAL))
+    lab = post["label"].upper()
+    lf = font("bold", 28)
+    lw = d.textlength(lab, font=lf)
+    d.rounded_rectangle([72, 150, 72 + lw + 48, 206], radius=28, fill=acc)
+    d.text((96, 161), lab, font=lf, fill=GRAPHITE)
+    hf = fit(d, post["headline"], "head", 104, 936, 5)
+    y = block(d, (72, 500), post["headline"], hf, CREAM, 936, 1.08)
+    block(d, (72, y + 36), post["sub"], font("body", 40), "#d7dade", 900, 1.3)
+    d.text((72, H - 220), "Swipe", font=font("semi", 32), fill=acc)
+    ax = 72 + d.textlength("Swipe", font=font("semi", 32)) + 18
+    d.line([ax, H - 200, ax + 50, H - 200], fill=acc, width=5)
+    d.polygon([(ax + 50, H - 212), (ax + 66, H - 200), (ax + 50, H - 188)], fill=acc)
+    footer(d)
+    return im
+
+
+def knob(d, cx, cy, r, val, label, hot):
+    d.ellipse([cx - r, cy - r, cx + r, cy + r], fill="#2a2d31", outline="#5b6068", width=4)
+    ang = math.radians(225 - 270 * val)  # 0 = 7 o'clock (fully cut), 0.5 = 12 o'clock (flat), 1 = 5 o'clock
+    x2, y2 = cx + (r - 8) * math.cos(ang), cy - (r - 8) * math.sin(ang)
+    d.line([cx, cy, x2, y2], fill=AMBER_LIGHT if hot else CREAM, width=7)
+    lf = font("semi", 20)
+    d.text((cx + r + 12, cy - 12), label, font=lf, fill="#c9ccd1")
+
+
+def mixer(d, x, y, spec):
+    """Two hand-drawn channel strips (A, B): HI/MID/LOW knobs above a channel fader."""
+    for i, ch in enumerate(("a", "b")):
+        s = spec[ch]
+        cx = x + 130 + i * 290
+        d.rounded_rectangle([cx - 115, y, cx + 115, y + 600], radius=18, fill="#141618", outline="#3a3d42", width=2)
+        tf = font("head", 32)
+        t = f"DECK {ch.upper()}"
+        d.text((cx - d.textlength(t, font=tf) / 2, y + 18), t, font=tf, fill=AMBER_LIGHT if ch == "a" else "#7fc4bf")
+        for j, band in enumerate(("hi", "mid", "low")):
+            v = s.get(band, 0.5)
+            knob(d, cx - 20, y + 110 + j * 100, 34, v, band.upper(), abs(v - 0.5) > 0.05)
+        fy = y + 420
+        d.rounded_rectangle([cx - 5, fy, cx + 5, fy + 150], radius=5, fill="#3a3d42")
+        cy = fy + 150 * (1 - s.get("fader", 1))
+        d.rounded_rectangle([cx - 30, cy - 14, cx + 30, cy + 14], radius=5, fill=AMBER)
+    if spec.get("note"):
+        block(d, (x, y + 620), spec["note"], font("semi", 26), "#c9ccd1", 580, 1.25)
+
+
+def tip(post, i, n, slide):
+    cyc = CYCLES[post.get("theme", "studio")]
+    bg, fg = cyc[(i - 1) % len(cyc)]
+    acc = THEMES[post.get("theme", "studio")][0]
+    im = Image.new("RGB", (W, H), bg)
+    d = ImageDraw.Draw(im)
+    d.text((72, 100), f"{i:02d}", font=font("head", 96), fill=acc)
+    tf = fit(d, slide["title"], "head", 64, 936, 3, 40)
+    y = block(d, (72, 240), slide["title"], tf, fg, 936, 1.1)
+    dia = slide.get("diagram")
+    if dia and dia["type"] == "mixer":
+        block(d, (72, y + 30), slide["text"], font("body", 31), "#e4e6e9", 330, 1.36)
+        mixer(d, 430, y + 30, dia)
+    else:
+        y2 = block(d, (72, y + 30), slide["text"], font("body", 40), "#e4e6e9", 936, 1.36)
+        if dia and dia["type"] == "big":
+            bf = font("head", 240)
+            t = dia["text"]
+            d.text((W - 72 - d.textlength(t, font=bf), max(y2 + 20, 760)), t, font=bf, fill=acc)
+        else:  # hand-drawn tick for checklist slides
+            d.line([(760, 930), (830, 1000), (980, 820)], fill=acc, width=28, joint="curve")
+    footer(d, i, n)
+    return im
+
+
+def end(post):
+    acc, bg = THEMES[post.get("theme", "studio")]
+    im = Image.new("RGB", (W, H), bg)
+    d = ImageDraw.Draw(im)
+    logo(d, 72, 200, 150)
+    y = block(d, (72, 420), "Follow @loopandfader for more", font("head", 88), CREAM, 936, 1.08)
+    block(d, (72, y + 30), "Beginner DJ and home-studio help, in plain English.", font("body", 40), "#d7dade", 900, 1.3)
+    if post.get("guide"):
+        d.rounded_rectangle([72, 950, 1008, 1120], radius=22, fill=acc)
+        d.text((110, 975), "Full guide – link in bio", font=font("bold", 30), fill=GRAPHITE)
+        block(d, (110, 1022), post.get("guide_label", ""), font("head", 36), GRAPHITE, 860)
+    else:
+        d.text((72, 1000), "Save this · Send it to a DJ mate", font=font("semi", 36), fill=acc)
+    footer(d)
+    return im
+
+
+def render(post):
+    out = OUT / post["week"] / post["slug"]
+    out.mkdir(parents=True, exist_ok=True)
+    for old in out.glob("*.png"):
+        old.unlink()
+    n = len(post["slides"])
+    slides = [cover(post)] + [tip(post, i + 1, n, s) for i, s in enumerate(post["slides"])] + [end(post)]
+    for k, im in enumerate(slides, 1):
+        im.save(out / f"{k:02d}.png", optimize=True)
+    (out / "caption.txt").write_text(post["caption"] + "\n")
+    return out, len(slides)
 
 
 def main():
-    posts = json.loads((ROOT / "ops" / "instagram" / "posts.json").read_text())
-    args = sys.argv[1:]
-    story_only = "--story" in args
-    only = set(a for a in args if not a.startswith("--"))
-    with sync_playwright() as pw:
-        browser = pw.chromium.launch()
-        page = browser.new_page(viewport={"width": 1080, "height": 1350})
-        spage = browser.new_page(viewport={"width": 1080, "height": 1920})
-        for p in posts:
-            if only and p["slug"] not in only:
-                continue
-            a, b = THEMES[p.get("theme", "country")]
-            d = OUT / p["week"] / p["slug"]
-            d.mkdir(parents=True, exist_ok=True)
-            if not story_only:
-                slides = [cover(p, a, b)]
-                slides += [tip(i, len(p["tips"]), t, a, b, CYCLES.get(p.get("theme", "country"))) for i, t in enumerate(p["tips"], 1)]
-                slides.append(end(p, a, b))
-                for k, s in enumerate(slides, 1):
-                    page.set_content(s, wait_until="networkidle")
-                    page.wait_for_timeout(250)
-                    page.screenshot(path=str(d / f"{k:02d}.png"))
-                (d / "caption.txt").write_text(p["caption"].strip() + "\n")
-                print("rendered", p["slug"], len(slides), "slides")
-            if story_only and p.get("story") and p["slug"] not in only:
-                print("kept hand-made story", p["slug"])
-                continue
-            spage.set_content(story(p, a, b), wait_until="networkidle")
-            spage.wait_for_timeout(250)
-            spage.screenshot(path=str(d / "story.png"))
-            print("rendered", p["slug"], "story.png")
-        browser.close()
-    write_index(posts)
-
-
-def write_index(posts):
-    """Phone page: newest week first; tap-and-hold to save each slide, caption in a box to copy."""
-    blocks = []
-    for p in sorted(posts, key=lambda x: (bool(x.get("posted", False)), x.get("day", x["week"]))):
-        d = OUT / p["week"] / p["slug"]
-        if not d.exists():
+    posts = json.loads(POSTS.read_text())
+    want = {a for a in sys.argv[1:] if not a.startswith("-")}
+    for p in posts:
+        if want and p["slug"] not in want:
             continue
-        imgs = "".join(f'<img src="{p["week"]}/{p["slug"]}/{f.name}?v={int(f.stat().st_mtime)}" loading="lazy" alt="slide {f.stem}">'
-                       for f in sorted(d.glob("[0-9]*.png")))
-        st = d / "story.png"
-        story_html = (f'<div class="story"><img src="{p["week"]}/{p["slug"]}/story.png?v={int(st.stat().st_mtime)}" loading="lazy" alt="Story">'
-                      f'<p><b>Then the Story:</b> Post the carousel, then share a Story with a Link sticker → '
-                      f'<a href="{html.escape(p["guide"])}">{html.escape(p["guide"])}</a> (the only clickable link Instagram allows). '
-                      'Save this image, add it as a Story, tap the sticker icon → Link, paste the guide URL and drop the sticker on the dashed box.</p></div>'
-                      if st.exists() and p.get("guide") else "")
-        when = f"Post on {dt.date.fromisoformat(p['day']).strftime('%a %-d %b')}" if p.get("day") else f"Post week of {p['week']}"
-        if p.get("posted"):
-            when = "Posted ✓"
-        blocks.append(f"""<section><h2>{when}: {html.escape(p['headline'])}</h2>
-<p class="m">{len(list(d.glob('[0-9]*.png')))} slides – save them in order, post as one carousel.</p>
-<div class="row">{imgs}</div>
-{story_html}
-{f'<p class="m"><a href="{p["week"]}/{p["slug"]}/reel.mp4" download>⬇ Reel version (video, 9:16)</a> – post it as a Reel too, a day or two after the carousel, and add a trending sound in Instagram.</p>' if (d / "reel.mp4").exists() else ""}
-<textarea readonly onclick="this.select()">{html.escape(p['caption'].strip())}</textarea></section>""")
-    (OUT / "index.html").write_text(f"""<!doctype html><html lang="en-GB"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
-<title>Instagram posts – Loop &amp; Fader</title><style>
-body{{font-family:system-ui,sans-serif;margin:0;padding:16px;background:#fbf6ea;color:#2e2419}}
-section{{margin:0 0 40px}} h2{{font-size:18px}} .m{{color:#6b665d;font-size:14px}}
-.row{{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory}} .row img{{width:78vw;max-width:360px;scroll-snap-align:start;border-radius:8px}}
-.story{{display:flex;gap:12px;align-items:flex-start;margin-top:12px;background:#fff;border-radius:10px;padding:10px}} .story img{{width:34vw;max-width:180px;border-radius:8px;flex:none}} .story p{{margin:0;font-size:14px;word-break:break-word}}
-textarea{{width:100%;height:220px;margin-top:10px;font:15px system-ui;padding:10px;border-radius:8px;border:1px solid #ccc;box-sizing:border-box}}
-</style></head><body><h1>Instagram posts to schedule</h1>
-<p class="m">Next post first. For each post: save the slides (tap and hold), then in Instagram or Meta Business Suite add them as one carousel and paste the caption. Then share the Story image with a Link sticker to the guide – carousel slides can't carry clickable links.</p>
-{''.join(blocks)}</body></html>""")
+        out, k = render(p)
+        print(f"{p['slug']}: {k} slides → {out.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":

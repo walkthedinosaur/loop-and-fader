@@ -1,0 +1,72 @@
+[
+  {
+    "slug": "bass-swap",
+    "week": "2026-12-14",
+    "theme": "studio",
+    "label": "Transition of the week",
+    "headline": "The bass swap: the one EQ move every mix is built on",
+    "sub": "Four steps. Works on any 2-channel controller.",
+    "slides": [
+      {"title": "Kill B's bass before you start it", "text": "Turn Deck B's LOW knob fully down. Channel fader down. Cue it in your headphones.",
+       "diagram": {"type": "mixer", "a": {"hi": 0.5, "mid": 0.5, "low": 0.5, "fader": 1}, "b": {"hi": 0.5, "mid": 0.5, "low": 0, "fader": 0}, "note": "A plays as normal. B is ready, bass off."}},
+      {"title": "Start B on a new phrase, fader up", "text": "Press play on the first beat of a phrase in A, then bring B's fader up. You hear B's hats and percussion on top.",
+       "diagram": {"type": "mixer", "a": {"hi": 0.5, "mid": 0.5, "low": 0.5, "fader": 1}, "b": {"hi": 0.5, "mid": 0.5, "low": 0, "fader": 1}, "note": "Two tracks, one bassline – no muddy rumble."}},
+      {"title": "Swap the bass on the next phrase", "text": "In one smooth move: A's LOW down, B's LOW up. Count the beats so it lands on the 1.",
+       "diagram": {"type": "mixer", "a": {"hi": 0.5, "mid": 0.5, "low": 0, "fader": 1}, "b": {"hi": 0.5, "mid": 0.5, "low": 0.5, "fader": 1}, "note": "B now owns the low end."}},
+      {"title": "Fade A out", "text": "Over the next phrase, pull A's fader down (or ease its HI and MID down first). Then reset A's EQ to flat.",
+       "diagram": {"type": "mixer", "a": {"hi": 0.5, "mid": 0.5, "low": 0, "fader": 0}, "b": {"hi": 0.5, "mid": 0.5, "low": 0.5, "fader": 1}, "note": "Done. Practise it ten times and it's yours."}}
+    ],
+    "guide": "https://loopandfader.co.uk/guides/your-first-dj-mix.html",
+    "guide_label": "Your first DJ mix, step by step",
+    "caption": "Two basslines at once = mud. The bass swap fixes it 🎛️\n\nKill the incoming track's LOW, bring it in on a phrase, then swap the bass over in one move on the next phrase. It's the transition almost every other one is built on.\n\nSave this for your next practice session – and tell us: what transition do you want broken down next?\n\nFull step-by-step guide at loopandfader.co.uk – link in bio.\n\n#djtips #learntodj #bedroomdj #djing #mixing #djcontroller #eqmixing #djlife #housemusic #beginnerdj"
+  },
+  {
+    "slug": "bedroom-dj-when",
+    "week": "2026-12-14",
+    "theme": "teal",
+    "label": "DJ fails",
+    "headline": "You know you're a bedroom DJ when…",
+    "sub": "Tag the mate who's done number 3.",
+    "slides": [
+      {"title": "You pressed play on the wrong deck", "text": "The one time your mates were watching. Two drops, zero rhythm, total silence after.", "diagram": {"type": "big", "text": "?!"}},
+      {"title": "Your headphones were on backwards", "text": "You spent three minutes cueing a track that was already playing out loud.", "diagram": {"type": "big", "text": "L R"}},
+      {"title": "Sync was off the whole time", "text": "You thought you'd nailed beatmatching. You had not.", "diagram": {"type": "big", "text": "SYNC"}},
+      {"title": "\"One more tune\" – it's now 2am", "text": "Your neighbours know the drop better than you do.", "diagram": {"type": "big", "text": "2AM"}},
+      {"title": "Your cue point is 4 beats early", "text": "Every. Single. Time. And you only notice when it's live.", "diagram": {"type": "big", "text": "CUE"}}
+    ],
+    "caption": "Every DJ has a train-wreck story. These are ours 😅\n\nWrong deck, backwards headphones, sync quietly switched off… it happens to everyone who's ever touched a controller. That's how you learn.\n\nWhich one have you done? Drop the number below – or tag the mate who's guilty of all five.\n\n#djlife #bedroomdj #djfails #djhumour #djing #learntodj #djcontroller #djmemes"
+  },
+  {
+    "slug": "christmas-controller-checklist",
+    "week": "2026-12-14",
+    "theme": "studio",
+    "label": "Gear · Christmas set-up",
+    "headline": "Getting a DJ controller for Christmas? Do this first",
+    "sub": "A 5-step checklist so it works the moment it's unwrapped.",
+    "slides": [
+      {"title": "Install the software before the big day", "text": "Most beginner controllers come with free DJ software. Check which one yours works with on the maker's site and get it installed and updated now – downloads on Christmas morning are slow."},
+      {"title": "Use the USB cable from the box", "text": "Plug the controller straight into your laptop. Skip USB hubs and adapters on your first go – they're the usual suspects when nothing lights up."},
+      {"title": "Headphones go in the controller", "text": "Not the laptop. The controller's headphone socket is what lets you hear the next track before the room does."},
+      {"title": "Speakers go in the master out", "text": "Check what sockets your speakers take (RCA, 3.5 mm, XLR) and what the controller's master out has, so you can buy the right cable before the shops shut."},
+      {"title": "Have some music ready – legally", "text": "Get a handful of tracks you own or can legally DJ with into the software's library before you start. Two tracks is enough for your first mix."}
+    ],
+    "guide": "https://loopandfader.co.uk/guides/how-to-set-up-ddj-flx4.html",
+    "guide_label": "Set-up guides: DDJ-FLX4 and Hercules Inpulse 300 MK2",
+    "caption": "New controller under the tree? Don't spend Christmas Day staring at a progress bar 🎄\n\nFive things to sort before you unwrap it: software, the right cable, headphones, speakers and some music to play.\n\nSave this and send it to whoever's buying (or getting) one this year.\n\nStep-by-step set-up guides for the DDJ-FLX4 and Hercules Inpulse 300 MK2 at loopandfader.co.uk – link in bio.\n\n#ad – our guide contains affiliate links\n\n#djcontroller #learntodj #bedroomdj #djsetup #ddjflx4 #djtips #christmasgifts #beginnerdj #djing"
+  },
+  {
+    "slug": "this-or-that-dj",
+    "week": "2026-12-14",
+    "theme": "teal",
+    "label": "This or that?",
+    "headline": "This or that? Bedroom DJ edition",
+    "sub": "Four questions. Answer in the comments: 1A, 2B…",
+    "slides": [
+      {"title": "A: Sync on  ·  B: Sync off", "text": "Is sync a smart tool or a crutch? No wrong answers (OK, maybe some).", "diagram": {"type": "big", "text": "1"}},
+      {"title": "A: Long blends  ·  B: Quick cuts", "text": "Two minutes of two tracks together, or straight in on the drop?", "diagram": {"type": "big", "text": "2"}},
+      {"title": "A: One ear  ·  B: Both ears", "text": "How do you wear your headphones when you cue?", "diagram": {"type": "big", "text": "3"}},
+      {"title": "A: Practise at night  ·  B: Weekend mornings", "text": "When does the best mixing happen in your house?", "diagram": {"type": "big", "text": "4"}}
+    ],
+    "caption": "This or that – bedroom DJ edition 🎧\n\nSync or no sync? Long blends or quick cuts? One ear or two?\n\nAnswer all four in the comments (like 1A, 2B, 3A, 4B) and see who mixes like you.\n\n#djlife #bedroomdj #djing #djcommunity #learntodj #djcontroller #mixing #djtips"
+  }
+]
