@@ -3,8 +3,8 @@
 ## Content mix (Instagram pillars, running tally)
 | Week of | Humour (a) | Transition (b) | Gear (c) | Tips (d) | Community (e) |
 |---|---|---|---|---|---|
-| 14 Dec 2026 | 1 | 1 | 1 | 1 | 1 |
-Order so far: b → a → c → e → d. Next: b (transition) for Mon 21 Dec, then rotate without back-to-back repeats.
+| 14 Dec 2026 | 2 | 2 | 1 | 1 | 2 |
+Order so far (by date): a, b, c, e (all 15 Dec) → b Wed 16 → d Fri 18 → a Sat 19 → e Sun 20. Next: c (gear) or d for Mon 21 Dec, then rotate without back-to-back repeats.
 15 Dec 2026 (afternoon run): the 4 IG posts + 2 FB posts queued this morning for 16–19 Dec were all PUBLISHED on 15 Dec between 11:31 and 12:38 UTC (Buffer shows status sent; the humour post as shareNow). Dylan published them himself to fill the empty page (not a fault; L-18 closed). Their times below are what was planned, not what happened. Only FB Sun 20 Dec stayed queued.
 Metrics: none yet – start leaning the mix once 2+ weeks of IG posts have metrics (from ~29 Dec).
 
@@ -29,3 +29,6 @@ Graphics: ops/social/ig_posts.json → python3 tools/make_ig.py → static/socia
 - 15 Dec 2026 (extra run) · Pinterest · DJ Gear for Beginners (Ad) · how-to-set-up-ddj-flx4 · Sat 19 Dec 13:40 · 6b21377eb7759daa2b420b36
 - 15 Dec 2026 (extra run) · Facebook · guide link (Ad) · do-i-need-dj-headphones · Thu 17 Dec 12:15 · 6b213780ca9abb0f9ab849bf
 Note (extra run): actual send times in Buffer for this morning's batch – IG humour 15 Dec 11:33 (shareNow), FB best-beginner-dj-controllers-uk 12:33, FB how-to-set-up-ddj-flx4 12:33, IG bass-swap / Christmas checklist / this-or-that 12:38. IG this week = 4 sent today + tips Fri 18 Dec. Pinterest this week = 5 pins (16–20 Dec).
+- 15 Dec 2026 (Dylan: fill the empty slots) · Instagram · b Transition (echo out) · – · Wed 16 Dec 18:39 · 6b2147a19367833ada6fa76b
+- 15 Dec 2026 (Dylan: fill the empty slots) · Instagram · a Humour (5 stages of a train-wreck) · – · Sat 19 Dec 11:40 · 6b2147a2e41235971b16b350
+- 15 Dec 2026 (Dylan: fill the empty slots) · Instagram · e Community (first DJ set-up, Christmas) · – · Sun 20 Dec 19:05 · 6b2147a29367833ada6fa781
