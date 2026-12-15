@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Preview: photo-led refresh | Loop &amp; Fader</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--g:#16181b;--g2:#1d1f22;--cr:#fbf6ea;--am:#e3a54a;--te:#1f6f6b;--mu:#b9b2a4}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--g);color:var(--cr);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Manrope,sans-serif;font-weight:800;line-height:1.05;margin:0}
+a{color:inherit}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.note{background:var(--am);color:var(--g);font-weight:700;font-size:14px;text-align:center;padding:10px 16px}
+.sec-h{max-width:1200px;margin:72px auto 18px;padding:0 20px}
+.sec-h h2{font-size:clamp(26px,4vw,40px)}
+.sec-h p{color:var(--mu);margin:8px 0 0;max-width:70ch}
+/* site header */
+.hdr{position:absolute;top:0;left:0;right:0;z-index:2}
+.hdr .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:18px;padding-bottom:18px;gap:16px;flex-wrap:wrap}
+.brand{font-family:Manrope;font-weight:800;font-size:22px;display:flex;gap:10px;align-items:center;text-decoration:none}
+.brand i{width:32px;height:32px;border-radius:8px;background:var(--am);display:inline-block}
+.nav{display:flex;gap:20px;font-weight:600;font-size:15px;flex-wrap:wrap}.nav a{text-decoration:none}
+/* hero */
+.hero{position:relative;min-height:min(88vh,760px);display:flex;align-items:flex-end}
+.hero>img{position:absolute;inset:0}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,24,27,.55) 0%,rgba(22,24,27,.15) 35%,rgba(22,24,27,.92) 100%)}
+.hero .wrap{position:relative;z-index:1;padding-bottom:64px;padding-top:120px;width:100%}
+.hero h1{font-size:clamp(40px,7vw,80px);max-width:13ch;letter-spacing:-.02em}
+.hero h1 span{color:var(--am)}
+.hero p{font-size:clamp(17px,2vw,20px);max-width:52ch;color:#efe8da;margin:18px 0 26px}
+.btn{display:inline-block;background:var(--am);color:var(--g);font-weight:700;padding:14px 22px;border-radius:10px;text-decoration:none;margin-right:10px}
+.btn.ghost{background:rgba(255,255,255,.12);color:var(--cr);backdrop-filter:blur(6px)}
+/* start here tiles */
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:-40px;position:relative;z-index:1}
+.tile{position:relative;aspect-ratio:3/4;border-radius:16px;overflow:hidden;text-decoration:none}
+.tile:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(10,10,12,.88))}
+.tile b{position:absolute;left:16px;right:16px;bottom:14px;z-index:1;font-family:Manrope;font-size:20px;line-height:1.15}
+.tile small{display:block;font:600 13px Inter;color:var(--am);margin-bottom:4px}
+/* guide cards */
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.card{background:var(--g2);border-radius:16px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column}
+.card .ph{aspect-ratio:16/10;position:relative}
+.card .ph span{position:absolute;left:12px;top:12px;background:var(--am);color:var(--g);font-weight:700;font-size:13px;padding:4px 10px;border-radius:999px}
+.card .bd{padding:18px 20px 22px}
+.card h3{font-size:21px;margin-bottom:8px}.card p{color:var(--mu);font-size:15px;margin:0}
+.card.big{grid-column:span 2;flex-direction:row}.card.big .ph{flex:1.3;aspect-ratio:auto;min-height:320px}.card.big .bd{flex:1;align-self:center;padding:28px}.card.big h3{font-size:30px}
+/* booth strip */
+.strip{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:220px 220px;gap:10px}
+.strip div{border-radius:14px;overflow:hidden}.strip div:first-child{grid-row:span 2}
+.band{background:var(--te);margin-top:72px;padding:56px 0}
+.band .wrap{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+.band .ph{aspect-ratio:4/3;border-radius:16px;overflow:hidden}
+.band h2{font-size:clamp(28px,4vw,44px)}.band p{color:#dfeee9;font-size:18px}
+/* instagram */
+.ig{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.post{aspect-ratio:4/5;border-radius:12px;overflow:hidden;position:relative;font-family:Manrope}
+.post>img{position:absolute;inset:0}
+.cap{color:var(--mu);font-size:14px;margin-top:10px}
+.cap b{color:var(--cr)}
+.p1:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.1) 30%,rgba(16,17,19,.92))}
+.p1 .t{position:absolute;left:7%;right:7%;bottom:8%;z-index:1}
+.lbl{display:inline-block;background:var(--am);color:var(--g);font:700 clamp(10px,1vw,13px) Inter;padding:4px 9px;border-radius:999px;margin-bottom:10px}
+.p1 h3{font-size:clamp(20px,2.3vw,30px)}
+.swipe{position:absolute;right:6%;top:5%;z-index:1;font:700 12px Inter;background:rgba(0,0,0,.45);padding:4px 9px;border-radius:999px}
+.p2{background:var(--g2);display:flex;flex-direction:column}
+.p2 .top{height:55%;position:relative}
+.p2 .num{position:absolute;left:7%;bottom:-22px;width:46px;height:46px;border-radius:50%;background:var(--am);color:var(--g);display:grid;place-items:center;font-size:22px;font-weight:800}
+.p2 .bot{padding:34px 7% 7%}.p2 h3{font-size:clamp(17px,1.8vw,23px);margin-bottom:8px}.p2 p{font:400 clamp(12px,1.15vw,14px)/1.45 Inter;color:#d9d2c3;margin:0}
+.p3{display:grid;grid-template-rows:1fr 1fr}
+.p3 div{position:relative;overflow:hidden}
+.p3 div b{position:absolute;left:7%;bottom:10%;z-index:1;font-size:clamp(18px,2vw,26px);text-shadow:0 2px 12px rgba(0,0,0,.6)}
+.p3 .vs{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2;width:64px;height:64px;border-radius:50%;background:var(--am);color:var(--g);display:grid;place-items:center;font-size:22px;font-weight:800;border:4px solid var(--g)}
+.p4{background:var(--te);padding:7%;display:flex;flex-direction:column;gap:10px}
+.p4 .ph{flex:1;border-radius:10px;overflow:hidden}
+.p4 h3{font-size:clamp(17px,1.9vw,24px)}
+.p4 ul{margin:0;padding:0;list-style:none;font:600 clamp(11px,1.1vw,14px)/1.5 Inter}
+.p4 li:before{content:"✓ ";color:var(--am)}
+.ad{position:absolute;right:7%;top:5%;font:700 11px Inter;background:rgba(0,0,0,.4);padding:3px 8px;border-radius:999px}
+.feed{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;max-width:520px}
+.feed div{aspect-ratio:4/5;overflow:hidden;position:relative}
+.feed span{position:absolute;left:8px;bottom:8px;right:8px;font:800 13px/1.1 Manrope;text-shadow:0 1px 8px #000}
+.feed .gfx{background:var(--te);display:grid;place-items:center;font:800 15px Manrope;text-align:center;padding:10px}
+.feed .gfx.a{background:var(--am);color:var(--g)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+ul.rules{margin:0;padding-left:20px;color:#e8e1d3}ul.rules li{margin-bottom:8px}
+.credits{color:var(--mu);font-size:13px;columns:2;gap:30px;padding:0;list-style:none}
+footer{padding:60px 0 80px}
+@media(max-width:900px){.tiles,.ig{grid-template-columns:repeat(2,minmax(0,1fr))}.cards{grid-template-columns:1fr}.card.big{grid-column:auto;flex-direction:column}.card.big .ph{min-height:220px}.band .wrap,.two{grid-template-columns:1fr}.strip{grid-template-rows:160px 160px}.credits{columns:1}}
+@media(max-width:520px){.strip{grid-template-columns:1fr 1fr;grid-template-rows:200px 130px 130px}.strip div:first-child{grid-column:span 2;grid-row:auto}.nav{display:none}}
+</style>
+</head>
+<body>
+<div class="note">Preview only, not the live homepage. Nothing on loopandfader.co.uk has changed.</div>
+
+<!-- ============ 1. HOMEPAGE ============ -->
+<section class="hero">
+  <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?fm=jpg&q=75&w=2000&auto=format&fit=crop" alt="A DJ silhouetted behind red-lit decks">
+  <header class="hdr"><div class="wrap"><a class="brand" href="#"><i></i>Loop &amp; Fader</a><nav class="nav"><a href="#">Guides</a><a href="#">Key &amp; BPM finder</a><a href="#">About</a></nav></div></header>
+  <div class="wrap">
+    <h1>Start mixing <span>without wasting money.</span></h1>
+    <p>Plain-English guides to DJ controllers, home studio kit, software and technique, with UK prices and what actually matters at each step.</p>
+    <a class="btn" href="#">Browse the guides</a><a class="btn ghost" href="#">Got a controller for Christmas?</a>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="tiles">
+    <a class="tile" href="#"><img src="https://images.unsplash.com/photo-1553190842-24c3f93ba116?fm=jpg&q=75&w=700&auto=format&fit=crop" alt=""><b><small>Step 1</small>Set up your controller</b></a>
+    <a class="tile" href="#"><img src="https://images.unsplash.com/photo-1713791326563-05d43383d939?fm=jpg&q=75&w=700&auto=format&fit=crop" alt=""><b><small>Step 2</small>Pick your DJ software</b></a>
+    <a class="tile" href="#"><img src="https://images.unsplash.com/photo-1587731556938-38755b4803a6?fm=jpg&q=75&w=700&auto=format&fit=crop" alt=""><b><small>Step 3</small>Get music legally</b></a>
+    <a class="tile" href="#"><img src="https://images.unsplash.com/photo-1618409698966-6caa2b95733a?fm=jpg&q=75&w=700&auto=format&fit=crop" alt=""><b><small>Step 4</small>Your first mix</b></a>
+  </div>
+</div>
+
+<div class="sec-h"><h2>Latest guides</h2></div>
+<div class="wrap cards">
+  <a class="card big" href="#"><div class="ph"><img src="https://images.unsplash.com/photo-1682006294765-45c81d7f366d?fm=jpg&q=75&w=1200&auto=format&fit=crop" alt=""><span>DJ gear</span></div><div class="bd"><h3>Best beginner DJ controllers UK: the budget ladder</h3><p>What to buy at £100, £250 and £400, and what you can skip.</p></div></a>
+  <a class="card" href="#"><div class="ph"><img src="https://images.unsplash.com/photo-1538505135222-6238e66e7acc?fm=jpg&q=75&w=800&auto=format&fit=crop" alt=""><span>DJ gear</span></div><div class="bd"><h3>Do I need DJ headphones?</h3><p>What matters on a budget.</p></div></a>
+  <a class="card" href="#"><div class="ph"><img src="https://images.unsplash.com/photo-1635097915127-de63889336fd?fm=jpg&q=75&w=800&auto=format&fit=crop" alt=""><span>DJ gear</span></div><div class="bd"><h3>Set up the Hercules Inpulse 300 MK2</h3><p>Laptop, software and your first ten minutes.</p></div></a>
+  <a class="card" href="#"><div class="ph"><img src="https://images.unsplash.com/photo-1618409698966-6caa2b95733a?fm=jpg&q=75&w=800&auto=format&fit=crop" alt=""><span>Learn to DJ</span></div><div class="bd"><h3>Your first DJ mix, step by step</h3><p>Tempo, headphones, the bass swap and phrasing.</p></div></a>
+  <a class="card" href="#"><div class="ph"><img src="https://images.unsplash.com/photo-1587731556938-38755b4803a6?fm=jpg&q=75&w=800&auto=format&fit=crop" alt=""><span>Learn to DJ</span></div><div class="bd"><h3>Where to get music to DJ with legally</h3><p>UK stores, streaming and promos.</p></div></a>
+</div>
+
+<div class="sec-h"><h2>From the booth</h2><p>A full-width photo band between sections, so the page never runs more than one screen without a picture.</p></div>
+<div class="wrap strip">
+  <div><img src="https://images.unsplash.com/photo-1530014671970-707f86eb10f5?fm=jpg&q=75&w=1200&auto=format&fit=crop" alt=""></div>
+  <div><img src="https://images.unsplash.com/photo-1488841714725-bb4c32d1ac94?fm=jpg&q=75&w=600&auto=format&fit=crop" alt=""></div>
+  <div><img src="https://images.unsplash.com/photo-1648738673511-16dd92b30d3b?fm=jpg&q=75&w=600&auto=format&fit=crop" alt=""></div>
+  <div><img src="https://images.unsplash.com/photo-1544785349-c4a5301826fd?fm=jpg&q=75&w=600&auto=format&fit=crop" alt=""></div>
+  <div><img src="https://images.unsplash.com/photo-1520757054960-d60bc90c6d79?fm=jpg&q=75&w=600&auto=format&fit=crop" alt=""></div>
+</div>
+
+<section class="band"><div class="wrap">
+  <div class="ph"><img src="https://images.unsplash.com/photo-1641573481523-3e0447d7ba86?fm=jpg&q=75&w=1000&auto=format&fit=crop" alt=""></div>
+  <div><h2>Key &amp; BPM finder</h2><p>Drop in a track and see its key and tempo in seconds, so you know what will mix.</p><a class="btn" href="#">Try it free</a></div>
+</div></section>
+
+<!-- ============ 2. INSTAGRAM ============ -->
+<div class="sec-h"><h2>Instagram: four photo-led post styles</h2><p>Today every post is a flat colour slide with text. In the new style each carousel opens on a full photo, and tips, comparisons and gear posts all carry a picture.</p></div>
+<div class="wrap ig">
+  <div>
+    <div class="post p1"><img src="https://images.unsplash.com/photo-1618409698966-6caa2b95733a?fm=jpg&q=75&w=800&auto=format&fit=crop" alt=""><span class="swipe">1/5 →</span><div class="t"><span class="lbl">Transition of the week</span><h3>The bass swap: the one EQ move every mix is built on</h3></div></div>
+    <p class="cap"><b>Photo cover.</b> Slide 1 of every carousel: full-bleed photo, label and headline.</p>
+  </div>
+  <div>
+    <div class="post p2"><div class="top"><img src="https://images.unsplash.com/photo-1571266028243-d220c6a7edbf?fm=jpg&q=75&w=800&auto=format&fit=crop" alt=""><span class="num">2</span></div><div class="bot"><h3>Kill B's bass before you start it</h3><p>Turn Deck B's LOW knob fully down. Channel fader down. Cue it in your headphones.</p></div></div>
+    <p class="cap"><b>Photo tip slide.</b> Photo on top, one step below. Mixer diagrams stay as an extra slide.</p>
+  </div>
+  <div>
+    <div class="post p3"><div><img src="https://images.unsplash.com/photo-1530014671970-707f86eb10f5?fm=jpg&q=75&w=800&auto=format&fit=crop" alt=""><b>Turntables</b></div><div><img src="https://images.unsplash.com/photo-1553190842-24c3f93ba116?fm=jpg&q=75&w=800&auto=format&fit=crop" alt=""><b>Controller</b></div><span class="vs">VS</span></div>
+    <p class="cap"><b>This or that.</b> Two photos, one vote. Built for comments.</p>
+  </div>
+  <div>
+    <div class="post p4"><span class="ad">#ad</span><div class="ph"><img src="https://images.unsplash.com/photo-1682006294765-45c81d7f366d?fm=jpg&q=75&w=800&auto=format&fit=crop" alt=""></div><h3>New controller for Christmas?</h3><ul><li>Download the software first</li><li>Use the cable in the box</li><li>Headphones in the front socket</li></ul></div>
+    <p class="cap"><b>Gear checklist.</b> Photo plus a short checklist, marked #ad when it links to shops.</p>
+  </div>
+</div>
+
+<div class="sec-h"><h2>How the grid would look</h2></div>
+<div class="wrap two">
+  <div class="feed">
+    <div><img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?fm=jpg&q=75&w=400&auto=format&fit=crop" alt=""><span>5 stages of a train-wreck</span></div>
+    <div><img src="https://images.unsplash.com/photo-1618409698966-6caa2b95733a?fm=jpg&q=75&w=400&auto=format&fit=crop" alt=""><span>The bass swap</span></div>
+    <div class="gfx a">Count in 32s</div>
+    <div><img src="https://images.unsplash.com/photo-1488841714725-bb4c32d1ac94?fm=jpg&q=75&w=400&auto=format&fit=crop" alt=""><span>Where to get music</span></div>
+    <div class="gfx">This or that?</div>
+    <div><img src="https://images.unsplash.com/photo-1682006294765-45c81d7f366d?fm=jpg&q=75&w=400&auto=format&fit=crop" alt=""><span>Christmas set-up checklist</span></div>
+    <div><img src="https://images.unsplash.com/photo-1538505135222-6238e66e7acc?fm=jpg&q=75&w=400&auto=format&fit=crop" alt=""><span>Do you need DJ headphones?</span></div>
+    <div><img src="https://images.unsplash.com/photo-1530014671970-707f86eb10f5?fm=jpg&q=75&w=400&auto=format&fit=crop" alt=""><span>Turntables or controller?</span></div>
+    <div><img src="https://images.unsplash.com/photo-1544785349-c4a5301826fd?fm=jpg&q=75&w=400&auto=format&fit=crop" alt=""><span>Echo out like a pro</span></div>
+  </div>
+  <div>
+    <h3 style="font-size:24px;margin-bottom:14px">Rules for the social posts</h3>
+    <ul class="rules">
+      <li>At least 2 in every 3 grid tiles open on a photo.</li>
+      <li>Every carousel cover is a photo; text-only slides come after it.</li>
+      <li>Only free-licence photos (Unsplash or Pexels) or our own, each logged in the credits file.</li>
+      <li>Each photo is checked by eye before posting, so no wrong-brand gear (the Traktor lesson).</li>
+      <li>Colours stay on brand: graphite, amber and teal.</li>
+    </ul>
+  </div>
+</div>
+
+<footer class="wrap">
+  <h3 style="font-size:18px;margin-bottom:10px">Photo credits (all Unsplash, free licence, already in the site's credits file)</h3>
+  <ul class="credits">
+    <li>Marcela Laskoski: DJ silhouette, red lights</li><li>Jorik Kleen: DJ controller</li><li>Ammar Devedžić: software hero</li><li>Clay Banks: record shop</li><li>Michael Benz: hands on mixer</li><li>Sushobhan Parida: controller close-up</li><li>Patrick Fore: headphones</li><li>Tony Sebastian: laptop on table</li><li>Jernej Graj: turntable at night</li><li>Clem Onojeghuo: holding vinyl</li><li>Sergey Zigle: headphones on decks</li><li>Krys Amon: lit mixer</li><li>Jasmin Schreiber: audio interface room</li><li>Ivana Cajina: playing music</li><li>Kofi Nuamah Barden: mixer lit up</li>
+  </ul>
+</footer>
+</body>
+</html>
