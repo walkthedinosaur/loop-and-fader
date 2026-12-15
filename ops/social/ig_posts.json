@@ -261,5 +261,190 @@
       }
     ],
     "caption": "Ever had a mix that's perfectly in time but still sounds… off? It's probably the phrasing 🎛️\n\nDance music is built in blocks: 4 beats to a bar, and most sections last 8 or 16 bars. Start your next track on the first beat of a new block and the whole mix suddenly sounds deliberate.\n\nSave this for your next practice session – and tell us: do you count out loud, or do you feel it?\n\n#djtips #learntodj #bedroomdj #djing #mixing #phrasing #beginnerdj #djlife #djcontroller"
+  },
+  {
+    "slug": "echo-out",
+    "week": "2026-12-14",
+    "theme": "teal",
+    "label": "Transition of the week",
+    "headline": "The echo out: the quick exit when a blend won't work",
+    "sub": "Four steps. Works with the Echo effect on any beginner controller.",
+    "slides": [
+      {
+        "title": "Set Echo on the outgoing deck",
+        "text": "Pick the Echo effect for Deck A and set it to 1 beat (or 1/2). Have Deck B cued and ready.",
+        "diagram": {
+          "type": "mixer",
+          "a": {
+            "hi": 0.5,
+            "mid": 0.5,
+            "low": 0.5,
+            "fader": 1
+          },
+          "b": {
+            "hi": 0.5,
+            "mid": 0.5,
+            "low": 0.5,
+            "fader": 0
+          },
+          "note": "A playing, Echo armed. B cued, fader down."
+        }
+      },
+      {
+        "title": "Switch Echo on near the end of a phrase",
+        "text": "In the last bar of a phrase in A, turn Echo on so the repeats start building.",
+        "diagram": {
+          "type": "mixer",
+          "a": {
+            "hi": 0.5,
+            "mid": 0.5,
+            "low": 0.5,
+            "fader": 1
+          },
+          "b": {
+            "hi": 0.5,
+            "mid": 0.5,
+            "low": 0.5,
+            "fader": 0
+          },
+          "note": "A's last bar is now echoing."
+        }
+      },
+      {
+        "title": "Cut A, let the echo ring out",
+        "text": "On the 1 of the next phrase, pull A's fader down or stop A. With most effects set to let the tail ring on, the repeats carry on and fade away.",
+        "diagram": {
+          "type": "mixer",
+          "a": {
+            "hi": 0.5,
+            "mid": 0.5,
+            "low": 0.5,
+            "fader": 0
+          },
+          "b": {
+            "hi": 0.5,
+            "mid": 0.5,
+            "low": 0.5,
+            "fader": 0
+          },
+          "note": "Only the echo tail is left."
+        }
+      },
+      {
+        "title": "Drop B in on the 1",
+        "text": "Start B on the first beat of the new phrase with its fader up. The echo tail covers the gap – no tempo matching needed.",
+        "diagram": {
+          "type": "mixer",
+          "a": {
+            "hi": 0.5,
+            "mid": 0.5,
+            "low": 0.5,
+            "fader": 0
+          },
+          "b": {
+            "hi": 0.5,
+            "mid": 0.5,
+            "low": 0.5,
+            "fader": 1
+          },
+          "note": "B takes over. Turn Echo off."
+        }
+      }
+    ],
+    "caption": "Two tracks that just won't blend? Echo out of one and drop the next 🎛️\n\nTurn Echo on in the last bar of a phrase, cut the old track on the 1, and start the new one while the repeats fade. It's the get-out-of-jail move for genre or tempo changes.\n\nSave this for your next practice session – which transition should we break down next?\n\n#djtips #learntodj #bedroomdj #djing #mixing #djtransitions #djcontroller #beginnerdj #djlife"
+  },
+  {
+    "slug": "train-wreck-stages",
+    "week": "2026-12-14",
+    "theme": "studio",
+    "label": "DJ fails",
+    "headline": "The 5 stages of a train-wreck mix",
+    "sub": "We've all been through every one of them.",
+    "slides": [
+      {
+        "title": "Denial",
+        "text": "\"It's fine. Nobody noticed.\" (Everybody noticed.)",
+        "diagram": {
+          "type": "big",
+          "text": "?!"
+        }
+      },
+      {
+        "title": "Panic",
+        "text": "Twisting every knob on the controller at once, in no particular order.",
+        "diagram": {
+          "type": "big",
+          "text": "!!!"
+        }
+      },
+      {
+        "title": "Bargaining",
+        "text": "\"If I just nudge the jog wheel a tiny bit more…\"",
+        "diagram": {
+          "type": "big",
+          "text": "..."
+        }
+      },
+      {
+        "title": "Acceptance",
+        "text": "Hit the filter, look very serious, and pretend it was on purpose.",
+        "diagram": {
+          "type": "big",
+          "text": "OK"
+        }
+      },
+      {
+        "title": "Glory",
+        "text": "It somehow lands on the drop and you nod like you planned it all along.",
+        "diagram": {
+          "type": "big",
+          "text": "1"
+        }
+      }
+    ],
+    "caption": "Every DJ has lived through all five of these in under 30 seconds 😅\n\nThe good news: train-wrecks are how everyone learns. The more of them you survive, the calmer stage 2 gets.\n\nWhich stage do you spend the longest in? Tell us below – or send this to the mate who lives in stage 1.\n\n#djlife #bedroomdj #djfails #djhumour #djing #learntodj #djmemes #djcontroller"
+  },
+  {
+    "slug": "first-setup-question",
+    "week": "2026-12-14",
+    "theme": "teal",
+    "label": "Community",
+    "headline": "What was your first DJ set-up?",
+    "sub": "Christmas edition – tell us yours in the comments.",
+    "slides": [
+      {
+        "title": "A. A controller and a laptop",
+        "text": "The classic bedroom start: two jog wheels, a mixer in the middle, software on the laptop.",
+        "diagram": {
+          "type": "big",
+          "text": "A"
+        }
+      },
+      {
+        "title": "B. An app on a phone or tablet",
+        "text": "Learning to mix with nothing but a touchscreen and a pair of wired headphones.",
+        "diagram": {
+          "type": "big",
+          "text": "B"
+        }
+      },
+      {
+        "title": "C. Something else entirely",
+        "text": "Turntables, CDJs, a mate's kit, a hand-me-down mixer… tell us the story.",
+        "diagram": {
+          "type": "big",
+          "text": "C"
+        }
+      },
+      {
+        "title": "D. Still waiting for it",
+        "text": "Hoping there's something controller-shaped under the tree this year? Tell us what's on the list.",
+        "diagram": {
+          "type": "big",
+          "text": "D"
+        }
+      }
+    ],
+    "caption": "Christmas question for the comments 🎄🎧\n\nWhat did you start DJing on – A, B, C or D? And if it's D, what are you hoping to unwrap?\n\nWe'll read every answer. Tag a mate who needs to tell their first-set-up story.\n\n#djlife #bedroomdj #djcommunity #learntodj #djcontroller #djing #beginnerdj #christmas"
   }
 ]
