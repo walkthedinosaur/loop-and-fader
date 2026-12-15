@@ -57,5 +57,24 @@
     "font": "manrope",
     "title": "Best DJ software for beginners – rekordbox v Serato v Traktor v djay v VirtualDJ",
     "description": "A plain-English comparison of the main DJ apps for beginners: what's free at a glance, where each one fits, and which to pick for your controller."
+  },
+  {
+    "slug": "ddj-flx4-setup",
+    "headline": "Pioneer DDJ-FLX4 setup for beginners",
+    "sub": "Laptop, phone or tablet – up and mixing in minutes.",
+    "label": "Set-up guide",
+    "guide": "https://loopandfader.co.uk/guides/how-to-set-up-ddj-flx4.html",
+    "board": "DJ Gear for Beginners",
+    "layout": "checklist",
+    "points": [
+      "What's in the box and what you need",
+      "rekordbox or Serato DJ Lite on a laptop",
+      "Phone or tablet set-up",
+      "Your first 10 minutes"
+    ],
+    "palette": "deepteal",
+    "font": "inter",
+    "title": "DDJ-FLX4 setup – a step-by-step guide for beginners",
+    "description": "Ad – this guide contains affiliate links. Got a Pioneer DJ DDJ-FLX4? Set it up with rekordbox or Serato DJ Lite on a laptop, or with a phone or tablet, then follow our first-10-minutes routine and three settings worth checking."
   }
 ]
