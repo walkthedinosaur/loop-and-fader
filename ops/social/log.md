@@ -32,3 +32,4 @@ Note (extra run): actual send times in Buffer for this morning's batch – IG hu
 - 15 Dec 2026 (Dylan: fill the empty slots) · Instagram · b Transition (echo out) · – · Wed 16 Dec 18:39 · 6b2147a19367833ada6fa76b
 - 15 Dec 2026 (Dylan: fill the empty slots) · Instagram · a Humour (5 stages of a train-wreck) · – · Sat 19 Dec 11:40 · 6b2147a2e41235971b16b350
 - 15 Dec 2026 (Dylan: fill the empty slots) · Instagram · e Community (first DJ set-up, Christmas) · – · Sun 20 Dec 19:05 · 6b2147a29367833ada6fa781
+- 15 Dec 2026 (Tue 15:37 scheduled run, retried ~16:10 after Buffer connector 502/503): queues checked – IG 4 (Wed 16, Fri 18, Sat 19, Sun 20), FB 2 (Thu 17, Sun 20; 2 more already sent 15 Dec), Pinterest 5 (16–20 Dec). All slots to Sun 20 Dec are full, so nothing new queued. Next run (Sat 19 Dec): IG Mon 21 Dec 19:20 = c (gear) or d (tips), then fill Wed 23 / Fri 25 / Sat 26 / Sun 27; FB + Pinterest for 21–27 Dec.
