@@ -5,7 +5,7 @@
 |---|---|---|---|---|---|
 | 14 Dec 2026 | 1 | 1 | 1 | 1 | 1 |
 Order so far: b → a → c → e → d. Next: b (transition) for Mon 21 Dec, then rotate without back-to-back repeats.
-15 Dec 2026 (afternoon run): the 4 IG posts + 2 FB posts queued this morning for 16–19 Dec were all PUBLISHED on 15 Dec between 11:31 and 12:38 UTC (Buffer shows status sent; the humour post as shareNow). Cause unknown from here – flagged to Dylan. Their times below are what was planned, not what happened. Only FB Sun 20 Dec stayed queued.
+15 Dec 2026 (afternoon run): the 4 IG posts + 2 FB posts queued this morning for 16–19 Dec were all PUBLISHED on 15 Dec between 11:31 and 12:38 UTC (Buffer shows status sent; the humour post as shareNow). Dylan published them himself to fill the empty page (not a fault; L-18 closed). Their times below are what was planned, not what happened. Only FB Sun 20 Dec stayed queued.
 Metrics: none yet – start leaning the mix once 2+ weeks of IG posts have metrics (from ~29 Dec).
 
 ## Queued posts
