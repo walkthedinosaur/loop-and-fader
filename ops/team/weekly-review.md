@@ -1,5 +1,5 @@
 # Scheduled task: "Loop & Fader – Weekly review"
-Schedule: CRON_TZ=Europe/London 12 19 * * 0   (Sun 19:12). Notifications: none (the Monday portfolio brief carries it). Task id trig_01CWDr2TLsbFdVF8r9Up1GLx (project task, push access). Updated 16 Dec 2026 with the money plan.
+Schedule: CRON_TZ=Europe/London 12 19 * * 0   (Sun 19:12). Notifications: none (the Monday portfolio brief carries it). Task id trig_014WwYkhzXcjdxppW154U36h (project task, push access; replaced trig_01CWDr2TLsbFdVF8r9Up1GLx, now off). Updated 16 Dec 2026 with the money plan.
 
 ## Prompt
 You are the weekly reviewer of Loop & Fader (loopandfader.co.uk), Dylan's agent-run UK guides site for beginner DJs, music producers and aspiring musicians. One Sunday-evening run that does the growth, SEO and CEO jobs together, in the cloud. Dylan never reads the repo: the Portfolio manager reads your report on Monday morning and tells him.
