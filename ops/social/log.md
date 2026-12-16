@@ -35,3 +35,7 @@ Note (extra run): actual send times in Buffer for this morning's batch – IG hu
 - 15 Dec 2026 (Dylan: fill the empty slots) · Instagram · e Community (first DJ set-up, Christmas) · – · Sun 20 Dec 19:05 · 6b2147a29367833ada6fa781
 - 15 Dec 2026 (Tue 15:37 scheduled run, retried ~16:10 after Buffer connector 502/503): queues checked – IG 4 (Wed 16, Fri 18, Sat 19, Sun 20), FB 2 (Thu 17, Sun 20; 2 more already sent 15 Dec), Pinterest 5 (16–20 Dec). All slots to Sun 20 Dec are full, so nothing new queued. Next run (Sat 19 Dec): IG Mon 21 Dec 19:20 = c (gear) or d (tips), then fill Wed 23 / Fri 25 / Sat 26 / Sun 27; FB + Pinterest for 21–27 Dec.
 - 15 Dec 2026 (Dylan: queue next Monday early) · Instagram · c Gear (controller Christmas checklist, #ad) · best-beginner-dj-controllers-uk · Mon 21 Dec 19:20 · 6b216753666984ea225e2686
+- 16 Dec 2026 (Wed, Dylan: "Use Buffer for this") · queues checked – IG 5 (Wed 16 → Mon 21), FB 2 (Thu 17, Sun 20), Pinterest 5 (Wed 16 → Sun 20); all still scheduled. Topped up to Mon 21 Dec:
+- 16 Dec 2026 · Pinterest · DJ Gear for Beginners (Ad) · best-beginner-dj-controllers-uk (new pin, numbered/slate) · Mon 21 Dec 14:12 · 6b2278b85baeb8004f84f5bb
+- 16 Dec 2026 · Facebook · guide link · rekordbox-vs-serato-vs-djay-vs-virtualdj · Mon 21 Dec 12:15 · 6b2278b8bed70e7abdd36e08
+  Next run (Sat 19 Dec): IG Wed 23 / Fri 25 / Sat 26 / Sun 27 + Mon 28 early; FB 2 more for 22–27 Dec; Pinterest ~4 for 22–27 Dec (not best-beginner before 28 Dec).
