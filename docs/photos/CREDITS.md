@@ -48,3 +48,16 @@ Added 12 Dec 2026 (hotlinked; all from unsplash.com free-licence search pages re
 - 1669480380822-5e72ece8ffcc – Andrey Matveev – unsplash.com/photos/b8g2zroNK60 – do-i-need-dj-headphones
 - 1715617133977-aeda55fa2930 – Aditya Saxena – unsplash.com/photos/MQYPETj6Ncc – do-i-need-dj-headphones
 - 1611119267731-def592cb04d5 – Fernando Batista – unsplash.com/photos/uV9g-Rjz1MU – do-i-need-dj-headphones
+Added 16 Dec 2026 (hotlinked; from unsplash.com free-licence search pages dj-controller, djing and studio-music, and one photo page, read 16 Dec 2026 – none on plus.unsplash.com / Unsplash+. Images loaded from this cloud run and were eyeballed: KRK and Yamaha-style monitors visible in speaker-guide desk photos; Pioneer DJ gear visible in the DDJ-FLX4 section photo; the Traktor-branded photo sits after the Traktor MX2 paragraph):
+- 1778812268889-79d82e05216f – Naywon Htet – unsplash.com/photos/dj-equipment-set-up-against-a-sunset-backdrop-1o8258tug6M – best-dj-controller-200-300-uk (hero)
+- 1762952805560-130ccc74c3fa – Ayanangshu Biswas – unsplash.com/photos/a-professional-audio-mixing-console-with-blue-lighting-fYheZxcB3nM – best-dj-controller-200-300-uk
+- 1777734448523-6b441c719d8d – Keido wvtvnvbe – unsplash.com/photos/dj-mixing-music-with-colorful-lights-980HYjxdT-U – best-dj-controller-200-300-uk
+- 1777734448560-44bb5a6eab38 – Keido wvtvnvbe – unsplash.com/photos/dj-mixing-music-with-colorful-light-trails-X4Fezx3kpZM – best-dj-controller-200-300-uk
+- 1758944966810-9785cfbf4486 – Logan Weaver – unsplash.com/photos/dj-with-hand-raised-performs-at-a-party-NG9Aij79WBs – best-dj-controller-200-300-uk
+- 1777458292309-54cd0a6262a4 – Valentin Lacoste – unsplash.com/photos/dj-controller-with-turntables-and-buttons-u5DWI_z22eE – best-dj-controller-200-300-uk
+- 1702431816123-3437b73e81cf – Pew Nguyen – unsplash.com/photos/a-desk-with-a-monitor-speakers-and-a-potted-plant-rxuwLSQJAk8 – bedroom-dj-producer-speakers-uk (hero)
+- 1477233534935-f5e6fe7c1159 – James Stamler – unsplash.com/photos/flat-lay-photo-of-headphones-midi-keyboard-and-speaker-on-black-surface-k3heD_KwH0A – bedroom-dj-producer-speakers-uk
+- 1636226570637-3fbda7ca09dc – Lewis Guapo – unsplash.com/photos/a-computer-desk-with-two-monitors-and-a-keyboard-XJK8gdWpxWk – bedroom-dj-producer-speakers-uk
+- 1681683967405-7efef2cd810c – Techivation – unsplash.com/photos/a-desk-with-a-keyboard-and-a-monitor-RINfyuHMZLg – bedroom-dj-producer-speakers-uk
+- 1514320291840-2e0a9bf2a9ae – John Matychuk – unsplash.com/photos/music-room-with-lights-turned-on-gUK3lA3K7Yo – bedroom-dj-producer-speakers-uk
+- 1627407660893-fe01f60d44c4 – Luis Gherasim – unsplash.com/photos/black-flat-screen-computer-monitor-on-brown-wooden-desk-aLPY2rRTYQI – bedroom-dj-producer-speakers-uk

@@ -16,10 +16,12 @@ Pillars (also future Pinterest boards): DJ gear · Learn to DJ · Home studio ·
 5. [x] 9 Dec 2026 where-to-get-music-to-dj-with-legally-uk (date 10 Dec) – Where to get music to DJ with legally in the UK (download stores, streaming integrations and their limits, promos)
 6. [x] 12 Dec 2026 how-to-set-up-hercules-djcontrol-inpulse-300-mk2 – How to set up the Hercules DJControl Inpulse 300 MK2 (and Inpulse 500 differences) – most-gifted model not verified; 300 MK2 chosen as Hercules' current mid model
 7. [x] 12 Dec 2026 do-i-need-dj-headphones (date 13 Dec) – Do I need DJ headphones? What matters on a budget (closed-back, swivel, cable, comfort)
-8. Speakers for a bedroom DJ or producer setup – monitors vs computer speakers vs PA, neighbours and volume
-8a. (moved up from wave 2 by the 13 Dec weekly review – judgement, no query data yet: Christmas set-up searches) How to set up the Numark Mixtrack (current model – check numark.com) – UK beginner guide. Write with item 8 on Wed 16 Dec.
+8. [x] 16 Dec 2026 bedroom-dj-producer-speakers-uk (date 17 Dec) – Speakers for a bedroom DJ or producer setup – monitors vs computer speakers vs PA, neighbours and volume
+8b. [x] 16 Dec 2026 best-dj-controller-200-300-uk – Best DJ controller for £200–£300 UK (Numark Mixtrack Platinum FX / Hercules Inpulse 500 / DDJ-FLX4, Traktor MX2 just over) – added and written first on 16 Dec per Dylan's 14 Dec priority (high-value gear guides, help the shared Amazon account to 3 qualifying sales); this pushed 8a to the next run
+8a. (moved up from wave 2 by the 13 Dec weekly review – judgement, no query data yet: Christmas set-up searches) How to set up the Numark Mixtrack (current model – check numark.com) – UK beginner guide. Next unticked – Sat 19 Dec with item 9.
 
 ## Wave 2 – buying ladders (from Wed 23 Dec)
+> 14 Dec 2026 – Dylan's priority: high-value gear guides first (e.g. controllers £200–£300). Gear-buying guides in waves 2–3 (laptop for DJing, audio interfaces, MIDI keyboards, home studio under £500) should be taken before technique guides when they are next.
 9. From bedroom to club: the DJ gear ladder (controller → standalone all-in-one → club players and mixer) and when to step up
 10. DJ controller vs all-in-one vs turntables – which first?
 11. Learning on club gear: what UK clubs typically have in the booth, and how to practise for it (sourced, no claims about named venues unless their own page says so)
