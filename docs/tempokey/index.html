@@ -101,12 +101,14 @@ header{background:#16181b;color:#fbf6ea;border-bottom:0}header .logo{color:#fbf6
 .pics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:22px}.pics img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block}
 @media(max-width:600px){.pics{grid-template-columns:repeat(2,minmax(0,1fr))}.ph::before{background:linear-gradient(180deg,rgba(22,24,27,.86),rgba(22,24,27,.9))}}
 footer{background:#16181b;color:#b9b2a4;border-top:0}footer .logo{color:#fbf6ea}
+.lfback{display:inline-flex;align-items:center;padding:6px 12px;border:1px solid #e3a54a;border-radius:999px;color:#e3a54a;font-weight:600;font-size:.9rem;text-decoration:none;white-space:nowrap}.lfback:hover{background:#e3a54a;color:#16181b}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3744296624924588" crossorigin="anonymous"></script>
 </head>
 <body>
 <header><div class="wrap">
+ <a class="lfback" href="/" aria-label="Back to Loop &amp; Fader home">&larr; Loop &amp; Fader</a>
  <a class="logo" href="#top"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14" fill="#1d1f22"/><circle cx="15" cy="15" r="9" fill="none" stroke="#e0a030" stroke-width="2"/><circle cx="15" cy="15" r="3" fill="#c46a12"/><path d="M15 4v7" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg>Tempokey</a>
  <nav><a href="#top">Analyser</a><a href="#wheel-sec">Mixing wheel</a><a href="#library">My library</a><a href="#tap-sec">Tap tempo</a><a href="#pro">Pro</a><a href="#faq">FAQ</a></nav>
 </div></header>
