@@ -19,3 +19,10 @@ Newest entries at the bottom.
 - Blocked: L-04 GoatCounter, L-06 Search Console, L-16 Buffer connector – all on Dylan (weekly-2026-12-13.md approval list).
 
 - 14 Dec 2026: Tempokey free key & BPM finder added at /tempokey/ (static/tempokey/index.html, built into docs). Nav link + sitemap entry in build.py. Amazon links use loopandfader-21 with Ad label. Pro section is a "coming soon" teaser only (no payments).
+
+## 2026-12-17 (Thu, Operator)
+- L-04 done: GOATCOUNTER = "loopandfader" in build.py; count script checked in docs/index.html, /links.html, guides and /tempokey/ (added to the static Tempokey pages, with amazon-tempokey click events). Register ticked; 00 updated (task replacement, Buffer, 14 Dec money decisions).
+- Checks: build passes (15 pages, 9 guides incl. bedroom-dj-producer-speakers-uk, now past its 17 Dec date – L-05 follow-up confirmed in the build; brand check OK). Deployment status checked after push (see below). Direct 200 checks: **not verified** (proxy refuses the domain).
+- Numbers: **not verified** – the cloud network policy refuses loopandfader.goatcounter.com (403), so the GoatCounter API can't be read from runs until Dylan allows that host in the project's cloud environment. Counting itself starts from this deploy.
+- Growth action: /links.html featured list gets the £200–£300 controller guide (Christmas money, Dylan's gear priority) and the Hercules Inpulse 300 MK2 set-up guide, ahead of Christmas Day set-ups. Swap to New Year "learn to DJ/produce" from 1 Jan.
+- Blocked: GoatCounter API host (Dylan, environment network setting); L-06 Search Console (Dylan).

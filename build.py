@@ -33,7 +33,7 @@ DOMAIN = "loopandfader.co.uk"
 DOMAIN_LIVE = True  # loopandfader.co.uk bought 8 Dec 2026 (Cloudflare), DNS set; writes docs/CNAME (L-02)
 INSTAGRAM = ""   # set when an account exists (not planned before launch)
 PINTEREST = ""   # set when the account exists (register L-08)
-GOATCOUNTER = ""  # set when Dylan adds the site to GoatCounter (register L-04)
+GOATCOUNTER = "loopandfader"  # L-04 done 17 Dec 2026
 ADSENSE_CLIENT = "ca-pub-3744296624924588"  # e.g. "ca-pub-1234567890123456"; set when Dylan's AdSense account exists. Adds the AdSense head code to every page (Tempokey included) and writes ads.txt.
 PIN_VERIFY = ""   # Pinterest domain claim – set later
 # Pinterest RSS feeds: one feed per board (board id -> short name). Empty until the account exists.
