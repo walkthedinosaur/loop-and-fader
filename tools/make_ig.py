@@ -10,6 +10,12 @@ Each post: {"slug", "week" (YYYY-MM-DD), "theme" (studio | teal), "label", "head
     {"type": "big", "text": "?"} – one huge word/number, e.g. "1" or "VS"
 Output: static/social/<week>/<slug>/01.png ... + caption.txt  (build.py copies static/ → docs/, so they go live at
         https://loopandfader.co.uk/social/<week>/<slug>/01.png – robots-disallowed)
+Photos (15 Dec 2026, Dylan: posts need "more pictures and photos"):
+  post "photo": Unsplash photo id (e.g. "1618409698966-6caa2b95733a") → full-bleed photo cover.
+  slide "photo": same → photo on the top half of a tip slide (ignored on mixer-diagram slides).
+  Every id must already be listed in static/photos/CREDITS.md (free Unsplash licence) – the script refuses others.
+  Look at each photo before using it (wrong-brand gear rule). Cached in tools/photos/<id>.jpg.
+  Aim: the cover plus at least half the tip slides carry a photo.
 Run: python3 tools/make_ig.py [slug ...]      (Pillow only; fonts in tools/fonts from npm @fontsource, OFL)
 """
 import json
@@ -17,7 +23,9 @@ import math
 import sys
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFont
+import urllib.request
+
+from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "static" / "social"
@@ -42,6 +50,32 @@ COUNTRY = [  # tip-slide (background, text) cycle – name kept for check_brand.
 ]
 SPOOKY = []  # retired seasonal cycle (sister site); kept empty so check_brand.py still finds the name
 CYCLES = {"studio": COUNTRY, "teal": COUNTRY}
+
+
+PHOTOS = Path(__file__).resolve().parent / "photos"
+CREDITS = ROOT / "static" / "photos" / "CREDITS.md"
+
+
+def photo(pid, w, h):
+    """Credited Unsplash photo, cropped to w x h."""
+    if pid not in CREDITS.read_text():
+        sys.exit(f"Photo {pid} is not in static/photos/CREDITS.md – add its credit line first")
+    PHOTOS.mkdir(exist_ok=True)
+    f = PHOTOS / f"{pid}.jpg"
+    if not f.exists():
+        url = f"https://images.unsplash.com/photo-{pid}?fm=jpg&q=80&w=1400&auto=format&fit=crop"
+        f.write_bytes(urllib.request.urlopen(url, timeout=60).read())
+    return ImageOps.fit(Image.open(f).convert("RGB"), (w, h), Image.LANCZOS)
+
+
+def shade(im, top, bottom, y0=0, y1=None):
+    """Vertical graphite gradient over im (alpha top→bottom) for readable text on photos."""
+    y1 = y1 or im.height
+    g = Image.new("L", (1, y1 - y0))
+    for y in range(y1 - y0):
+        g.putpixel((0, y), int(top + (bottom - top) * y / max(1, y1 - y0 - 1)))
+    layer = Image.new("RGB", (im.width, y1 - y0), "#16181b")
+    im.paste(layer, (0, y0), g.resize((im.width, y1 - y0)))
 
 
 def font(name, size):
@@ -109,7 +143,33 @@ def fader_motif(d, x, y, h, pos, colour):
     d.line([x - 22, cy, x + 22, cy], fill=GRAPHITE, width=3)
 
 
+def photo_cover(post):
+    acc, bg = THEMES[post.get("theme", "studio")]
+    im = photo(post["photo"], W, H)
+    shade(im, 70, 0, 0, 380)
+    shade(im, 0, 245, 380, H)
+    d = ImageDraw.Draw(im)
+    lab = post["label"].upper()
+    lf = font("bold", 28)
+    lw = d.textlength(lab, font=lf)
+    hf = fit(d, post["headline"], "head", 96, 936, 4)
+    lines = len(wrap(d, post["headline"], hf, 936))
+    y = H - 300 - lines * int(hf.size * 1.08) - 70
+    d.rounded_rectangle([72, y - 90, 72 + lw + 48, y - 34], radius=28, fill=acc)
+    d.text((96, y - 79), lab, font=lf, fill=GRAPHITE)
+    y = block(d, (72, y), post["headline"], hf, CREAM, 936, 1.08)
+    sf = font("semi", 34)
+    d.text((72, y + 26), "Swipe", font=sf, fill=acc)
+    ax = 72 + d.textlength("Swipe", font=sf) + 18
+    d.line([ax, y + 48, ax + 50, y + 48], fill=acc, width=5)
+    d.polygon([(ax + 50, y + 36), (ax + 66, y + 48), (ax + 50, y + 60)], fill=acc)
+    footer(d)
+    return im
+
+
 def cover(post):
+    if post.get("photo"):
+        return photo_cover(post)
     acc, bg = THEMES[post.get("theme", "studio")]
     im = Image.new("RGB", (W, H), bg)
     d = ImageDraw.Draw(im)
@@ -160,7 +220,27 @@ def mixer(d, x, y, spec):
         block(d, (x, y + 620), spec["note"], font("semi", 26), "#c9ccd1", 580, 1.25)
 
 
+def photo_tip(post, i, n, slide):
+    acc = THEMES[post.get("theme", "studio")][0]
+    im = Image.new("RGB", (W, H), "#1d1f22")
+    im.paste(photo(slide["photo"], W, 760), (0, 0))
+    shade(im, 0, 170, 520, 760)
+    d = ImageDraw.Draw(im)
+    d.ellipse([72, 710, 172, 810], fill=acc)
+    t = str(i)
+    nf = font("head", 54)
+    d.text((122 - d.textlength(t, font=nf) / 2, 726), t, font=nf, fill=GRAPHITE)
+    tf = fit(d, slide["title"], "head", 60, 936, 3, 40)
+    y = block(d, (72, 850), slide["title"], tf, CREAM, 936, 1.1)
+    block(d, (72, y + 22), slide["text"], fit(d, slide["text"], "body", 34, 936, 4, 26), "#e4e6e9", 936, 1.36)
+    footer(d, i, n)
+    return im
+
+
 def tip(post, i, n, slide):
+    dia0 = slide.get("diagram")
+    if slide.get("photo") and not (dia0 and dia0["type"] == "mixer"):
+        return photo_tip(post, i, n, slide)
     cyc = CYCLES[post.get("theme", "studio")]
     bg, fg = cyc[(i - 1) % len(cyc)]
     acc = THEMES[post.get("theme", "studio")][0]
