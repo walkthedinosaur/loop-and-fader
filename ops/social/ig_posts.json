@@ -595,14 +595,14 @@
    {
     "title": "Speakers in the back",
     "text": "Powered speakers go in the RCA Master Output on the back. Headphones go in the front (1/4\" or 3.5 mm).",
-    "photo": "1594823274242-19036bf455e9"
+    "photo": "1477233534935-f5e6fe7c1159"
    },
    {
     "title": "Computer on first",
     "text": "Faders and gains to zero, switch on the computer, then the speakers. Reverse it when you finish – no loud pop.",
     "diagram": {
      "type": "big",
-     "text": "1 → 2"
+     "text": "1, 2"
     }
    },
    {
@@ -614,5 +614,246 @@
   "guide": "https://loopandfader.co.uk/guides/how-to-set-up-numark-mixtrack-pro-fx.html",
   "guide_label": "How to set up the Numark Mixtrack Pro FX",
   "caption": "Unwrapped a Numark Mixtrack? 🎧\n\nFree Serato DJ Lite, one USB cable, speakers in the RCA output on the back, headphones in the front – and switch the computer on before the speakers.\n\nThe full guide also covers the first controls to learn, a no-sound checklist, and what's different on the Platinum FX and the new Mixtrack Go (UK prices checked 19 December 2026).\n\nFull guide at loopandfader.co.uk (link in bio)\n#ad – our guide contains affiliate links\n\n#numark #mixtrack #seratodj #beginnerdj #djsetup #learntodj #djgear #ukdj"
+ },
+ {
+  "slug": "filter-sweep",
+  "week": "2026-12-21",
+  "theme": "studio",
+  "label": "Transition of the week",
+  "photo": "1692945288303-cf65047fd1b6",
+  "headline": "The filter sweep: one knob, one smooth exit",
+  "sub": "Four steps on any controller with a filter knob.",
+  "slides": [
+   {
+    "title": "Bring B in with no bass",
+    "text": "Deck B's LOW knob fully down. Start B on a new phrase in A and raise its fader.",
+    "diagram": {
+     "type": "mixer",
+     "a": {
+      "hi": 0.5,
+      "mid": 0.5,
+      "low": 0.5,
+      "filter": 0.5,
+      "fader": 1
+     },
+     "b": {
+      "hi": 0.5,
+      "mid": 0.5,
+      "low": 0,
+      "filter": 0.5,
+      "fader": 1
+     },
+     "note": "Filters at 12 o'clock = off."
+    }
+   },
+   {
+    "title": "Sweep A's filter slowly",
+    "text": "Over the next 8 bars, turn A's filter clockwise. On most controllers that's the high-pass: the bass goes first, then the body.",
+    "diagram": {
+     "type": "mixer",
+     "a": {
+      "hi": 0.5,
+      "mid": 0.5,
+      "low": 0.5,
+      "filter": 0.8,
+      "fader": 1
+     },
+     "b": {
+      "hi": 0.5,
+      "mid": 0.5,
+      "low": 0,
+      "filter": 0.5,
+      "fader": 1
+     },
+     "note": "A gets thinner, B starts to lead."
+    }
+   },
+   {
+    "title": "Hand over on the 1",
+    "text": "On the first beat of the next phrase, bring B's LOW back to 12 o'clock and pull A's fader down.",
+    "diagram": {
+     "type": "mixer",
+     "a": {
+      "hi": 0.5,
+      "mid": 0.5,
+      "low": 0.5,
+      "filter": 0.95,
+      "fader": 0
+     },
+     "b": {
+      "hi": 0.5,
+      "mid": 0.5,
+      "low": 0.5,
+      "filter": 0.5,
+      "fader": 1
+     },
+     "note": "The bass lands back all at once."
+    }
+   },
+   {
+    "title": "Reset the filter!",
+    "text": "Put A's filter back to 12 o'clock before you load the next track. Forget, and it will start with no bass.",
+    "diagram": {
+     "type": "mixer",
+     "a": {
+      "hi": 0.5,
+      "mid": 0.5,
+      "low": 0.5,
+      "filter": 0.5,
+      "fader": 0
+     },
+     "b": {
+      "hi": 0.5,
+      "mid": 0.5,
+      "low": 0.5,
+      "filter": 0.5,
+      "fader": 1
+     },
+     "note": "Everyone forgets this once."
+    }
+   }
+  ],
+  "caption": "One knob, one smooth exit 🎛️\n\nBring the new track in with its bass cut, sweep the old one's filter up over 8 bars, then hand over on the 1. The bass comes back all at once and it feels like a drop.\n\nGo slower than you think – and reset the filter afterwards, or your next track starts with no bass.\n\nSave this for your next practice session. Filter sweep or bass swap – which do you reach for first?\n\n#djtips #learntodj #bedroomdj #djing #mixing #djtransitions #djcontroller #beginnerdj #djlife"
+ },
+ {
+  "slug": "boxing-day-timeline",
+  "week": "2026-12-21",
+  "theme": "teal",
+  "label": "DJ fails",
+  "photo": "1571397133301-3f838ea96f56",
+  "headline": "Boxing Day with a new DJ controller: a timeline",
+  "sub": "Every household. Every year.",
+  "slides": [
+   {
+    "title": "\"Just a quick go before breakfast\"",
+    "text": "Still in pyjamas. Breakfast is now lunch.",
+    "diagram": {
+     "type": "big",
+     "text": "09:00"
+    }
+   },
+   {
+    "title": "You discover the effects",
+    "text": "Every track now has echo on it. All of it. All the time.",
+    "photo": "1642784353725-5a79aaaaecab"
+   },
+   {
+    "title": "The same 8 bars, 40 times",
+    "text": "The whole family can hum the intro. Nobody asked to learn it.",
+    "diagram": {
+     "type": "big",
+     "text": "14:00"
+    }
+   },
+   {
+    "title": "A relative makes a request",
+    "text": "You don't have it. You will never have it. They will ask again in ten minutes.",
+    "photo": "1530014671970-707f86eb10f5"
+   },
+   {
+    "title": "One perfect blend",
+    "text": "Nobody saw it. You'll be describing it until New Year.",
+    "photo": "1470225620780-dba8ba36b745"
+   }
+  ],
+  "caption": "Boxing Day with a new controller goes exactly like this 😅\n\nQuick go before breakfast. Echo on everything. The same 8 bars until the dog leaves the room. Then one perfect blend that nobody witnessed.\n\nWhat time are you up to? Tell us below – or send this to whoever is living with a new DJ this week.\n\n#djlife #bedroomdj #djfails #djhumour #djing #learntodj #djmemes #djcontroller #boxingday"
+ },
+ {
+  "slug": "first-week-practice",
+  "week": "2026-12-21",
+  "theme": "studio",
+  "label": "DJ tips",
+  "photo": "1648738673511-16dd92b30d3b",
+  "headline": "New DJ controller? Your first week of practice",
+  "sub": "One small thing a day.",
+  "slides": [
+   {
+    "title": "Day 1: plug in and just play",
+    "text": "Get sound out of the speakers and headphones. Load two tracks, move every knob, hear what each one does.",
+    "photo": "1600102975337-e66752d32557"
+   },
+   {
+    "title": "Day 2: count the beats",
+    "text": "Play one track and count: 4 beats to a bar, and most sections last 8 or 16 bars. Notice when things change.",
+    "diagram": {
+     "type": "big",
+     "text": "1234"
+    }
+   },
+   {
+    "title": "Day 3: cue in your headphones",
+    "text": "Press CUE on the deck that isn't playing out. Practise hearing the next track before the room does.",
+    "photo": "1538505135222-6238e66e7acc"
+   },
+   {
+    "title": "Day 4: one blend, Sync on",
+    "text": "Two tracks in the same style with a similar BPM. Start B on a new phrase in A. Sync is fine while you learn.",
+    "photo": "1601418059872-2ac6d694946d"
+   },
+   {
+    "title": "Day 5: add the bass swap",
+    "text": "Bring B in with its LOW turned down, then swap the bass over on the next phrase. Repeat until it's boring.",
+    "diagram": {
+     "type": "big",
+     "text": "LOW"
+    }
+   },
+   {
+    "title": "Days 6 and 7: record it",
+    "text": "Record a short mix and listen back the next day. No record button in your free software? Your phone will do.",
+    "diagram": {
+     "type": "big",
+     "text": "REC"
+    }
+   }
+  ],
+  "guide": "https://loopandfader.co.uk/guides/your-first-dj-mix.html",
+  "guide_label": "Your first DJ mix, step by step",
+  "caption": "New controller and no idea where to start? Try this for a week 🎧\n\nDay 1: just play\nDay 2: count the beats\nDay 3: cue in headphones\nDay 4: one blend with Sync on\nDay 5: add the bass swap\nDays 6–7: record it and listen back\n\nOne small thing a day beats a five-hour session you never repeat. Save this and tell us which day you're on.\n\nFull guide at loopandfader.co.uk – link in bio\n\n#learntodj #beginnerdj #djtips #bedroomdj #djing #djcontroller #djpractice #mixing #djlife"
+ },
+ {
+  "slug": "gear-ladder",
+  "week": "2026-12-28",
+  "theme": "teal",
+  "label": "DJ gear",
+  "photo": "1660211934853-e33d8a02201d",
+  "headline": "Bedroom to club: the 3 steps of DJ gear",
+  "sub": "UK prices checked 19 December 2026.",
+  "slides": [
+   {
+    "title": "Step 1: controller + laptop",
+    "text": "About £299 for a Pioneer DJ DDJ-FLX4. Two decks, EQ, pads and free software. Everything you need to learn.",
+    "photo": "1553190842-24c3f93ba116"
+   },
+   {
+    "title": "Step 2: all-in-one, no laptop",
+    "text": "About £938–£999 for an AlphaTheta XDJ-AN. Built-in touchscreen; plays from USB or streaming on its own.",
+    "diagram": {
+     "type": "big",
+     "text": "£938"
+    }
+   },
+   {
+    "title": "Step 3: club-style gear",
+    "text": "About £2,999 for an AlphaTheta XDJ-AZ: four channels and full-size jogs. Two CDJ-3000X players plus a DJM-A9 mixer come to roughly £7,000+.",
+    "photo": "1601418059872-2ac6d694946d"
+   },
+   {
+    "title": "When to step up",
+    "text": "You can mix 30–60 minutes without leaning on Sync, and people are asking you to play out.",
+    "photo": "1600102975337-e66752d32557"
+   },
+   {
+    "title": "When to stay put",
+    "text": "You mostly play at home, or two-track blends still make you nervous. A few months of practice beats a £3,000 box.",
+    "diagram": {
+     "type": "big",
+     "text": "£0"
+    }
+   }
+  ],
+  "guide": "https://loopandfader.co.uk/guides/dj-gear-ladder-bedroom-to-club.html",
+  "guide_label": "The DJ gear ladder: bedroom to club",
+  "caption": "Do you need club gear to get good? No 🎛️\n\nStep 1: controller + laptop (about £299)\nStep 2: standalone all-in-one (about £938–£999)\nStep 3: club-style gear (about £2,999 and up)\n\nMost people should stay on step 1 until they can mix confidently and know they want to play out. UK prices checked 19 December 2026 – check before you buy.\n\nWhich step are you on: 1, 2 or 3?\n\nFull guide at loopandfader.co.uk – link in bio\n#ad – our guide contains affiliate links\n\n#djgear #djcontroller #bedroomdj #learntodj #djsetup #cdj #djing #beginnerdj #ukdj"
  }
 ]

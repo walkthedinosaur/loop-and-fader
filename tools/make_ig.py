@@ -6,6 +6,7 @@ Each post: {"slug", "week" (YYYY-MM-DD), "theme" (studio | teal), "label", "head
             "slides": [{"title", "text", "diagram"?}, ...] (3-6), "guide"? (full URL), "guide_label"?, "caption"}
   diagram (optional, drawn by hand – no third-party artwork):
     {"type": "mixer", "a": {"hi":.5,"mid":.5,"low":.5,"fader":1}, "b": {...}, "note"?: "..."}
+      optional "filter" knob per deck (0.5 = off, 1 = high-pass, 0 = low-pass)
       knob values 0..1 (0.5 = 12 o'clock / flat, 0 = fully cut), fader 0..1
     {"type": "big", "text": "?"} – one huge word/number, e.g. "1" or "VS"
 Output: static/social/<week>/<slug>/01.png ... + caption.txt  (build.py copies static/ → docs/, so they go live at
@@ -209,9 +210,11 @@ def mixer(d, x, y, spec):
         tf = font("head", 32)
         t = f"DECK {ch.upper()}"
         d.text((cx - d.textlength(t, font=tf) / 2, y + 18), t, font=tf, fill=AMBER_LIGHT if ch == "a" else "#7fc4bf")
-        for j, band in enumerate(("hi", "mid", "low")):
+        bands = ("hi", "mid", "low", "filter") if "filter" in s else ("hi", "mid", "low")
+        r, step = (28, 80) if len(bands) == 4 else (34, 100)
+        for j, band in enumerate(bands):
             v = s.get(band, 0.5)
-            knob(d, cx - 20, y + 110 + j * 100, 34, v, band.upper(), abs(v - 0.5) > 0.05)
+            knob(d, cx - 45 if len(bands) == 4 else cx - 20, y + 110 + j * step, r, v, band.upper(), abs(v - 0.5) > 0.05)
         fy = y + 420
         d.rounded_rectangle([cx - 5, fy, cx + 5, fy + 150], radius=5, fill="#3a3d42")
         cy = fy + 150 * (1 - s.get("fader", 1))

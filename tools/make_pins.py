@@ -2,7 +2,7 @@
 """Render Loop & Fader pin graphics (1000x1500 PNG) from tools/pins.json with Pillow – studio look (15 Dec 2026, L-12).
 
 Each pin entry: slug, headline, sub, label, guide (full URL), board, description ("Ad – " first when the guide has
-affiliate links), layout (poster | checklist | numbered | frame), palette (PALETTES key), font (FONTS key);
+affiliate links), layout (poster | checklist | numbered | frame | overlay | split; the last two need photo: a credited Unsplash id), palette (PALETTES key), font (FONTS key);
 checklist needs points [3-4 short strings], numbered needs num.
 Output: static/pins/<slug>.png → live at https://loopandfader.co.uk/pins/<slug>.png after python3 build.py + push.
 Run: python3 tools/make_pins.py [slugs]   then  python3 tools/check_pin_variety.py  and  python3 tools/check_brand.py
@@ -12,6 +12,9 @@ import sys
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from make_ig import photo, shade  # noqa: E402 – same credit check and cache as Instagram
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "static" / "pins"
@@ -64,12 +67,35 @@ def block(d, x, y, text, font, fill, width, gap=1.12):
     return y
 
 
+def render_photo(p, lay, im, bg, ink, acc, face, scale):
+    """Photo pins: overlay = full-bleed photo, split = photo on the top half."""
+    if lay == "overlay":
+        im.paste(photo(p["photo"], W, H), (0, 0))
+        shade(im, 0, 240, 350, 900)
+        shade(im, 240, 250, 900, H)
+        ink, y = "#fbf6ea", 800
+    else:
+        im.paste(photo(p["photo"], W, 720), (0, 0))
+        y = 800
+    d = ImageDraw.Draw(im)
+    lf = f("inter-latin-700-normal.woff", 30)
+    lab = p["label"].upper()
+    d.rounded_rectangle([80, y - 110, 130 + d.textlength(lab, font=lf), y - 50], radius=30, fill=acc)
+    d.text((105, y - 98), lab, font=lf, fill="#1d1f22")
+    y = block(d, 80, y, p["headline"], f(face, 84 * scale), ink, 840)
+    block(d, 80, y + 24, p.get("sub", ""), f("inter-latin-400-normal.woff", 40), ink, 840, 1.3)
+    d.text((80, 1390), "loopandfader.co.uk", font=f("inter-latin-700-normal.woff", 40), fill=acc)
+    return im
+
+
 def render(p):
     bg, ink, acc, tint = PALETTES[p.get("palette", "graphite")]
     face, scale = FONTS[p.get("font", "manrope")]
     im = Image.new("RGB", (W, H), bg)
     d = ImageDraw.Draw(im)
     lay = p.get("layout", "poster")
+    if lay in ("overlay", "split"):
+        return render_photo(p, lay, im, bg, ink, acc, face, scale)
     if lay == "frame":
         d.rounded_rectangle([40, 40, W - 40, H - 40], radius=36, outline=acc, width=10)
     d.rounded_rectangle([80, 110, 80 + d.textlength(p["label"].upper(), font=f("inter-latin-700-normal.woff", 30)) + 50, 170],
