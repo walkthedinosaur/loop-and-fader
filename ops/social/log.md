@@ -3,9 +3,10 @@
 ## Content mix (Instagram pillars, running tally)
 | Week of | Humour (a) | Transition (b) | Gear (c) | Tips (d) | Community (e) |
 |---|---|---|---|---|---|
-| 14 Dec 2026 | 2 | 2 | 1 | 1 | 2 |
-| 21 Dec 2026 | 0 | 0 | 1 | 0 | 0 |
-Order so far (by date): a, b, c, e (all 15 Dec) → b Wed 16 → d Fri 18 → a Sat 19 → e Sun 20. Next: c (gear) or d for Mon 21 Dec, then rotate without back-to-back repeats.
+| 14 Dec 2026 | 2 | 2 | 2 | 1 | 2 |
+| 21 Dec 2026 | 1 | 1 | 3 | 1 | 0 |
+| 28 Dec 2026 | 0 | 0 | 1 | 0 | 0 |
+Order so far (by date): a, b, c, e (all 15 Dec) → b Wed 16 → d Fri 18 → a Sat 19 → e Sun 20. Sat 19 (evening) c → Sun 20 e → Mon 21 c → Tue 22 c → Wed 23 b → Fri 25 c → Sat 26 a → Sun 27 d → Mon 28 c. Next (Wed 30 Dec): e (community – none in week of 21 Dec), then b, a.
 15 Dec 2026 (afternoon run): the 4 IG posts + 2 FB posts queued this morning for 16–19 Dec were all PUBLISHED on 15 Dec between 11:31 and 12:38 UTC (Buffer shows status sent; the humour post as shareNow). Dylan published them himself to fill the empty page (not a fault; L-18 closed). Their times below are what was planned, not what happened. Only FB Sun 20 Dec stayed queued.
 Metrics: none yet – start leaning the mix once 2+ weeks of IG posts have metrics (from ~29 Dec).
 
@@ -43,3 +44,18 @@ Note (extra run): actual send times in Buffer for this morning's batch – IG hu
 - 19 Dec 2026 (Dylan 17 Dec: gear guides on IG, photo-led) · Instagram · c Gear (#ad, photo carousel) · bedroom-dj-producer-speakers-uk · Tue 22 Dec 19:20 · 6b260fc287352906beff0632
   Note: two IG posts were made directly in the Instagram app on 17 Dec 12:37 and 18 Dec 11:18 (DJ quote graphics, not ours).
 - 19 Dec 2026 (Content producer) · Instagram carousel ready, NOT queued: numark-mixtrack-setup (DJ gear, #ad, photo-led) · how-to-set-up-numark-mixtrack-pro-fx · rendered in static/social/2026-12-21/numark-mixtrack-setup – Social producer to queue it in the next free IG slot.
+- 19 Dec 2026 · Instagram · b Transition (filter sweep) · – · Wed 23 Dec 18:39 · 6b26a61d7e60991f2d5d66be
+- 19 Dec 2026 · Instagram · c Gear (Numark set-up, #ad) · how-to-set-up-numark-mixtrack-pro-fx · Fri 25 Dec 18:20 · 6b26a61d7e60991f2d5d66bf (slide 3 photo swapped – real book cover in shot; slide 4 broken arrow fixed)
+- 19 Dec 2026 · Instagram · a Humour (Boxing Day timeline) · – · Sat 26 Dec 11:40 · 6b26a61e7e60991f2d5d66c0
+- 19 Dec 2026 · Instagram · d Tips (first week of practice) · your-first-dj-mix · Sun 27 Dec 19:05 · 6b26a61e8853afb10bccfb65
+- 19 Dec 2026 · Instagram · c Gear (gear ladder, #ad) · dj-gear-ladder-bedroom-to-club · Mon 28 Dec 19:20 · 6b26a66aba690c34a1e06787
+- 19 Dec 2026 · Facebook · guide link (Ad) · bedroom-dj-producer-speakers-uk · Wed 23 Dec 12:15 · 6b26a620c7a6e541bdd108aa
+- 19 Dec 2026 · Facebook · guide link (Ad) · how-to-set-up-numark-mixtrack-pro-fx · Fri 25 Dec 12:10 · 6b26a621c7a6e541bdd108b9
+- 19 Dec 2026 · Facebook · humour cross-post (Boxing Day timeline) · – · Sat 26 Dec 12:20 · 6b26a621ba690c34a1e05541
+- 19 Dec 2026 · Pinterest · DJ Gear for Beginners (Ad) · how-to-set-up-numark-mixtrack-pro-fx · Tue 22 Dec 20:10 · 6b26a66ac7a6e541bdd12757
+- 19 Dec 2026 · Pinterest · DJ Gear for Beginners (Ad) · best-dj-controller-200-300-uk · Wed 23 Dec 14:12 · 6b26a66a8853afb10bcd0c9e
+- 19 Dec 2026 · Pinterest · Learn to DJ · your-first-dj-mix · Fri 25 Dec 16:55 · 6b26a66bcdca2b4c2a1f76ec
+- 19 Dec 2026 · Pinterest · Home Studio Setup (Ad) · bedroom-dj-producer-speakers-uk · Sun 27 Dec 15:10 · 6b26a66bc7a6e541bdd12760
+  Queues after this run: IG 9 (to Mon 28 Dec), FB 5 (to Sat 26), Pinterest 6 (to Sun 27). Nothing over 10.
+  Next run (Tue 22 Dec): check dj-gear-ladder-bedroom-to-club is live (held to 20 Dec, needs the Operator's Mon 21 rebuild; the Mon 28 IG post points to it) – run build.py and push if not; then make its pin (overlay layout) and FB link post for 27–29 Dec. IG is full to Mon 28.
+  Tool notes: make_ig.py mixer diagrams take an optional "filter" knob; make_pins.py has photo layouts overlay and split (need "photo"). Fonts have no arrow glyph – don't use → in slides. Buffer uploads are limited to 30 a minute. Buffer list_posts with a 4-status filter wrongly returned 0 posts on 19 Dec – if a queue looks empty, list again without filters before queueing.
