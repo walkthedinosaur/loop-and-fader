@@ -39,3 +39,6 @@ Note (extra run): actual send times in Buffer for this morning's batch – IG hu
 - 16 Dec 2026 · Pinterest · DJ Gear for Beginners (Ad) · best-beginner-dj-controllers-uk (new pin, numbered/slate) · Mon 21 Dec 14:12 · 6b2278b85baeb8004f84f5bb
 - 16 Dec 2026 · Facebook · guide link · rekordbox-vs-serato-vs-djay-vs-virtualdj · Mon 21 Dec 12:15 · 6b2278b8bed70e7abdd36e08
   Next run (Sat 19 Dec): IG Wed 23 / Fri 25 / Sat 26 / Sun 27 + Mon 28 early; FB 2 more for 22–27 Dec; Pinterest ~4 for 22–27 Dec (not best-beginner before 28 Dec).
+- 19 Dec 2026 (Dylan 17 Dec: gear guides on IG, photo-led) · Instagram · c Gear (#ad, photo carousel) · best-dj-controller-200-300-uk · Sat 19 Dec 18:30 · 6b260fc1a35e6e409d9f8a6c
+- 19 Dec 2026 (Dylan 17 Dec: gear guides on IG, photo-led) · Instagram · c Gear (#ad, photo carousel) · bedroom-dj-producer-speakers-uk · Tue 22 Dec 19:20 · 6b260fc287352906beff0632
+  Note: two IG posts were made directly in the Instagram app on 17 Dec 12:37 and 18 Dec 11:18 (DJ quote graphics, not ours).
