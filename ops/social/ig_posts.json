@@ -569,5 +569,50 @@
   "guide": "https://loopandfader.co.uk/guides/bedroom-dj-producer-speakers-uk.html",
   "guide_label": "Speakers for a bedroom DJ or producer",
   "caption": "Got a controller and now need something for the sound to come out of? 🔊\n\nFor a bedroom, small powered monitors (3.5–5 inch) beat big PA speakers, and the speakers you already own are fine while you learn.\n\nStarter, Step-up and Serious picks with UK prices checked 16 December 2026 in the guide. Save this for when you're ready to upgrade.\n\nFull guide at loopandfader.co.uk (link in bio)\n#ad – our guide contains affiliate links\n\n#studiomonitors #homestudio #bedroomproducer #bedroomdj #djsetup #musicproduction #djgear #ukproducer"
+ },
+ {
+  "slug": "numark-mixtrack-setup",
+  "week": "2026-12-21",
+  "theme": "teal",
+  "label": "DJ gear",
+  "photo": "1785061383238-d58f5ca983ba",
+  "headline": "Got a Numark Mixtrack for Christmas?",
+  "sub": "Set it up in five steps with free Serato DJ Lite.",
+  "slides": [
+   {
+    "title": "Free software first",
+    "text": "Download Serato DJ Lite from serato.com. The Mixtrack Pro FX unlocks it for free, already mapped.",
+    "photo": "1579362243176-b746a02bc030"
+   },
+   {
+    "title": "One USB cable",
+    "text": "It's powered by your laptop's USB port. No power adapter, no batteries.",
+    "diagram": {
+     "type": "big",
+     "text": "USB"
+    }
+   },
+   {
+    "title": "Speakers in the back",
+    "text": "Powered speakers go in the RCA Master Output on the back. Headphones go in the front (1/4\" or 3.5 mm).",
+    "photo": "1594823274242-19036bf455e9"
+   },
+   {
+    "title": "Computer on first",
+    "text": "Faders and gains to zero, switch on the computer, then the speakers. Reverse it when you finish – no loud pop.",
+    "diagram": {
+     "type": "big",
+     "text": "1 → 2"
+    }
+   },
+   {
+    "title": "No sound? Check this",
+    "text": "Channel fader up, crossfader not hard over, Master Gain up, speakers in the RCA output. Skip Bluetooth headphones for cueing.",
+    "photo": "1533379007656-3a10925da2e2"
+   }
+  ],
+  "guide": "https://loopandfader.co.uk/guides/how-to-set-up-numark-mixtrack-pro-fx.html",
+  "guide_label": "How to set up the Numark Mixtrack Pro FX",
+  "caption": "Unwrapped a Numark Mixtrack? 🎧\n\nFree Serato DJ Lite, one USB cable, speakers in the RCA output on the back, headphones in the front – and switch the computer on before the speakers.\n\nThe full guide also covers the first controls to learn, a no-sound checklist, and what's different on the Platinum FX and the new Mixtrack Go (UK prices checked 19 December 2026).\n\nFull guide at loopandfader.co.uk (link in bio)\n#ad – our guide contains affiliate links\n\n#numark #mixtrack #seratodj #beginnerdj #djsetup #learntodj #djgear #ukdj"
  }
 ]

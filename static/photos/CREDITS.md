@@ -61,3 +61,16 @@ Added 16 Dec 2026 (hotlinked; from unsplash.com free-licence search pages dj-con
 - 1681683967405-7efef2cd810c – Techivation – unsplash.com/photos/a-desk-with-a-keyboard-and-a-monitor-RINfyuHMZLg – bedroom-dj-producer-speakers-uk
 - 1514320291840-2e0a9bf2a9ae – John Matychuk – unsplash.com/photos/music-room-with-lights-turned-on-gUK3lA3K7Yo – bedroom-dj-producer-speakers-uk
 - 1627407660893-fe01f60d44c4 – Luis Gherasim – unsplash.com/photos/black-flat-screen-computer-monitor-on-brown-wooden-desk-aLPY2rRTYQI – bedroom-dj-producer-speakers-uk
+Added 19 Dec 2026 (hotlinked; from unsplash.com free-licence search pages cdj, dj-booth, dj-controller, numark and headphones-laptop, plus the Numark photo's own page ("Free to use under the Unsplash License"), read 19 Dec 2026 – none on plus.unsplash.com / Unsplash+. Images loaded from this cloud run and were eyeballed: a Numark-branded controller in the Numark guide hero; the Numark guide's other photos show no controllers (cable, laptops, headphones, a desk speaker); Pioneer DJ gear (incl. a DDJ-SR2) in the gear-ladder photos, which is an AlphaTheta/Pioneer DJ guide):
+- 1785061383238-d58f5ca983ba – Cord Allman – unsplash.com/photos/a-djs-hands-operating-a-numark-controller-during-a-performance-IjeEGAFHXtw – how-to-set-up-numark-mixtrack-pro-fx (hero)
+- 1579362243176-b746a02bc030 – Alex Ghizila – unsplash.com/photos/a-laptop-computer-with-headphones-and-a-mouse-vUjJztdX4H0 – how-to-set-up-numark-mixtrack-pro-fx
+- 1594823274242-19036bf455e9 – Walling – unsplash.com/photos/black-and-silver-laptop-computer-beside-black-headphones-Yk3diwJhgpU – how-to-set-up-numark-mixtrack-pro-fx
+- 1593697820932-7b80b2ec386f – Soundtrap – unsplash.com/photos/woman-in-gray-long-sleeve-shirt-using-macbook-pro-C-2Wky-LT7k – how-to-set-up-numark-mixtrack-pro-fx
+- 1533379007656-3a10925da2e2 – Ales Nesetril – unsplash.com/photos/black-corded-headphones-on-white-wooden-table-tSJ6HVplkko – how-to-set-up-numark-mixtrack-pro-fx
+- 1670880016278-8d0b2f4ebbac – João Vicente Watanabe – unsplash.com/photos/a-man-in-headphones-is-mixing-music-AedW1VHYepw – dj-gear-ladder-bedroom-to-club (hero)
+- 1660211934853-e33d8a02201d – engin akyurt – unsplash.com/photos/a-person-playing-a-music-instrument-VFKxeErl3O0 – dj-gear-ladder-bedroom-to-club
+- 1558474566-cbeb8b92cf48 – Denisse Leon – unsplash.com/photos/red-audio-mixer-D2z_YPa5Zro – dj-gear-ladder-bedroom-to-club
+- 1600102975337-e66752d32557 – Sam van Bussel – unsplash.com/photos/person-playing-audio-mixer-in-close-up-photography-MrE4n1hzvLg – dj-gear-ladder-bedroom-to-club
+- 1601418059872-2ac6d694946d – Sam van Bussel – unsplash.com/photos/person-in-gray-shirt-playing-audio-mixer-RpbhPzhxSlI – dj-gear-ladder-bedroom-to-club
+- 1670880016281-b3f74cdd7ddc – João Vicente Watanabe – unsplash.com/photos/a-dj-mixing-music-in-a-tent-at-a-party-AUQrdl6VhlM – dj-gear-ladder-bedroom-to-club
+- (reused, already credited above) 1595756630452-736bc8ef3693 – how-to-set-up-numark-mixtrack-pro-fx

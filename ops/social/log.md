@@ -42,3 +42,4 @@ Note (extra run): actual send times in Buffer for this morning's batch – IG hu
 - 19 Dec 2026 (Dylan 17 Dec: gear guides on IG, photo-led) · Instagram · c Gear (#ad, photo carousel) · best-dj-controller-200-300-uk · Sat 19 Dec 18:30 · 6b260fc1a35e6e409d9f8a6c
 - 19 Dec 2026 (Dylan 17 Dec: gear guides on IG, photo-led) · Instagram · c Gear (#ad, photo carousel) · bedroom-dj-producer-speakers-uk · Tue 22 Dec 19:20 · 6b260fc287352906beff0632
   Note: two IG posts were made directly in the Instagram app on 17 Dec 12:37 and 18 Dec 11:18 (DJ quote graphics, not ours).
+- 19 Dec 2026 (Content producer) · Instagram carousel ready, NOT queued: numark-mixtrack-setup (DJ gear, #ad, photo-led) · how-to-set-up-numark-mixtrack-pro-fx · rendered in static/social/2026-12-21/numark-mixtrack-setup – Social producer to queue it in the next free IG slot.
