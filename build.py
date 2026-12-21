@@ -35,7 +35,7 @@ INSTAGRAM = ""   # set when an account exists (not planned before launch)
 PINTEREST = ""   # set when the account exists (register L-08)
 GOATCOUNTER = "loopandfader"  # L-04 done 17 Dec 2026
 ADSENSE_CLIENT = "ca-pub-3744296624924588"  # e.g. "ca-pub-1234567890123456"; set when Dylan's AdSense account exists. Adds the AdSense head code to every page (Tempokey included) and writes ads.txt.
-PIN_VERIFY = ""   # Pinterest domain claim – set later
+PIN_VERIFY = "95c9bb53e4cd89f8bc5ee4eb8210d6c3"   # Pinterest domain claim (Loop & Fader account, 21 Dec 2026)
 # Pinterest RSS feeds: one feed per board (board id -> short name). Empty until the account exists.
 PIN_FEEDS = {}
 # ---------------------------------------
