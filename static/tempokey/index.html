@@ -300,7 +300,7 @@ $('tapReset').onclick=()=>{taps=[];$('tapBpm').textContent='– BPM';$('tapInfo'
 
 // ---- Pro ----
 // Fill in ONE provider once Dylan's account exists. Until then Pro shows "coming soon".
-const PRO={live:false,stripeMonthly:'',stripeYearly:'',paddleToken:'live_e1a32c7b3228dbe7523a21427bf',paddleMonthly:'pri_01m9trrtggjnnyaqk0nf5ypzt9',paddleYearly:'pri_01m9trsm82svza6f8ywc08wbr8'};
+const PRO={live:true,stripeMonthly:'',stripeYearly:'',paddleToken:'live_e1a32c7b3228dbe7523a21427bf',paddleMonthly:'pri_01m9trrtggjnnyaqk0nf5ypzt9',paddleYearly:'pri_01m9trsm82svza6f8ywc08wbr8'};
 // live:true only once Paddle has approved loopandfader.co.uk; until then Pro shows prices but no checkout and free has no track limit.
 const FREE_MAX=PRO.live?10:Infinity;
 let pro=store.get('pro',null);
