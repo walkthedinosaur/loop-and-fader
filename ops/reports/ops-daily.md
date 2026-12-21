@@ -26,3 +26,11 @@ Newest entries at the bottom.
 - Numbers: **not verified** – the cloud network policy refuses loopandfader.goatcounter.com (403), so the GoatCounter API can't be read from runs until Dylan allows that host in the project's cloud environment. Counting itself starts from this deploy.
 - Growth action: /links.html featured list gets the £200–£300 controller guide (Christmas money, Dylan's gear priority) and the Hercules Inpulse 300 MK2 set-up guide, ahead of Christmas Day set-ups. Swap to New Year "learn to DJ/produce" from 1 Jan.
 - Blocked: GoatCounter API host (Dylan, environment network setting); L-06 Search Console (Dylan).
+
+## 2026-12-21 (Mon, Operator)
+- Checks: build passes (17 pages, 11 guides, brand check OK, new link check OK). Last 3 Pages runs succeeded (latest 66f2389, weekly review 20 Dec). Direct 200 checks: **not verified** (the cloud proxy refuses the domain).
+- Numbers (GoatCounter API, 15–21 Dec, includes our own checks): 18 visits (17 Dec 8, 19 Dec 1, 20 Dec 9, others 0). Top pages: home 5, bedroom-dj-producer-speakers-uk 3, your-first-dj-mix 2, five other guides 1 each. Amazon click events 3 (best-beginner-dj-controllers-uk, how-to-set-up-numark-mixtrack-pro-fx, bedroom-dj-producer-speakers-uk). Referrers: 12 unknown, 4 own site, 1 Facebook, 1 l.meta.ai.
+- Register: no OPERATOR rows open. L-05 (full launch) already DONE 16 Dec.
+- Growth action: automation backlog item 1 done – tools/check_links.py, now run at the end of every build (fails the build on a broken internal link, an unreplaced shortcode, an Amazon link without tag/sponsored/click event, or a guide with no affiliate link or Ad line). Tested by injecting a broken link and an untagged Amazon link (4 FAILs caught). External run: only 2 outside links in the built pages (Instagram, AdSense script), both refused by the cloud proxy, so not verified.
+- Next run (Thu 24 Dec): improve the most-visited guide (bedroom-dj-producer-speakers-uk). New Year featuring swap from 1 Jan.
+- Blocked/on Dylan: L-06 sitemap submit + Bing import; Pinterest domain claim; close stale PR #1 (weekly-2026-12-20.md approval list).

@@ -461,6 +461,9 @@ def main():
     import subprocess, sys
     if subprocess.run([sys.executable, str(ROOT / "tools" / "check_brand.py")]).returncode:
         sys.exit("Brand check failed – fix the FAIL lines above before pushing (tools/check_brand.py)")
+    # Link check (automation backlog 1): internal links, affiliate tags/labels, every guide has an affiliate link.
+    if subprocess.run([sys.executable, str(ROOT / "tools" / "check_links.py")]).returncode:
+        sys.exit("Link check failed – fix the FAIL lines above before pushing (tools/check_links.py)")
 
 
 if __name__ == "__main__":
