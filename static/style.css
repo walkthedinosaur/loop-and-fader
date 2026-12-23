@@ -653,3 +653,10 @@ body.k-home .site-footer { margin-top: 0; }
 }
 article .hero { box-shadow: none; }
 .site-header .brand svg > rect:first-child { fill: #2a2d31; }
+
+/* Phones: wide guide tables scroll inside themselves, long source URLs wrap (23 Dec 2026) */
+@media (max-width: 640px) {
+  main table { display: block; max-width: 100%; overflow-x: auto; }
+  main td, main th { text-align: left; vertical-align: top; padding: 6px 8px 6px 0; }
+  main p, main li { overflow-wrap: anywhere; }
+}

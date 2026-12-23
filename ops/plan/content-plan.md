@@ -23,10 +23,10 @@ Pillars (also future Pinterest boards): DJ gear · Learn to DJ · Home studio ·
 ## Wave 2 – buying ladders (from Wed 23 Dec)
 > 14 Dec 2026 – Dylan's priority: high-value gear guides first (e.g. controllers £200–£300). Gear-buying guides in waves 2–3 (laptop for DJing, audio interfaces, MIDI keyboards, home studio under £500) should be taken before technique guides when they are next.
 9. [x] 19 Dec 2026 dj-gear-ladder-bedroom-to-club (date 20 Dec) – From bedroom to club: the DJ gear ladder (controller → standalone all-in-one → club players and mixer) and when to step up
-10. DJ controller vs all-in-one vs turntables – which first?
+10. [x] 23 Dec 2026 dj-controller-vs-all-in-one-vs-turntables (date 24 Dec) – DJ controller vs all-in-one vs turntables – which first?
 11. Learning on club gear: what UK clubs typically have in the booth, and how to practise for it (sourced, no claims about named venues unless their own page says so)
 12. (moved to 8a on 13 Dec) Numark Mixtrack set-up
-13. Best laptop for DJing on a budget – minimum specs from software makers' published requirements
+13. [x] 23 Dec 2026 best-laptop-for-djing-budget-uk – Best laptop for DJing on a budget – minimum specs from software makers' published requirements
 
 ## Wave 3 – home studio (from early January)
 14. Home studio for beginners under £500 – the minimum kit list

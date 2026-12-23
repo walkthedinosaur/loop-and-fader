@@ -74,3 +74,16 @@ Added 19 Dec 2026 (hotlinked; from unsplash.com free-licence search pages cdj, d
 - 1601418059872-2ac6d694946d – Sam van Bussel – unsplash.com/photos/person-in-gray-shirt-playing-audio-mixer-RpbhPzhxSlI – dj-gear-ladder-bedroom-to-club
 - 1670880016281-b3f74cdd7ddc – João Vicente Watanabe – unsplash.com/photos/a-dj-mixing-music-in-a-tent-at-a-party-AUQrdl6VhlM – dj-gear-ladder-bedroom-to-club
 - (reused, already credited above) 1595756630452-736bc8ef3693 – how-to-set-up-numark-mixtrack-pro-fx
+Added 23 Dec 2026 (hotlinked; each photo page read, free Unsplash License, all viewed for brands):
+- 1528243097678-739049bbf2e7 – Feliphe Schiarolli – unsplash.com/photos/two-laptop-computers-and-dj-turntables-oeHaXN3WiLk – best-laptop-for-djing-budget-uk
+- 1581993652908-2219c25c3623 – Erik Mclean – unsplash.com/photos/black-flat-screen-computer-monitor-turned-on-near-audio-mixer-IFYQ76FnXTU – best-laptop-for-djing-budget-uk
+- 1562876782-f324b8ac8e4c – blocks – unsplash.com/photos/black-and-gray-laptop-RvDi7uf9ugI – best-laptop-for-djing-budget-uk
+- 1758598497575-9d46f32dff1b – Vitaly Gariev – unsplash.com/photos/man-wearing-headphones-works-on-laptop-at-desk-qOHFI6Nb4Uk – best-laptop-for-djing-budget-uk
+- 1498050108023-c5249f4df085 – Christopher Gower – unsplash.com/photos/a-macbook-with-lines-of-code-on-its-screen-on-a-busy-desk-m_HRfLhgABo – best-laptop-for-djing-budget-uk
+- 1461784180009-21121b2f204c – Gabriel Barletta – unsplash.com/photos/black-dj-turn-table-next-to-laptop-computer-OuLVg5ZKphI – best-laptop-for-djing-budget-uk
+- 1775594143947-496a175f3f97 – Moses Malik Roldan – unsplash.com/photos/two-djs-playing-records-at-a-wooden-console-Jbv6EBS5j48 – dj-controller-vs-all-in-one-vs-turntables
+- 1708955340332-4d0d3031580e – Elbert Lora – unsplash.com/photos/a-dj-mixing-a-track-on-a-turntable-GgfhJ1p0r-E – dj-controller-vs-all-in-one-vs-turntables
+- 1633284396553-9d9501074745 – Mauricio Alarcón – unsplash.com/photos/a-man-is-using-a-dj-controller-on-a-table--UdvpbLOtFM – dj-controller-vs-all-in-one-vs-turntables
+- 1651065699236-6a6885503943 – Flavio Anibal – unsplash.com/photos/a-dj-turntable-with-a-red-light-m6nTS8pgHbw – dj-controller-vs-all-in-one-vs-turntables
+- 1616714109948-c74fe5029a4d – Jakob Rosen – unsplash.com/photos/amber-vinyl-record-on-turntable-KA1WM_yQGF8 – dj-controller-vs-all-in-one-vs-turntables
+- 1483412033650-1015ddeb83d1 – blocks – unsplash.com/photos/headphones-and-vintage-vinyl-records-T3mKJXfdims – dj-controller-vs-all-in-one-vs-turntables

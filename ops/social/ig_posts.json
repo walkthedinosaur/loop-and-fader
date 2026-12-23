@@ -855,5 +855,50 @@
   "guide": "https://loopandfader.co.uk/guides/dj-gear-ladder-bedroom-to-club.html",
   "guide_label": "The DJ gear ladder: bedroom to club",
   "caption": "Do you need club gear to get good? No 🎛️\n\nStep 1: controller + laptop (about £299)\nStep 2: standalone all-in-one (about £938–£999)\nStep 3: club-style gear (about £2,999 and up)\n\nMost people should stay on step 1 until they can mix confidently and know they want to play out. UK prices checked 19 December 2026 – check before you buy.\n\nWhich step are you on: 1, 2 or 3?\n\nFull guide at loopandfader.co.uk – link in bio\n#ad – our guide contains affiliate links\n\n#djgear #djcontroller #bedroomdj #learntodj #djsetup #cdj #djing #beginnerdj #ukdj"
+ },
+ {
+  "slug": "dj-laptop",
+  "week": "2026-12-28",
+  "theme": "studio",
+  "label": "DJ gear",
+  "photo": "1528243097678-739049bbf2e7",
+  "headline": "Buying a laptop for DJing? Read this first",
+  "sub": "UK prices checked 23 December 2026.",
+  "slides": [
+   {
+    "title": "8GB to mix, 16GB for stems",
+    "text": "rekordbox asks for 8GB of memory, or 16GB if you want to pull vocals and drums out of tracks.",
+    "photo": "1581993652908-2219c25c3623"
+   },
+   {
+    "title": "Avoid Snapdragon",
+    "text": "Serato says its software isn't compatible with ARM-based Windows laptops. Look for Intel Core, AMD Ryzen or Apple M.",
+    "diagram": {
+     "type": "big",
+     "text": "NO"
+    }
+   },
+   {
+    "title": "Cheapest sensible buy",
+    "text": "A refurbished MacBook Air M1, from about £384 with 8GB. Check the condition grade, battery and warranty.",
+    "photo": "1562876782-f324b8ac8e4c"
+   },
+   {
+    "title": "Buying new?",
+    "text": "ASUS Vivobook S14 with a Ryzen 5 and 16GB: about £650. Check the exact model code before you buy.",
+    "diagram": {
+     "type": "big",
+     "text": "£650"
+    }
+   },
+   {
+    "title": "Try yours first",
+    "text": "Serato DJ Lite has a free Practice Mode. If two tracks play without stutters, keep your money.",
+    "photo": "1461784180009-21121b2f204c"
+   }
+  ],
+  "guide": "https://loopandfader.co.uk/guides/best-laptop-for-djing-budget-uk.html",
+  "guide_label": "Best laptop for DJing on a budget",
+  "caption": "The cheapest 16GB laptop in the shop might not run your DJ software 👀\n\n8GB = basic mixing\n16GB = room for stems\nAvoid Windows laptops with a Snapdragon chip – Serato says they aren't compatible\n\nUK prices checked 23 December 2026 – check before you buy.\n\nWhat laptop are you mixing on?\n\nFull guide at loopandfader.co.uk – link in bio\n#ad – our guide contains affiliate links\n\n#djgear #djlaptop #bedroomdj #learntodj #djsetup #rekordbox #serato #beginnerdj #ukdj"
  }
 ]
