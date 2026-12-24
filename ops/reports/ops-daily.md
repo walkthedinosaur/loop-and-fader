@@ -34,3 +34,12 @@ Newest entries at the bottom.
 - Growth action: automation backlog item 1 done – tools/check_links.py, now run at the end of every build (fails the build on a broken internal link, an unreplaced shortcode, an Amazon link without tag/sponsored/click event, or a guide with no affiliate link or Ad line). Tested by injecting a broken link and an untagged Amazon link (4 FAILs caught). External run: only 2 outside links in the built pages (Instagram, AdSense script), both refused by the cloud proxy, so not verified.
 - Next run (Thu 24 Dec): improve the most-visited guide (bedroom-dj-producer-speakers-uk). New Year featuring swap from 1 Jan.
 - Blocked/on Dylan: L-06 sitemap submit + Bing import; Pinterest domain claim; close stale PR #1 (weekly-2026-12-20.md approval list).
+
+## 2026-12-24 (Thu, Operator)
+- Checks: build passes (19 pages, 13 guides, brand and link checks OK). Last 3 Pages runs before this one succeeded (latest 5867da2, 23 Dec). Home, /links.html and 3 guides (gear ladder, DDJ-FLX4 set-up, headphones) loaded normally through the web reader; exact 200 codes **not verified** (the cloud proxy refuses direct requests to the domain).
+- Numbers (GoatCounter API, 18–24 Dec, 24 Dec part-day to about 09:35, may include our own checks): 50 page visits (GoatCounter's total of 52 includes 2 click events). Top pages: home 15, dj-gear-ladder-bedroom-to-club 8, where-to-get-music-to-dj-with-legally-uk 5, how-to-set-up-ddj-flx4 4, bedroom-dj-producer-speakers-uk 4. Amazon click events 2 (best-beginner-dj-controllers-uk, how-to-set-up-numark-mixtrack-pro-fx). Referrers: Facebook 18, unknown 16, own site 17, l.meta.ai 1.
+- Register: no OPERATOR rows open (L-05 done 16 Dec). L-06 note updated: sitemap and Bing import are done.
+- Growth action: improved the gear ladder, now the most-visited guide (it had taken over from the speakers guide named on 21 Dec, 8 visits to 4, with no Amazon clicks). Added a "Which step are you on?" box near the top with DDJ-FLX4 and XDJ-AN Amazon links and a link to the turntables guide. Prices reuse the 19 Dec checks.
+- Also published by this build: dj-controller-vs-all-in-one-vs-turntables (held to today). /links.html: "Buying a controller as a gift?" reworded, since gift buying is over.
+- Next run (Mon 28 Dec): bedroom-dj-producer-speakers-uk (buy links higher up). Swap home and /links.html from Christmas to New Year "learn to DJ/produce" from 1 Jan – first run after that is Mon 4 Jan.
+- Blocked: nothing on Dylan from this run.
