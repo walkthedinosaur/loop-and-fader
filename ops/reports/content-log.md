@@ -51,3 +51,12 @@ One entry per content run: date, guides published (slug), photos added, links ch
 - Fix: guide pages with wide tables or long source URLs scrolled sideways on phones (5 of 13 pages); style.css now scrolls the table inside itself and wraps URLs.
 - Instagram: carousel "dj-laptop" added to ops/social/ig_posts.json and rendered to static/social/2026-12-28/dj-laptop. NOT queued (this task's routine leaves posting to the Social producer).
 - IndexNow: not reachable from cloud (api.indexnow.org blocked) – Operator to ping both new URLs.
+
+## Sat 26 Dec 2026 – scheduled content run
+- Wrote plan items 14 and 15 (per weekly-2026-12-20.md): **home-studio-for-beginners-under-500-uk** (date 26 Dec, live today; Starter MPK Mini IV + ATH-M20x £153 / Step-up Scarlett 2i2 Studio + MPK Mini IV £341 / Serious + Eris 3.5 £416; 5 Amazon shortcodes) and **best-audio-interface-for-beginners-uk** (date 27 Dec – held back by build.py, goes live on the next build on/after 27 Dec, i.e. the Sunday review or the Operator's Mon 28 Dec run; Starter M-Track Duo HD about £65 / Step-up Audient EVO 4 £89–£99 / Serious Scarlett 2i2 £164–£185; 4 Amazon shortcodes).
+- Sources and prices are listed in each guide. Read through WebFetch: two Scan prices came from stored copies (EVO 4 £89 on 14 Dec, Scarlett 2i2 £164 on 16 Dec) and are dated so in the guide. Not used: Andertons 2i2/MPK pages and Thomann's Solo Studio page (October copies), Scan MPK Mini IV £85 (22 Nov copy), Rubadub (two conflicting prices on one page).
+- Not verified: which plug-ins Audient bundles, output socket type on the M-Track Duo HD, whether the CM25 pop filter is in the 2i2 Studio pack (Focusrite says so for the Solo pack) – each guide says so.
+- Photos: 12 new Unsplash hotlinks (free licence, page read for each), all viewed, logged in CREDITS.md. Visible brands: the 48V close-up is a Universal Audio Volt 1, the stack is PreSonus, the red box is an older Focusrite.
+- Links in: bedroom speakers and laptop guides → home studio guide; best-beginner-dj-controllers-uk → controller vs turntables (to-do from 23 Dec). Next run: link the interface guide from home-studio-for-beginners-under-500-uk and bedroom-dj-producer-speakers-uk once live.
+- Both pages rendered at desktop and phone width: no broken images, no sideways scroll. Brand and link checks OK.
+- Instagram: carousel "home-studio-500" added to ops/social/ig_posts.json and rendered to static/social/2026-12-28/home-studio-500. NOT queued (this task's routine leaves posting to the Social producer).

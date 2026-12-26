@@ -87,3 +87,16 @@ Added 23 Dec 2026 (hotlinked; each photo page read, free Unsplash License, all v
 - 1651065699236-6a6885503943 – Flavio Anibal – unsplash.com/photos/a-dj-turntable-with-a-red-light-m6nTS8pgHbw – dj-controller-vs-all-in-one-vs-turntables
 - 1616714109948-c74fe5029a4d – Jakob Rosen – unsplash.com/photos/amber-vinyl-record-on-turntable-KA1WM_yQGF8 – dj-controller-vs-all-in-one-vs-turntables
 - 1483412033650-1015ddeb83d1 – blocks – unsplash.com/photos/headphones-and-vintage-vinyl-records-T3mKJXfdims – dj-controller-vs-all-in-one-vs-turntables
+Added 26 Dec 2026 (hotlinked; each photo page read, free Unsplash License, all viewed for brands):
+- 1794645808003-4bcdf6fa9590 – Hanna Lazar – unsplash.com/photos/home-music-studio-with-desk-equipment-ldySpw0PySY – home-studio-for-beginners-under-500-uk
+- 1602700716983-f9a7058f22b5 – Omid Armin – unsplash.com/photos/black-and-white-computer-keyboard-on-brown-wooden-table-_e_LiyHeQns – home-studio-for-beginners-under-500-uk
+- 1642801454280-fb21d72b84be – Elias Lobos – unsplash.com/photos/a-laptop-computer-sitting-next-to-a-keyboard-Pf6OB0dz3Zw – home-studio-for-beginners-under-500-uk
+- 1649437881547-0f8e365831e0 – Techivation – unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-wooden-desk-a950smHhDeQ – home-studio-for-beginners-under-500-uk
+- 1660631228116-b3643559f611 – Klim Musalimov – unsplash.com/photos/microphone-on-boom-arm-for-podcasting-fxHq67K11-E – home-studio-for-beginners-under-500-uk
+- 1721222259171-fb0ad426df81 – William Hall – unsplash.com/photos/a-man-sitting-in-front-of-a-computer-monitor-next-to-a-keyboard-P7d7ohunXnc – home-studio-for-beginners-under-500-uk
+- 1640756883978-e9b6ddc8f91f – COSMOH – unsplash.com/photos/a-close-up-of-a-stereo-equipment-on-a-table-dtESOLVxQME – best-audio-interface-for-beginners-uk
+- 1649456674221-12b66d8a6fa8 – Techivation – unsplash.com/photos/a-man-sitting-in-front-of-a-computer-monitor-vVRmYWSWy7A – best-audio-interface-for-beginners-uk
+- 1732695833410-3c87f5fda5cd – GAMERCOMP.RU – unsplash.com/photos/a-close-up-of-an-electronic-device-on-a-table-1gKniUpyNI8 – best-audio-interface-for-beginners-uk
+- 1549822531-d99bcfebc360 – Sven Brandsma – unsplash.com/photos/red-focusrite-device-4hXTMl7m5oU – best-audio-interface-for-beginners-uk
+- 1531651008558-ed1740375b39 – Leo Wieling – unsplash.com/photos/grayscale-photo-of-condenser-microphone-beside-pop-filter-bG8U3kaZltE – best-audio-interface-for-beginners-uk
+- 1634041322763-61fc86332d5e – TStudio_lv – unsplash.com/photos/a-stack-of-sound-equipment-sitting-on-top-of-a-table-tvIHej1_-EE – best-audio-interface-for-beginners-uk

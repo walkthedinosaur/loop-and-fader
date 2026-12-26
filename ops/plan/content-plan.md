@@ -29,8 +29,8 @@ Pillars (also future Pinterest boards): DJ gear · Learn to DJ · Home studio ·
 13. [x] 23 Dec 2026 best-laptop-for-djing-budget-uk – Best laptop for DJing on a budget – minimum specs from software makers' published requirements
 
 ## Wave 3 – home studio (from early January)
-14. Home studio for beginners under £500 – the minimum kit list
-15. Audio interfaces for beginners – what the numbers mean, 2-in/2-out is enough to start
+14. [x] 26 Dec 2026 home-studio-for-beginners-under-500-uk – Home studio for beginners under £500 – the minimum kit list
+15. [x] 26 Dec 2026 best-audio-interface-for-beginners-uk (date 27 Dec) – Audio interfaces for beginners – what the numbers mean, 2-in/2-out is enough to start
 16. Studio monitors vs headphones in a small UK room or flat
 17. Free and cheap DAWs (GarageBand, Cakewalk/free tiers, bundled "Lite/Intro" versions) and choosing a paid one
 18. MIDI keyboards for beginners – 25 vs 49 keys, pads, bundled software
