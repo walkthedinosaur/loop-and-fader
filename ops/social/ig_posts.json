@@ -945,5 +945,185 @@
   "guide": "https://loopandfader.co.uk/guides/home-studio-for-beginners-under-500-uk.html",
   "guide_label": "Home studio for beginners under £500",
   "caption": "You don't need an audio interface to start making beats 👀\n\nBeats only: about £153\nBeats + recording: about £341\nAdd speakers: about £416\n\nUK prices checked 26 December 2026 – check before you buy. You'll need a computer, and a stand if you're recording.\n\nWhat's the first thing you bought for your setup?\n\nFull guide at loopandfader.co.uk – link in bio\n#ad – our guide contains affiliate links\n\n#homestudio #musicproduction #bedroomproducer #beatmaker #producerlife #abletonlive #homerecording #beginnerproducer #ukproducer"
+ },
+ {
+  "slug": "first-rig-vote",
+  "week": "2026-12-28",
+  "theme": "teal",
+  "label": "Which would you buy?",
+  "photo": "1601418059872-2ac6d694946d",
+  "headline": "Your first DJ set-up: which would you buy?",
+  "sub": "Vote A, B or C in the comments.",
+  "slides": [
+   {
+    "title": "A. Controller + laptop",
+    "text": "About £299 for a Pioneer DJ DDJ-FLX4, plus the laptop you already own. The cheapest way to learn every basic skill.",
+    "diagram": {
+     "type": "big",
+     "text": "A"
+    }
+   },
+   {
+    "title": "B. All-in-one, no laptop",
+    "text": "About £938–£999 for an AlphaTheta XDJ-AN. Screen built in; plays from a USB stick or streaming on its own.",
+    "diagram": {
+     "type": "big",
+     "text": "B"
+    }
+   },
+   {
+    "title": "C. Turntables + mixer",
+    "text": "About £989–£1,011 for two Pioneer DJ PLX-500 decks and a DJM-250MK2. Then you need records.",
+    "photo": "1708955340332-4d0d3031580e"
+   },
+   {
+    "title": "Our pick for most people",
+    "text": "Start with A. Move up once you can mix without thinking about it. The full guide compares all three.",
+    "diagram": {
+     "type": "big",
+     "text": "?"
+    }
+   }
+  ],
+  "guide": "https://loopandfader.co.uk/guides/dj-controller-vs-all-in-one-vs-turntables.html",
+  "guide_label": "Controller vs all-in-one vs turntables",
+  "caption": "£299, £938 or £989 – where would you start? 🎛️\n\nA: controller + laptop\nB: all-in-one, no laptop\nC: turntables + mixer\n\nUK prices checked December 2026. Tell us A, B or C in the comments – and what you'd play first on it.\n\nFull comparison at loopandfader.co.uk – link in bio.\n\n#ad – our guide contains affiliate links\n\n#djlife #bedroomdj #learntodj #djcontroller #djing #turntables #vinyldj #beginnerdj #djsetup"
+ },
+ {
+  "slug": "cut-on-the-one",
+  "week": "2026-12-28",
+  "theme": "studio",
+  "label": "Transition of the week",
+  "headline": "New year, new skill: the cut on the one",
+  "sub": "The simplest transition there is. Four steps, any controller.",
+  "slides": [
+   {
+    "title": "What it is",
+    "text": "No long blend. On the first beat of a new phrase, you switch straight from track A to track B.",
+    "diagram": {
+     "type": "big",
+     "text": "1"
+    }
+   },
+   {
+    "title": "Get B ready in your headphones",
+    "text": "Match B's tempo to A (Sync is fine while you learn) and set a cue on B's first beat of a drop or verse.",
+    "diagram": {
+     "type": "mixer",
+     "a": {
+      "hi": 0.5,
+      "mid": 0.5,
+      "low": 0.5,
+      "fader": 1
+     },
+     "b": {
+      "hi": 0.5,
+      "mid": 0.5,
+      "low": 0.5,
+      "fader": 0
+     },
+     "note": "A playing out. B cued, fader down."
+    }
+   },
+   {
+    "title": "Count A's phrase",
+    "text": "Count A in bars of 8. Most tracks change every 8 or 16 bars. Get ready in the last bar before a change.",
+    "diagram": {
+     "type": "big",
+     "text": "8"
+    }
+   },
+   {
+    "title": "Swap on the one",
+    "text": "Start B from its cue on the 1 of A's new phrase, and in the same moment pull A's fader down and push B's up.",
+    "diagram": {
+     "type": "mixer",
+     "a": {
+      "hi": 0.5,
+      "mid": 0.5,
+      "low": 0.5,
+      "fader": 0
+     },
+     "b": {
+      "hi": 0.5,
+      "mid": 0.5,
+      "low": 0.5,
+      "fader": 1
+     },
+     "note": "A out, B in – same beat."
+    }
+   },
+   {
+    "title": "Make it cleaner",
+    "text": "Got a crossfader? One flick does both faders at once. Cuts sound best when A ends on a break or a big drop is coming in B.",
+    "diagram": {
+     "type": "big",
+     "text": "CUT"
+    }
+   },
+   {
+    "title": "Practise it",
+    "text": "Ten cuts with two tracks you know well. Record them and listen back: early or late by one beat is easy to hear.",
+    "diagram": {
+     "type": "big",
+     "text": "x10"
+    }
+   }
+  ],
+  "guide": "https://loopandfader.co.uk/guides/your-first-dj-mix.html",
+  "guide_label": "Your first DJ mix",
+  "caption": "Learning to DJ this year? Start with the easiest transition there is 🎛️\n\nGet the next track cued in your headphones, count the phrase, then switch from one track to the other on the first beat. No long blend, no EQ juggling.\n\nIt sounds simple – but landing it on the one every time is a proper skill.\n\nSave this for your first practice session of 2027 – which transition should we break down next?\n\nMore first-mix help at loopandfader.co.uk – link in bio\n\n#djtips #learntodj #bedroomdj #djing #mixing #djtransitions #djcontroller #beginnerdj #newyearnewskill"
+ },
+ {
+  "slug": "bedroom-dj-resolutions",
+  "week": "2026-12-28",
+  "theme": "teal",
+  "label": "Bedroom DJ life",
+  "photo": "1477233534935-f5e6fe7c1159",
+  "headline": "A bedroom DJ's New Year resolutions",
+  "sub": "How long will yours last?",
+  "slides": [
+   {
+    "title": "Sort out my music library",
+    "text": "Proper folders. Tagged genres. No more \"new_new_FINAL (2)\". Starting tomorrow.",
+    "diagram": {
+     "type": "big",
+     "text": "TAGS"
+    }
+   },
+   {
+    "title": "Stop leaning on Sync",
+    "text": "Beatmatch by ear from now on. Right after this one mix. And the next one.",
+    "diagram": {
+     "type": "big",
+     "text": "SYNC"
+    }
+   },
+   {
+    "title": "Actually record a mix",
+    "text": "Not just mean to. Press record, play it back, and only wince a little.",
+    "diagram": {
+     "type": "big",
+     "text": "REC"
+    }
+   },
+   {
+    "title": "No new gear until March",
+    "text": "Totally committed. The thing in my basket doesn't count. It's \"saved for later\".",
+    "diagram": {
+     "type": "big",
+     "text": "£0"
+    }
+   },
+   {
+    "title": "Play more than 12 tunes",
+    "text": "I have 3,000 tracks. I will play more than the same twelve. Probably.",
+    "diagram": {
+     "type": "big",
+     "text": "12"
+    }
+   }
+  ],
+  "caption": "Be honest – how many of these have you made before? 😅\n\nSort the library. Ditch Sync. Record a mix. No new gear. Play more than the same twelve tunes.\n\nWe're giving ours about a week.\n\nWhich one are you actually going to keep? Tell us below – and tag the mate who needs number 5.\n\n#djlife #bedroomdj #djhumour #djmemes #learntodj #djing #newyearsresolutions #djcontroller #beginnerdj"
  }
 ]

@@ -159,5 +159,70 @@
     "photo": "1600102975337-e66752d32557",
     "guide": "https://loopandfader.co.uk/guides/dj-gear-ladder-bedroom-to-club.html",
     "description": "Ad – this guide contains affiliate links. The three steps of DJ gear – controller and laptop, standalone all-in-one, club-style gear – what each step adds, rough UK prices checked December 2026, and when it's worth moving up."
+  },
+  {
+    "board": "DJ Gear for Beginners",
+    "slug": "dj-controller-vs-all-in-one-vs-turntables",
+    "title": "DJ controller vs all-in-one vs turntables – which should a beginner buy first? (UK)",
+    "headline": "Controller, all-in-one or turntables?",
+    "sub": "Which to buy first – with full UK set-up costs.",
+    "label": "DJ gear",
+    "layout": "overlay",
+    "palette": "slate",
+    "font": "manrope7",
+    "photo": "1708955340332-4d0d3031580e",
+    "guide": "https://loopandfader.co.uk/guides/dj-controller-vs-all-in-one-vs-turntables.html",
+    "description": "Ad – this guide contains affiliate links. Controller, standalone all-in-one or turntables and a mixer? What each route costs in the UK, what you still need to add, and which one a beginner DJ should start on. Prices checked December 2026."
+  },
+  {
+    "board": "DJ Gear for Beginners",
+    "slug": "best-laptop-for-djing-budget-uk",
+    "title": "Best laptop for DJing on a budget UK – specs DJ software really needs",
+    "headline": "Best laptop for DJing on a budget",
+    "sub": "What rekordbox and Serato really need.",
+    "label": "DJ gear",
+    "layout": "checklist",
+    "palette": "teal",
+    "font": "inter",
+    "points": [
+      "8GB to mix, 16GB for stems",
+      "Avoid Snapdragon laptops",
+      "Refurbished MacBook Air M1",
+      "Test yours free first"
+    ],
+    "guide": "https://loopandfader.co.uk/guides/best-laptop-for-djing-budget-uk.html",
+    "description": "Ad – this guide contains affiliate links. The laptop specs rekordbox, Serato, Traktor, djay and VirtualDJ ask for, budget picks from about £384 with UK prices checked December 2026, and why to avoid ARM-based Windows laptops."
+  },
+  {
+    "board": "Home Studio Setup",
+    "slug": "home-studio-under-500",
+    "title": "Home studio for beginners under £500 UK – the minimum kit list",
+    "headline": "A home studio for under £500",
+    "sub": "Beats only, recording too, then speakers – UK prices.",
+    "label": "Home studio",
+    "layout": "poster",
+    "palette": "graphite",
+    "font": "manrope7",
+    "guide": "https://loopandfader.co.uk/guides/home-studio-for-beginners-under-500-uk.html",
+    "description": "Ad – this guide contains affiliate links. The minimum kit for a beginner home studio in three steps – beats only, recording too, then speakers – with UK prices checked December 2026 and the free software that comes in the box."
+  },
+  {
+    "board": "Learn to DJ",
+    "slug": "dj-software-which-first",
+    "title": "Free DJ software for beginners UK – which app to learn on first",
+    "headline": "Which DJ software should you learn on?",
+    "sub": "Free versions, paid upgrades, controller fit.",
+    "label": "DJ software",
+    "layout": "checklist",
+    "palette": "amber",
+    "font": "inter",
+    "points": [
+      "What each app gives you free",
+      "What costs extra",
+      "Which works with your controller",
+      "Our pick for a first app"
+    ],
+    "guide": "https://loopandfader.co.uk/guides/rekordbox-vs-serato-vs-djay-vs-virtualdj.html",
+    "description": "Ad – this guide contains affiliate links. rekordbox, Serato, Traktor, djay and VirtualDJ compared for beginners: what's free, what costs extra, and which app suits the controller you already have."
   }
 ]
