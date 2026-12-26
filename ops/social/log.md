@@ -5,8 +5,8 @@
 |---|---|---|---|---|---|
 | 14 Dec 2026 | 2 | 2 | 2 | 1 | 2 |
 | 21 Dec 2026 | 1 | 1 | 3 | 1 | 0 |
-| 28 Dec 2026 | 0 | 0 | 1 | 0 | 0 |
-Order so far (by date): a, b, c, e (all 15 Dec) → b Wed 16 → d Fri 18 → a Sat 19 → e Sun 20. Sat 19 (evening) c → Sun 20 e → Mon 21 c → Tue 22 c → Wed 23 b → Fri 25 c → Sat 26 a → Sun 27 d → Mon 28 c. Next (Wed 30 Dec): e (community – none in week of 21 Dec), then b, a.
+| 28 Dec 2026 | 1 | 1 | 1 | 0 | 1 |
+Order so far (by date): a, b, c, e (all 15 Dec) → b Wed 16 → d Fri 18 → a Sat 19 → e Sun 20. Sat 19 (evening) c → Sun 20 e → Mon 21 c → Tue 22 c → Wed 23 b → Fri 25 c → Sat 26 a → Sun 27 d → Mon 28 c → Wed 30 e → Fri 1 Jan b → Sat 2 Jan a. Next: Sun 3 Jan d (tips), then Mon 4 Jan c (dj-laptop carousel, ready).
 15 Dec 2026 (afternoon run): the 4 IG posts + 2 FB posts queued this morning for 16–19 Dec were all PUBLISHED on 15 Dec between 11:31 and 12:38 UTC (Buffer shows status sent; the humour post as shareNow). Dylan published them himself to fill the empty page (not a fault; L-18 closed). Their times below are what was planned, not what happened. Only FB Sun 20 Dec stayed queued.
 Metrics: none yet – start leaning the mix once 2+ weeks of IG posts have metrics (from ~29 Dec).
 
@@ -66,3 +66,16 @@ Note (extra run): actual send times in Buffer for this morning's batch – IG hu
   Next run (Sat 26 Dec): IG Wed 30 (e Community – none since 20 Dec), Fri 1 Jan (b Transition, New Year "learn to DJ" hook from 1 Jan), Sat 2 Jan (a Humour), Sun 3 Jan (d Tips); FB 2 for 29 Dec–3 Jan; Pinterest ~4 for 29 Dec–3 Jan (any new Wed guides first; do-i-need-dj-headphones / rekordbox-vs-serato are free to re-pin). From ~29 Dec, read IG metrics (2+ weeks of posts).
 - 23 Dec 2026 (Content producer) · Instagram carousel ready, NOT queued: dj-laptop (DJ gear, #ad, photo-led) · best-laptop-for-djing-budget-uk · rendered in static/social/2026-12-28/dj-laptop – Social producer to queue it in the next free IG slot.
 - 26 Dec 2026 (Content producer) · Instagram carousel ready, NOT queued: home-studio-500 (Home studio, #ad, photo-led) · home-studio-for-beginners-under-500-uk · rendered in static/social/2026-12-28/home-studio-500 – Social producer to queue it in the next free IG slot.
+- 25 Dec 2026 (Fri run) · git push refused that day, so images were uploaded to Buffer straight from the run; its commit was kept as Project doc claude/loop-and-fader-social-2026-12-25.patch (applied 26 Dec, below).
+- 25 Dec 2026 · Instagram · e Community (which would you buy?, #ad) · dj-controller-vs-all-in-one-vs-turntables · Wed 30 Dec 18:39 · 6b2e9f932b0a871074e34640
+- 25 Dec 2026 · Pinterest · DJ Gear for Beginners (Ad) · dj-controller-vs-all-in-one-vs-turntables · Tue 29 Dec 20:10 · 6b2e9f9320526577bb6adc9e
+- 25 Dec 2026 · Pinterest · DJ Gear for Beginners (Ad) · best-laptop-for-djing-budget-uk · Thu 31 Dec 20:55 · 6b2e9f94b153ef714d3d7ced
+- 25 Dec 2026 · Facebook · guide link (Ad) · best-laptop-for-djing-budget-uk · Wed 30 Dec 12:15 · 6b2e9f94b153ef714d3d7cf0
+- 25 Dec 2026 · Facebook · guide link (Ad, New Year hook) · dj-controller-vs-all-in-one-vs-turntables · Fri 1 Jan 12:10 · 6b2e9f9573b72b98a4bff3c5
+- 26 Dec 2026 (Sat run) · 25 Dec patch applied to main (first-rig-vote IG post + 2 pins in json; graphics rendered). Push worked this run.
+- 26 Dec 2026 · Instagram · b Transition (cut on the one, New Year hook) · your-first-dj-mix · Fri 1 Jan 18:20 · 6b2fe04c2b0a87107451d02d
+- 26 Dec 2026 · Instagram · a Humour (bedroom DJ's New Year resolutions) · – · Sat 2 Jan 11:40 · 6b2fe04c6a8dfd2bf746ccac
+- 26 Dec 2026 · Pinterest · Home Studio Setup (Ad) · home-studio-for-beginners-under-500-uk (poster/graphite/manrope7) · Fri 1 Jan 16:55 · 6b2fe04d9150bd720abe1235
+- 26 Dec 2026 · Pinterest · Learn to DJ (Ad) · rekordbox-vs-serato-vs-djay-vs-virtualdj (checklist/amber/inter; guide now has Amazon links) · Sat 2 Jan 15:10 · 6b2fe04d3b7750b7ea0bfcce
+  Queues after this run: IG 5 (Sun 27 → Sat 2 Jan), FB 3 (Mon 28, Wed 30, Fri 1 Jan – 3 this week, nothing added), Pinterest 6 (Sun 27 → Sat 2 Jan). Nothing over 10.
+  Next run (Tue 29 Dec): IG Sun 3 Jan (d Tips, New Year "learn to DJ") + Mon 4 Jan (c, dj-laptop carousel ready); home-studio-500 carousel (c, ready) for a later c slot. FB 2–3 for 2–6 Jan (home-studio-for-beginners-under-500-uk, best-audio-interface-for-beginners-uk once live 27 Dec). Pinterest: best-audio-interface-for-beginners-uk first. Read IG metrics (2 weeks of posts from 29 Dec).
