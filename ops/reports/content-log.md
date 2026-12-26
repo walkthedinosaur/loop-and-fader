@@ -60,3 +60,4 @@ One entry per content run: date, guides published (slug), photos added, links ch
 - Links in: bedroom speakers and laptop guides → home studio guide; best-beginner-dj-controllers-uk → controller vs turntables (to-do from 23 Dec). Next run: link the interface guide from home-studio-for-beginners-under-500-uk and bedroom-dj-producer-speakers-uk once live.
 - Both pages rendered at desktop and phone width: no broken images, no sideways scroll. Brand and link checks OK.
 - Instagram: carousel "home-studio-500" added to ops/social/ig_posts.json and rendered to static/social/2026-12-28/home-studio-500. NOT queued (this task's routine leaves posting to the Social producer).
+- IndexNow failed (api.indexnow.org blocked from cloud) – Operator to ping both new URLs.
