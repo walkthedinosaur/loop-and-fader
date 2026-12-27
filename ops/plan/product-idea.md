@@ -24,8 +24,13 @@ shop accounts, accept terms or set up payments. Deadline for a finished draft: S
 
 ## Still to do before 31 Jan 2027
 - Write the 30 sessions and render the PDF (Content producer, two runs; spare time after the gear guides).
-- Open Gumroad and Etsy fee pages on the day and record the costs and terms here.
+- Fees, read 27 Dec 2026 (re-check on the day of listing):
+  - Gumroad (gumroad.com/pricing): 10% + $0.50 per direct sale, 30% if its Discover marketplace finds the buyer, no monthly
+    fee, VAT handled by Gumroad. Whether card processing is included wasn't stated.
+  - Etsy (etsy.com/uk/legal/fees, stored copy from 26 Oct 2026): $0.20 per listing every 4 months, 6.5% transaction fee, 15%
+    on orders from its offsite ads, plus UK payment and operating fees not shown on that page; a set-up fee may apply.
 - Check comparable DJ practice-plan listings for price (no copying).
 
 ## Progress log
 - 20 Dec 2026 – first draft written (this file).
+- 27 Dec 2026 – Gumroad and Etsy fees recorded. Next: write the 30 sessions.

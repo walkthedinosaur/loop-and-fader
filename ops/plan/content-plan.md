@@ -19,6 +19,7 @@ Pillars (also future Pinterest boards): DJ gear · Learn to DJ · Home studio ·
 8. [x] 16 Dec 2026 bedroom-dj-producer-speakers-uk (date 17 Dec) – Speakers for a bedroom DJ or producer setup – monitors vs computer speakers vs PA, neighbours and volume
 8b. [x] 16 Dec 2026 best-dj-controller-200-300-uk – Best DJ controller for £200–£300 UK (Numark Mixtrack Platinum FX / Hercules Inpulse 500 / DDJ-FLX4, Traktor MX2 just over) – added and written first on 16 Dec per Dylan's 14 Dec priority (high-value gear guides, help the shared Amazon account to 3 qualifying sales); this pushed 8a to the next run
 8a. [x] 19 Dec 2026 how-to-set-up-numark-mixtrack-pro-fx – (moved up from wave 2 by the 13 Dec weekly review – judgement, no query data yet: Christmas set-up searches) How to set up the Numark Mixtrack (current model – check numark.com) – UK beginner guide. Written as the Mixtrack Pro FX (most common Mixtrack, about £175) with Platinum FX and the new Mixtrack Go (July 2026) differences.
+8c. DDJ-FLX4 vs Numark Mixtrack Platinum FX – which for a beginner? (added by the 27 Dec weekly review – judgement, no query data; £230–£299 decision; for Sat 2 Jan)
 
 ## Wave 2 – buying ladders (from Wed 23 Dec)
 > 14 Dec 2026 – Dylan's priority: high-value gear guides first (e.g. controllers £200–£300). Gear-buying guides in waves 2–3 (laptop for DJing, audio interfaces, MIDI keyboards, home studio under £500) should be taken before technique guides when they are next.
