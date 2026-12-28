@@ -43,3 +43,11 @@ Newest entries at the bottom.
 - Also published by this build: dj-controller-vs-all-in-one-vs-turntables (held to today). /links.html: "Buying a controller as a gift?" reworded, since gift buying is over.
 - Next run (Mon 28 Dec): bedroom-dj-producer-speakers-uk (buy links higher up). Swap home and /links.html from Christmas to New Year "learn to DJ/produce" from 1 Jan – first run after that is Mon 4 Jan.
 - Blocked: nothing on Dylan from this run.
+
+## 2026-12-28 (Mon, Operator)
+- Checks: build passes (21 pages, 15 guides, brand and link checks OK). Last 3 Pages runs before this one succeeded (latest f3efba1, 27 Dec). Home, /links.html, speakers and audio interface guides loaded normally through the web reader (2 guides checked, not 3); exact 200 codes **not verified** (the cloud proxy refuses direct requests to the domain).
+- Numbers (GoatCounter API, 21–28 Dec, 28 Dec part-day to about 09:35, may include our own checks): 60 page views, 0 so far on 28 Dec. Top pages: home 21, gear ladder 9, then controller vs all-in-one vs turntables, DDJ-FLX4 set-up and music legally 4 each. Amazon click events 0. Referrers: Facebook 28, unknown 16, own site 15, Yahoo 1.
+- L-25 (Operator part) done: click tracking has worked on the live site – GoatCounter holds 3 amazon-* events (speakers 17 Dec, controllers and Numark 20 Dec) and the link and count code in build.py hasn't changed since the first scaffold. So the 0 clicks since 21 Dec look like no clicks rather than broken tracking. No test click was made. The count script itself (gc.zgo.at) can't be loaded from the cloud, so today's behaviour is inferred, not tested.
+- Growth action: bedroom-dj-producer-speakers-uk now has a "Which pair suits you?" box straight after the short answer, with Amazon links for the Eris 3.5, DM-40D-BT and HS5 (the first buy link used to be more than halfway down). It replaces the single-pick box lower down. Prices reuse the 16 Dec checks; none were re-dated. Phone layout checked.
+- Next run (Thu 31 Dec): rebuild, publish anything held back, prepare the New Year wording for home ("Got a controller for Christmas?") and /links.html (two Christmas lines). It goes live on Mon 4 Jan.
+- Blocked: L-24 (AdSense reason) is with Dylan, due 3 Jan. Nothing new.
