@@ -224,5 +224,47 @@
     ],
     "guide": "https://loopandfader.co.uk/guides/rekordbox-vs-serato-vs-djay-vs-virtualdj.html",
     "description": "Ad – this guide contains affiliate links. rekordbox, Serato, Traktor, djay and VirtualDJ compared for beginners: what's free, what costs extra, and which app suits the controller you already have."
+  },
+  {
+    "board": "Home Studio Setup",
+    "slug": "audio-interface-beginners",
+    "title": "Best audio interface for beginners UK – what the numbers mean",
+    "headline": "Audio interfaces for beginners",
+    "sub": "What 2-in/2-out, gain and phantom power mean – and which to buy.",
+    "label": "Home studio",
+    "layout": "overlay",
+    "palette": "deepteal",
+    "font": "manrope",
+    "photo": "1640756883978-e9b6ddc8f91f",
+    "guide": "https://loopandfader.co.uk/guides/best-audio-interface-for-beginners-uk.html",
+    "description": "Ad – this guide contains affiliate links. What an audio interface does, whether you need one yet, what 2-in/2-out, 24-bit, gain and phantom power mean, and three beginner picks from about £65 to £185. UK prices checked December 2026."
+  },
+  {
+    "board": "DJ Gear for Beginners",
+    "slug": "dj-headphones-budget",
+    "title": "Do I need DJ headphones – what matters on a budget",
+    "headline": "Do you need DJ headphones?",
+    "sub": "Yes – but not expensive ones. Here's what matters.",
+    "label": "DJ gear",
+    "layout": "split",
+    "palette": "slate",
+    "font": "manrope7",
+    "photo": "1538505135222-6238e66e7acc",
+    "guide": "https://loopandfader.co.uk/guides/do-i-need-dj-headphones.html",
+    "description": "Ad – this guide contains affiliate links. Wired, closed-back, swivel cups and a comfortable fit matter more than price – and why Bluetooth headphones don't work for DJing. Three UK price steps, checked December 2026."
+  },
+  {
+    "board": "DJ Gear for Beginners",
+    "slug": "beginner-dj-controller-budgets",
+    "title": "Best beginner DJ controller UK – what each budget gets you",
+    "headline": "What a beginner DJ controller gets you at each budget",
+    "sub": "About £60, £150, £225–£300 and £720.",
+    "label": "DJ gear",
+    "layout": "numbered",
+    "num": "4",
+    "palette": "paper",
+    "font": "inter",
+    "guide": "https://loopandfader.co.uk/guides/best-beginner-dj-controllers-uk.html",
+    "description": "Ad – this guide contains affiliate links. The budget ladder for a first DJ controller in the UK – about £60, £150, £225–£300 and £720 – and what you gain at each step. Prices checked December 2026."
   }
 ]

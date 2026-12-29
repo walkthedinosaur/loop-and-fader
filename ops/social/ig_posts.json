@@ -1125,5 +1125,70 @@
    }
   ],
   "caption": "Be honest – how many of these have you made before? 😅\n\nSort the library. Ditch Sync. Record a mix. No new gear. Play more than the same twelve tunes.\n\nWe're giving ours about a week.\n\nWhich one are you actually going to keep? Tell us below – and tag the mate who needs number 5.\n\n#djlife #bedroomdj #djhumour #djmemes #learntodj #djing #newyearsresolutions #djcontroller #beginnerdj"
+ },
+ {
+  "slug": "dj-words-explained",
+  "week": "2027-01-04",
+  "theme": "teal",
+  "label": "DJ tips",
+  "photo": "1470225620780-dba8ba36b745",
+  "headline": "6 DJ words every beginner hears – explained",
+  "sub": "Learning to DJ this year? Start here.",
+  "slides": [
+   {
+    "title": "BPM",
+    "text": "Beats per minute – how fast a track is. Two tracks need the same BPM to play in time together.",
+    "diagram": {
+     "type": "big",
+     "text": "BPM"
+    }
+   },
+   {
+    "title": "Cue",
+    "text": "Listening to the next track in your headphones before the room hears it. The CUE button also marks where it starts.",
+    "photo": "1538505135222-6238e66e7acc"
+   },
+   {
+    "title": "Phrase",
+    "text": "Dance music is built in blocks: 4 beats to a bar, and most sections last 8 or 16 bars. Start the next track on a new block.",
+    "diagram": {
+     "type": "big",
+     "text": "32"
+    }
+   },
+   {
+    "title": "Gain",
+    "text": "Sets how loud each track comes into the mixer, before the fader. Match the two tracks and keep the meters out of the red.",
+    "photo": "1533379007656-3a10925da2e2"
+   },
+   {
+    "title": "EQ",
+    "text": "The HIGH, MID and LOW knobs on each channel. Turn one down to take that part of the sound out – LOW is the bass.",
+    "diagram": {
+     "type": "mixer",
+     "a": {
+      "hi": 0.5,
+      "mid": 0.5,
+      "low": 0.5,
+      "fader": 1
+     },
+     "b": {
+      "hi": 0.5,
+      "mid": 0.5,
+      "low": 0,
+      "fader": 1
+     },
+     "note": "Deck B: LOW cut"
+    }
+   },
+   {
+    "title": "Sync",
+    "text": "One button that matches the tempo and beats of the two tracks for you. Fine to use while you learn the rest.",
+    "photo": "1600102975337-e66752d32557"
+   }
+  ],
+  "guide": "https://loopandfader.co.uk/guides/your-first-dj-mix.html",
+  "guide_label": "Your first DJ mix, step by step",
+  "caption": "New to DJing? These six words come up in every tutorial 🎧\n\nBPM – how fast a track is\nCue – hearing the next track in your headphones first\nPhrase – the 8- or 16-bar blocks a track is built from\nGain – how loud each track comes into the mixer\nEQ – the HIGH, MID and LOW knobs\nSync – matches the tempo for you\n\nSave this for your first practice of the year – which word confused you most when you started?\n\nFull guide at loopandfader.co.uk – link in bio\n#ad – our guide contains affiliate links\n\n#learntodj #djtips #beginnerdj #bedroomdj #djing #djcontroller #mixing #djlife #newyearnewskill"
  }
 ]
