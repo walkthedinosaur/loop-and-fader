@@ -5,10 +5,12 @@
 |---|---|---|---|---|---|
 | 14 Dec 2026 | 2 | 2 | 2 | 1 | 2 |
 | 21 Dec 2026 | 1 | 1 | 3 | 1 | 0 |
-| 28 Dec 2026 | 1 | 1 | 1 | 0 | 1 |
-Order so far (by date): a, b, c, e (all 15 Dec) → b Wed 16 → d Fri 18 → a Sat 19 → e Sun 20. Sat 19 (evening) c → Sun 20 e → Mon 21 c → Tue 22 c → Wed 23 b → Fri 25 c → Sat 26 a → Sun 27 d → Mon 28 c → Wed 30 e → Fri 1 Jan b → Sat 2 Jan a. Next: Sun 3 Jan d (tips), then Mon 4 Jan c (dj-laptop carousel, ready).
+| 28 Dec 2026 | 1 | 1 | 1 | 1 | 1 |
+| 4 Jan 2027 | 0 | 0 | 1 | 0 | 0 |
+Order so far (by date): a, b, c, e (all 15 Dec) → b Wed 16 → d Fri 18 → a Sat 19 → e Sun 20. Sat 19 (evening) c → Sun 20 e → Mon 21 c → Tue 22 c → Wed 23 b → Fri 25 c → Sat 26 a → Sun 27 d → Mon 28 c → Wed 30 e → Fri 1 Jan b → Sat 2 Jan a. → Sun 3 Jan d → Mon 4 Jan c. Next: Wed 6 Jan e (community), Fri 8 b (transition), Sat 9 a (humour), Sun 10 d, Mon 11 c (home-studio-500 carousel ready).
 15 Dec 2026 (afternoon run): the 4 IG posts + 2 FB posts queued this morning for 16–19 Dec were all PUBLISHED on 15 Dec between 11:31 and 12:38 UTC (Buffer shows status sent; the humour post as shareNow). Dylan published them himself to fill the empty page (not a fault; L-18 closed). Their times below are what was planned, not what happened. Only FB Sun 20 Dec stayed queued.
-Metrics: none yet – start leaning the mix once 2+ weeks of IG posts have metrics (from ~29 Dec).
+Metrics (read 29 Dec 2026, Buffer, IG reach per post; likes/saves/shares 0 on every Buffer post): 15 Dec launch batch 31–41 each (all pillars). Since then – humour 27 (train-wreck), 6 (Boxing Day); gear 19, 19, 13, 10, 0 (28 Dec, too new); tips 18, 12; transition 14, 11; community 9. The 3 posts made in the IG app (17–18 Dec, 15 Dec) reached 45–54.
+Lean: numbers are too small to separate pillars; keep the even rotation. Small lean towards humour and photo-led gear (top two after launch). Re-read on Sat 2 Jan / Tue 5 Jan.
 
 ## Queued posts
 One line per queued post: date queued · channel · pillar · guide slug · scheduled time (Europe/London) · Buffer post id.
@@ -79,3 +81,14 @@ Note (extra run): actual send times in Buffer for this morning's batch – IG hu
 - 26 Dec 2026 · Pinterest · Learn to DJ (Ad) · rekordbox-vs-serato-vs-djay-vs-virtualdj (checklist/amber/inter; guide now has Amazon links) · Sat 2 Jan 15:10 · 6b2fe04d3b7750b7ea0bfcce
   Queues after this run: IG 5 (Sun 27 → Sat 2 Jan), FB 3 (Mon 28, Wed 30, Fri 1 Jan – 3 this week, nothing added), Pinterest 6 (Sun 27 → Sat 2 Jan). Nothing over 10.
   Next run (Tue 29 Dec): IG Sun 3 Jan (d Tips, New Year "learn to DJ") + Mon 4 Jan (c, dj-laptop carousel ready); home-studio-500 carousel (c, ready) for a later c slot. FB 2–3 for 2–6 Jan (home-studio-for-beginners-under-500-uk, best-audio-interface-for-beginners-uk once live 27 Dec). Pinterest: best-audio-interface-for-beginners-uk first. Read IG metrics (2 weeks of posts from 29 Dec).
+- 29 Dec 2026 (Tue run) · queues checked – IG 3 (Wed 30, Fri 1, Sat 2), FB 2 (Wed 30, Fri 1), Pinterest 4 (Tue 29 → Sat 2). Mon 28 IG/FB/pin all sent.
+- 29 Dec 2026 · Instagram · d Tips (6 DJ words explained, #ad, New Year hook) · your-first-dj-mix · Sun 3 Jan 19:05 · 6b33d4a6ee76f8b08e02908a
+- 29 Dec 2026 · Instagram · c Gear (dj-laptop carousel, #ad; queued early – slots to Sun 3 Jan full) · best-laptop-for-djing-budget-uk · Mon 4 Jan 19:20 · 6b33d4b7131484acae080fe0
+- 29 Dec 2026 · Facebook · guide link (Ad, New Year hook) · home-studio-for-beginners-under-500-uk · Sat 2 Jan 12:20 · 6b33d4d0ee76f8b08e029d26
+- 29 Dec 2026 · Facebook · guide link (Ad) · best-audio-interface-for-beginners-uk · Mon 4 Jan 12:15 · 6b33d4d02a68e87cc663aced
+- 29 Dec 2026 · Facebook · guide link (Ad, New Year hook) · best-beginner-dj-controllers-uk · Wed 6 Jan 12:15 · 6b33d4d18c7ad6599fd0d697
+- 29 Dec 2026 · Pinterest · Home Studio Setup (Ad) · best-audio-interface-for-beginners-uk (overlay/deepteal/manrope) · Sun 3 Jan 15:10 · 6b33d4ce816c717eb72b5dc6
+- 29 Dec 2026 · Pinterest · DJ Gear for Beginners (Ad) · do-i-need-dj-headphones (split/slate/manrope7) · Mon 4 Jan 14:12 · 6b33d4ce816c717eb72b5dc8
+- 29 Dec 2026 · Pinterest · DJ Gear for Beginners (Ad) · best-beginner-dj-controllers-uk (numbered/paper/inter) · Wed 6 Jan 14:12 · 6b33d4cff825697b224d1e88
+  Queues after this run: IG 5 (Wed 30 → Mon 4 Jan), FB 5 (Wed 30 → Wed 6 Jan), Pinterest 7 (Tue 29 → Wed 6 Jan). Nothing over 10.
+  Next run (Sat 2 Jan): IG Wed 6 (e Community, New Year "learn to DJ"), Fri 8 (b Transition), Sat 9 (a Humour), Sun 10 (d), Mon 11 early (c, home-studio-500 carousel ready); any new guides from Wed 30 Dec (MIDI keyboards, microphones) first on FB/Pinterest. FB link posts now carry metadata.facebook.linkAttachment with the guide URL.
