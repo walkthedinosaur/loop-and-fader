@@ -71,3 +71,4 @@ One entry per content run: date, guides published (slug), photos added, links ch
 - Links in: home studio under £500 and audio interface guides → MIDI keyboards. Next run: link the microphone guide from those two once live.
 - Both pages rendered at desktop and phone width: no broken images, no sideways scroll. Brand and link checks OK.
 - Instagram: carousels "midi-keyboards" and "home-microphones" added to ops/social/ig_posts.json and rendered to static/social/2027-01-04/. NOT queued (this task's routine leaves posting to the Social producer); don't post home-microphones before 31 Dec.
+- IndexNow failed (api.indexnow.org blocked from cloud) – Operator to ping both new URLs.
