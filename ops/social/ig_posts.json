@@ -1190,5 +1190,92 @@
   "guide": "https://loopandfader.co.uk/guides/your-first-dj-mix.html",
   "guide_label": "Your first DJ mix, step by step",
   "caption": "New to DJing? These six words come up in every tutorial 🎧\n\nBPM – how fast a track is\nCue – hearing the next track in your headphones first\nPhrase – the 8- or 16-bar blocks a track is built from\nGain – how loud each track comes into the mixer\nEQ – the HIGH, MID and LOW knobs\nSync – matches the tempo for you\n\nSave this for your first practice of the year – which word confused you most when you started?\n\nFull guide at loopandfader.co.uk – link in bio\n#ad – our guide contains affiliate links\n\n#learntodj #djtips #beginnerdj #bedroomdj #djing #djcontroller #mixing #djlife #newyearnewskill"
+ },
+ {
+  "slug": "midi-keyboards",
+  "week": "2027-01-04",
+  "theme": "studio",
+  "label": "Home studio",
+  "photo": "1522870389523-7e83c0065eaf",
+  "headline": "25 keys or 49? Pick your first MIDI keyboard",
+  "sub": "UK prices checked 30 December 2026.",
+  "slides": [
+   {
+    "title": "Making beats? 25 keys",
+    "text": "Akai MPK Mini IV, about £94: 25 keys, 8 pads and 8 knobs. Small enough to sit in front of a laptop.",
+    "photo": "1506917288995-8f5ee0aa4c1f"
+   },
+   {
+    "title": "Playing with two hands? 49",
+    "text": "M-Audio Keystation 49 MK3, about £71: full-size keys and a sustain pedal socket. No pads.",
+    "photo": "1685654054911-1f1e99e2e4df"
+   },
+   {
+    "title": "Want both? £209",
+    "text": "Novation Launchkey 49 MK4: 49 keys, 16 pads and 9 faders. The 37-key version was £174.",
+    "diagram": {
+     "type": "big",
+     "text": "£209"
+    }
+   },
+   {
+    "title": "It makes no sound itself",
+    "text": "A MIDI keyboard tells your software which note you pressed. The software makes the sound.",
+    "photo": "1525362081669-2b476bb628c3"
+   },
+   {
+    "title": "Free software in the box",
+    "text": "All of these come with Ableton Live Lite: 8 tracks and 16 scenes, enough for a first track.",
+    "photo": "1584903354420-f2eea627b2c1"
+   }
+  ],
+  "guide": "https://loopandfader.co.uk/guides/midi-keyboards-for-beginners-uk.html",
+  "guide_label": "MIDI keyboards for beginners",
+  "caption": "How many keys do you actually need? 🎹\n\nBeats: 25 keys, about £94\nTwo-handed playing: 49 keys, about £71\nKeys, pads and faders: about £209\n\nUK prices checked 30 December 2026 – check before you buy.\n\nDo you play, or tap it all in on pads?\n\nFull guide at loopandfader.co.uk – link in bio\n#ad – our guide contains affiliate links\n\n#homestudio #musicproduction #bedroomproducer #homerecording #beginnerproducer #ukproducer #midikeyboard #beatmaker"
+ },
+ {
+  "slug": "home-microphones",
+  "week": "2027-01-04",
+  "theme": "studio",
+  "label": "Home studio",
+  "photo": "1601856254555-a9c0ebef8af3",
+  "headline": "Recording in a bedroom? Read this first",
+  "sub": "UK prices checked 30 December 2026.",
+  "slides": [
+   {
+    "title": "Echoey room? Go dynamic",
+    "text": "Dynamic microphones pick up less of the room. Stay close and your voice wins.",
+    "photo": "1588800347304-ec7e6f353327"
+   },
+   {
+    "title": "Quiet, soft room? Condenser",
+    "text": "More detail, but it also hears the laptop fan and the bus outside.",
+    "photo": "1783910645661-a0b5ed8bed9b"
+   },
+   {
+    "title": "Got an interface? £99",
+    "text": "The Shure SM58 is a dynamic vocal microphone with a built-in pop filter. Add an XLR cable.",
+    "diagram": {
+     "type": "big",
+     "text": "£99"
+    }
+   },
+   {
+    "title": "No interface? £199",
+    "text": "The RØDE PodMic USB plugs straight into a computer, and has XLR for later.",
+    "photo": "1776690329305-fb4141bd528a"
+   },
+   {
+    "title": "Free upgrade",
+    "text": "Record near an open wardrobe, a curtain or a sofa. Soft things soak up echo.",
+    "diagram": {
+     "type": "big",
+     "text": "£0"
+    }
+   }
+  ],
+  "guide": "https://loopandfader.co.uk/guides/best-microphone-home-vocals-podcasts-uk.html",
+  "guide_label": "Microphones for home vocals and podcasts",
+  "caption": "The room matters more than the microphone 🎙️\n\nBare walls? Dynamic microphone, up close.\nSoft, quiet room? A condenser earns its place.\n\nUK prices checked 30 December 2026 – check before you buy.\n\nWhere do you record at home?\n\nFull guide at loopandfader.co.uk – link in bio\n#ad – our guide contains affiliate links\n\n#homestudio #musicproduction #bedroomproducer #homerecording #beginnerproducer #ukproducer #podcasting #vocals"
  }
 ]

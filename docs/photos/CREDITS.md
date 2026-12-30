@@ -100,3 +100,16 @@ Added 26 Dec 2026 (hotlinked; each photo page read, free Unsplash License, all v
 - 1549822531-d99bcfebc360 – Sven Brandsma – unsplash.com/photos/red-focusrite-device-4hXTMl7m5oU – best-audio-interface-for-beginners-uk
 - 1531651008558-ed1740375b39 – Leo Wieling – unsplash.com/photos/grayscale-photo-of-condenser-microphone-beside-pop-filter-bG8U3kaZltE – best-audio-interface-for-beginners-uk
 - 1634041322763-61fc86332d5e – TStudio_lv – unsplash.com/photos/a-stack-of-sound-equipment-sitting-on-top-of-a-table-tvIHej1_-EE – best-audio-interface-for-beginners-uk
+Added 30 Dec 2026 (hotlinked; each photo page read, free Unsplash License, all viewed for brands):
+- 1522870389523-7e83c0065eaf – Cedrik Malabanan – unsplash.com/photos/black-and-white-akai-mpk-mini-launch-pad-t7A424QvrCo – midi-keyboards-for-beginners-uk
+- 1642784323419-89d08b21c4de – Panagiotis Falcos – unsplash.com/photos/a-close-up-of-a-keyboard-with-many-knobs-tIB0N7H_TWU – midi-keyboards-for-beginners-uk
+- 1685654054911-1f1e99e2e4df – Techivation – unsplash.com/photos/a-room-filled-with-lots-of-musical-equipment-6Y2uBqgVKDA – midi-keyboards-for-beginners-uk
+- 1525362081669-2b476bb628c3 – James Owen – unsplash.com/photos/turned-on-electronic-keyboard-c-NBiJrhwdM – midi-keyboards-for-beginners-uk
+- 1506917288995-8f5ee0aa4c1f – Quilia – unsplash.com/photos/closeup-photo-of-midi-controller-uD4rZS-BCvk – midi-keyboards-for-beginners-uk
+- 1584903354420-f2eea627b2c1 – Elijah Ekdahl – unsplash.com/photos/black-laptop-computer-on-brown-wooden-table-8bEjYHFhSUo – midi-keyboards-for-beginners-uk
+- 1601856254555-a9c0ebef8af3 – Elijah Merrell – unsplash.com/photos/black-and-gray-microphone-with-stand-4BnGQQ2Qoak – best-microphone-home-vocals-podcasts-uk
+- 1588800347304-ec7e6f353327 – Jon Tyson – unsplash.com/photos/black-microphone-with-stand-on-white-background-H1ZwfJSsMVk – best-microphone-home-vocals-podcasts-uk
+- 1668605335684-c97ce92cbd76 – Flipsnack – unsplash.com/photos/a-person-with-headphones-on-using-a-laptop-cQKceh3huwY – best-microphone-home-vocals-podcasts-uk
+- 1776690329305-fb4141bd528a – Gabriel Weyand – unsplash.com/photos/a-professional-microphone-in-a-recording-studio-lwR2vJy1zgs – best-microphone-home-vocals-podcasts-uk
+- 1783910645661-a0b5ed8bed9b – Peter Vimalis – unsplash.com/photos/a-black-and-white-studio-microphone-with-a-pop-filter-1mEyGU8_gC4 – best-microphone-home-vocals-podcasts-uk
+- 1589903308904-1010c2294adc – Will Francis – unsplash.com/photos/black-and-silver-headphones-on-black-and-silver-microphone-ZDNyhmgkZlQ – best-microphone-home-vocals-podcasts-uk

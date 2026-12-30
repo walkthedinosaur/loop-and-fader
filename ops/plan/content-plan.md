@@ -34,9 +34,9 @@ Pillars (also future Pinterest boards): DJ gear · Learn to DJ · Home studio ·
 15. [x] 26 Dec 2026 best-audio-interface-for-beginners-uk (date 27 Dec) – Audio interfaces for beginners – what the numbers mean, 2-in/2-out is enough to start
 16. Studio monitors vs headphones in a small UK room or flat
 17. Free and cheap DAWs (GarageBand, Cakewalk/free tiers, bundled "Lite/Intro" versions) and choosing a paid one
-18. MIDI keyboards for beginners – 25 vs 49 keys, pads, bundled software
+18. [x] 30 Dec 2026 midi-keyboards-for-beginners-uk – MIDI keyboards for beginners – 25 vs 49 keys, pads, bundled software
 19. Quieter home studio: reducing noise to neighbours and room echo without drilling (renting-friendly)
-20. Microphones for home vocals and podcasts – dynamic vs condenser for untreated rooms
+20. [x] 30 Dec 2026 best-microphone-home-vocals-podcasts-uk (date 31 Dec) – Microphones for home vocals and podcasts – dynamic vs condenser for untreated rooms
 
 ## Wave 4 – make better music (January–February)
 21. Song arrangement for electronic music – intro, build, drop, breakdown; 8/16/32-bar phrases

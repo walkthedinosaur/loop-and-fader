@@ -61,3 +61,13 @@ One entry per content run: date, guides published (slug), photos added, links ch
 - Both pages rendered at desktop and phone width: no broken images, no sideways scroll. Brand and link checks OK.
 - Instagram: carousel "home-studio-500" added to ops/social/ig_posts.json and rendered to static/social/2026-12-28/home-studio-500. NOT queued (this task's routine leaves posting to the Social producer).
 - IndexNow failed (api.indexnow.org blocked from cloud) – Operator to ping both new URLs.
+
+## Wed 30 Dec 2026 – scheduled content run
+- Wrote plan items 18 and 20 (per weekly-2026-12-27.md): **midi-keyboards-for-beginners-uk** (date 30 Dec, live today; Starter Keystation 49 MK3 £71–£79 or MPK Mini IV £94 / Step-up Launchkey 37 MK4 £174 / Serious Launchkey 49 MK4 £209) and **best-microphone-home-vocals-podcasts-uk** (date 31 Dec – held back by build.py, goes live on the Operator's Thu 31 Dec rebuild; Starter Shure SM58 £99 / Step-up RØDE PodMic USB £199 / Serious Shure MV7+ £259 / quiet rooms RØDE NT1 5th Gen £155–£179). Both have a quick-pick box with Amazon links near the top.
+- Sources and prices are listed in each guide, read through WebFetch. Prices used came from copies showing late-December details, except the Studiocare Keystation £79 (undated, said so in the guide) and the GuitarGuitar MV7+ £289 (27 Dec copy). Not used: Scan MPK Mini IV £85 (22 Nov copy), Scan NT1 black £189 and SM58 £99 (late Nov copies), GuitarGuitar NT1 £222 and Keystation £79 (undated copies).
+- Dropped the Samson Q2U: PriceSpy showed about £95 on Amazon (not in stock) and £155 on OnBuy, no UK music shop price found. Recheck later; a cheaper USB dynamic microphone would fill the gap under £199.
+- Not verified: MPK Mini IV key width and sustain socket; whether the PodMic USB box includes a USB cable, and its pickup pattern – the guides say so or leave it out.
+- Photos: 12 new Unsplash hotlinks (free licence, page read for each), all viewed, logged in CREDITS.md. Visible brands: older Akai MPK mini, M-Audio, Korg, Shure, Dell.
+- Links in: home studio under £500 and audio interface guides → MIDI keyboards. Next run: link the microphone guide from those two once live.
+- Both pages rendered at desktop and phone width: no broken images, no sideways scroll. Brand and link checks OK.
+- Instagram: carousels "midi-keyboards" and "home-microphones" added to ops/social/ig_posts.json and rendered to static/social/2027-01-04/. NOT queued (this task's routine leaves posting to the Social producer); don't post home-microphones before 31 Dec.
