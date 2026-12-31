@@ -51,3 +51,11 @@ Newest entries at the bottom.
 - Growth action: bedroom-dj-producer-speakers-uk now has a "Which pair suits you?" box straight after the short answer, with Amazon links for the Eris 3.5, DM-40D-BT and HS5 (the first buy link used to be more than halfway down). It replaces the single-pick box lower down. Prices reuse the 16 Dec checks; none were re-dated. Phone layout checked.
 - Next run (Thu 31 Dec): rebuild, publish anything held back, prepare the New Year wording for home ("Got a controller for Christmas?") and /links.html (two Christmas lines). It goes live on Mon 4 Jan.
 - Blocked: L-24 (AdSense reason) is with Dylan, due 3 Jan. Nothing new.
+
+## 2026-12-31 (Thu, Operator)
+- Checks: build passes (23 pages, 17 guides, brand and link checks OK). Latest finished Pages run before this one succeeded (0dc16ed, 30 Dec). Home, /links.html and 3 guides (turntables, Numark set-up, MIDI keyboards) loaded normally through the web reader; exact 200 codes **not verified** (the cloud proxy refuses direct requests to the domain).
+- Numbers (GoatCounter API, 24–31 Dec, 31 Dec part-day to about 09:35, may include our own checks): 26 page views, 8 of them since 28 Dec. Top pages: home 12, controller vs all-in-one vs turntables 4, Numark set-up 3, your first DJ mix 2, five other guides 1 each. Amazon click events 0. Referrers: Facebook 14, unknown 9, Yahoo 1, Pinterest 1, own site 1.
+- Also published by this build: best-microphone-home-vocals-podcasts-uk (held to today).
+- Growth action: New Year swap for home and /links.html is built in and dated. build.py now understands `<!--until:DATE-->…<!--/until-->` and `<!--from:DATE-->…<!--/from-->`, so the Christmas wording stays today and the New Year wording ("Learn to DJ in 4 steps", "Start making music", first mix and home studio at the top of /links.html) appears on the first build from 1 Jan – normally Sat 2 Jan's content run, not Mon 4 Jan. Checked by building as 2 Jan (phone and desktop). Christmas wording in the FLX4 set-up guide and the £200–£300 controller guide title made evergreen.
+- Next run (Mon 4 Jan): confirm the New Year wording is live; then remove the expired `until` blocks and add a buy box or clearer links to the most-visited guide that lacks one (Numark set-up looks next).
+- Blocked: L-24 (AdSense reason) is with Dylan, due 3 Jan. Nothing new.

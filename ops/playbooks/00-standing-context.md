@@ -76,6 +76,8 @@ Set up 7 Dec 2026 by the portfolio manager, copying Saddle & Sundry's architectu
   sources list at the end; "Updated <Month YYYY>" meta line.
 - Affiliate links ONLY via shortcodes: `{{amazon:search terms|Shop on Amazon UK}}` (and `{{awin:…}}` once a
   retailer approves us). build.py adds the "Ad" disclosure, JSON-LD, related guides, sitemap, OG tags and click events.
+- Seasonal wording: wrap it in `<!--until:YYYY-MM-DD-->…<!--/until-->` / `<!--from:YYYY-MM-DD-->…<!--/from-->`; build.py swaps it on
+  the first build after the date (London). Added 31 Dec 2026.
 - Gear facts: specs, compatibility and included software ONLY from the manufacturer's page/manual or the software
   maker's compatibility list opened today, dated in the sources list. Prices: UK retailer listings, "about £X
   (checked Month YYYY)". Never claim testing or hands-on use. Never recommend or link cracked software or

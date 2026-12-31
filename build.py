@@ -79,9 +79,21 @@ def hero_src(h, absolute=False):
     return f"{SITE if absolute else ''}/photos/{h}"
 
 
+def season(raw, today=None):
+    """Dated copy: <!--until:YYYY-MM-DD-->…<!--/until--> shows up to and including that London date,
+    <!--from:YYYY-MM-DD-->…<!--/from--> from that date on. The swap happens on the first build after the date."""
+    import datetime
+    from zoneinfo import ZoneInfo
+    today = today or datetime.datetime.now(ZoneInfo("Europe/London")).date().isoformat()
+    raw = re.sub(r"<!--until:(\d{4}-\d\d-\d\d)-->(.*?)<!--/until-->\n?",
+                 lambda m: m[2] if today <= m[1] else "", raw, flags=re.S)
+    return re.sub(r"<!--from:(\d{4}-\d\d-\d\d)-->(.*?)<!--/from-->\n?",
+                  lambda m: m[2] if today >= m[1] else "", raw, flags=re.S)
+
+
 def parse(path):
     slug = "home" if path.stem == "index" and path.parent == CONTENT else path.stem
-    raw = SHORTCODE.sub(lambda m: amazon_link(m, slug), path.read_text())
+    raw = SHORTCODE.sub(lambda m: amazon_link(m, slug), season(path.read_text()))
     raw = AWIN_SHORTCODE.sub(lambda m: awin_link(m, slug), raw)
     raw = re.sub(r"^\s*<!--.*?-->\s*", "", raw, count=1, flags=re.S)  # drop the photos note above the front-matter
     head, body = raw.split("\n---\n", 1)
