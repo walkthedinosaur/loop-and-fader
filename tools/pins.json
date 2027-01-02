@@ -266,5 +266,46 @@
     "font": "inter",
     "guide": "https://loopandfader.co.uk/guides/best-beginner-dj-controllers-uk.html",
     "description": "Ad – this guide contains affiliate links. The budget ladder for a first DJ controller in the UK – about £60, £150, £225–£300 and £720 – and what you gain at each step. Prices checked December 2026."
+  },
+  {
+    "board": "DJ Gear for Beginners",
+    "slug": "ddj-flx4-vs-mixtrack-platinum-fx",
+    "title": "DDJ-FLX4 vs Mixtrack Platinum FX – which first DJ controller?",
+    "headline": "DDJ-FLX4 or Mixtrack Platinum FX?",
+    "sub": "About £299 v about £230–£249. UK prices checked January 2027.",
+    "label": "DJ gear",
+    "layout": "split",
+    "palette": "amber",
+    "font": "manrope7",
+    "photo": "1765290178692-874bacddbb21",
+    "guide": "https://loopandfader.co.uk/guides/ddj-flx4-vs-numark-mixtrack-platinum-fx.html",
+    "description": "Ad – this guide contains affiliate links. Pioneer DJ DDJ-FLX4 or Numark Mixtrack Platinum FX? Which apps each works with, the four-deck catch, and UK prices checked January 2027."
+  },
+  {
+    "board": "Music Production Tips",
+    "slug": "midi-keyboard-beginners",
+    "title": "MIDI keyboard for beginners UK – 25, 37 or 49 keys?",
+    "headline": "25, 37 or 49 keys? Your first MIDI keyboard",
+    "sub": "Four picks from about £71 to £209.",
+    "label": "Home studio",
+    "layout": "frame",
+    "palette": "teal",
+    "font": "inter",
+    "guide": "https://loopandfader.co.uk/guides/midi-keyboards-for-beginners-uk.html",
+    "description": "Ad – this guide contains affiliate links. How many keys a beginner needs, whether pads and faders matter, what software comes free, and four MIDI keyboards from about £71 to £209. UK prices checked December 2026."
+  },
+  {
+    "board": "Home Studio Setup",
+    "slug": "microphone-home-vocals",
+    "title": "Best microphone for home vocals UK – dynamic or condenser?",
+    "headline": "Dynamic or condenser for a bedroom studio?",
+    "sub": "Four picks from about £99 to £259.",
+    "label": "Home studio",
+    "layout": "overlay",
+    "palette": "graphite",
+    "font": "manrope",
+    "photo": "1601856254555-a9c0ebef8af3",
+    "guide": "https://loopandfader.co.uk/guides/best-microphone-home-vocals-podcasts-uk.html",
+    "description": "Ad – this guide contains affiliate links. Why a dynamic microphone suits most untreated bedrooms, when a condenser is worth it, and four picks for vocals and podcasts from about £99 to £259. UK prices checked December 2026."
   }
 ]

@@ -1351,5 +1351,92 @@
   "guide": "https://loopandfader.co.uk/guides/studio-monitors-vs-headphones-small-room-uk.html",
   "guide_label": "Studio monitors vs headphones in a small room",
   "caption": "Box room, thin walls? Start with headphones 🎧\n\nAdd small monitors when you can, and check every mix on both.\n\nUK prices checked 2 January 2027 – check before you buy.\n\nWhat do you mix on?\n\nFull guide at loopandfader.co.uk – link in bio\n#ad – our guide contains affiliate links\n\n#homestudio #musicproduction #bedroomproducer #studiomonitors #headphones #beginnerproducer #ukproducer #mixing"
+ },
+ {
+  "slug": "loop-out",
+  "week": "2027-01-04",
+  "theme": "studio",
+  "label": "Transition of the week",
+  "headline": "The loop out: buy yourself 8 more bars",
+  "sub": "Outro too short? Loop it. Five steps, any controller with a loop button.",
+  "slides": [
+   {
+    "title": "What it's for",
+    "text": "Track A's ending is too short, or B isn't ready yet. A loop keeps A going on the beat while you get the mix right.",
+    "diagram": {
+     "type": "big",
+     "text": "LOOP"
+    }
+   },
+   {
+    "title": "Set a 4-beat loop on the 1",
+    "text": "As A's last phrase starts, press its 4-beat loop. Most beginner controllers have auto loop buttons – check your manual.",
+    "diagram": {
+     "type": "big",
+     "text": "4"
+    }
+   },
+   {
+    "title": "Bring B in with no bass",
+    "text": "Start B on the 1 of A's loop with B's LOW knob fully down, then raise B's fader.",
+    "diagram": {
+     "type": "mixer",
+     "a": {
+      "hi": 0.5,
+      "mid": 0.5,
+      "low": 0.5,
+      "fader": 1
+     },
+     "b": {
+      "hi": 0.5,
+      "mid": 0.5,
+      "low": 0,
+      "fader": 1
+     },
+     "note": "A looping. B in, bass cut."
+    }
+   },
+   {
+    "title": "Swap the bass on the 1",
+    "text": "At the start of B's next phrase, turn A's LOW down and B's LOW back to 12 o'clock in one move.",
+    "diagram": {
+     "type": "mixer",
+     "a": {
+      "hi": 0.5,
+      "mid": 0.5,
+      "low": 0,
+      "fader": 1
+     },
+     "b": {
+      "hi": 0.5,
+      "mid": 0.5,
+      "low": 0.5,
+      "fader": 1
+     },
+     "note": "Only one bass line at a time."
+    }
+   },
+   {
+    "title": "Fade A, then exit the loop",
+    "text": "Pull A's fader down over a bar or two. Then press loop again to release it – or it will still be looping when you come back.",
+    "diagram": {
+     "type": "mixer",
+     "a": {
+      "hi": 0.5,
+      "mid": 0.5,
+      "low": 0,
+      "fader": 0
+     },
+     "b": {
+      "hi": 0.5,
+      "mid": 0.5,
+      "low": 0.5,
+      "fader": 1
+     },
+     "note": "B plays out on its own."
+    }
+   }
+  ],
+  "caption": "Outro too short? Loop it 🔁\n\nSet a 4-beat loop on the old track, bring the new one in with its bass cut, swap the bass on the 1 and fade out.\n\nThe loop buys you time, so you're not rushing the blend. Just remember to switch the loop off afterwards.\n\nSave this for your next practice session – which transition should we do next?\n\n#djtips #learntodj #bedroomdj #djtransitions #djcontroller #mixing #djing #beginnerdj #djlife"
  }
 ]

@@ -81,7 +81,7 @@ def render_photo(p, lay, im, bg, ink, acc, face, scale):
     lf = f("inter-latin-700-normal.woff", 30)
     lab = p["label"].upper()
     d.rounded_rectangle([80, y - 110, 130 + d.textlength(lab, font=lf), y - 50], radius=30, fill=acc)
-    d.text((105, y - 98), lab, font=lf, fill="#1d1f22")
+    d.text((105, y - 98), lab, font=lf, fill="#fbf6ea" if acc == "#1d1f22" else "#1d1f22")  # amber palette: dark pill, light text
     y = block(d, 80, y, p["headline"], f(face, 84 * scale), ink, 840)
     block(d, 80, y + 24, p.get("sub", ""), f("inter-latin-400-normal.woff", 40), ink, 840, 1.3)
     d.text((80, 1390), "loopandfader.co.uk", font=f("inter-latin-700-normal.woff", 40), fill=acc)
