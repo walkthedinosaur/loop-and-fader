@@ -113,3 +113,16 @@ Added 30 Dec 2026 (hotlinked; each photo page read, free Unsplash License, all v
 - 1776690329305-fb4141bd528a – Gabriel Weyand – unsplash.com/photos/a-professional-microphone-in-a-recording-studio-lwR2vJy1zgs – best-microphone-home-vocals-podcasts-uk
 - 1783910645661-a0b5ed8bed9b – Peter Vimalis – unsplash.com/photos/a-black-and-white-studio-microphone-with-a-pop-filter-1mEyGU8_gC4 – best-microphone-home-vocals-podcasts-uk
 - 1589903308904-1010c2294adc – Will Francis – unsplash.com/photos/black-and-silver-headphones-on-black-and-silver-microphone-ZDNyhmgkZlQ – best-microphone-home-vocals-podcasts-uk
+Added 2 Jan 2027 (hotlinked; each photo page read, free Unsplash License, all viewed for brands):
+- 1794539031315-af6d77a46a85 – Spencer Liao – unsplash.com/photos/man-adjusting-dj-controller-at-home-qujHswhOInY – ddj-flx4-vs-numark-mixtrack-platinum-fx (hero)
+- 1765290178692-874bacddbb21 – 99 19 – unsplash.com/photos/close-up-of-a-pioneer-dj-controller-with-knobs-and-knobs-ugmadUvkAQA – ddj-flx4-vs-numark-mixtrack-platinum-fx
+- 1757881999315-9d607de847a4 – Nur demirbaş – unsplash.com/photos/djs-hands-adjusting-knobs-on-a-pioneer-dj-controller-aXLabwP6FRY – ddj-flx4-vs-numark-mixtrack-platinum-fx
+- 1558106564-a2fc916be2a6 – Feliphe Schiarolli – unsplash.com/photos/black-and-gray-pioneer-dj-controller-xOaIm3wG9Bk – ddj-flx4-vs-numark-mixtrack-platinum-fx
+- 1583906326478-1742ff1ff954 – Zac Bromell – unsplash.com/photos/pNRvOifHyZ8 – ddj-flx4-vs-numark-mixtrack-platinum-fx
+- 1661922031222-7f316ee30ff6 – BandLab – unsplash.com/photos/a-person-using-a-laptop-gjqL19jYoAI – studio-monitors-vs-headphones-small-room-uk (hero)
+- 1608595029370-6a305db56fd1 – Soniq sounds – unsplash.com/photos/black-flat-screen-computer-monitor-on-brown-wooden-desk-mkBafwnVd_4 – studio-monitors-vs-headphones-small-room-uk
+- 1786201751749-5c19e1da3ab5 – Viktor Forgacs – unsplash.com/photos/headphones-on-piano-keyboard-in-studio-H6YkQEnD5Gk – studio-monitors-vs-headphones-small-room-uk
+- 1737886099638-82bea680e9a9 – Sound Tools – unsplash.com/photos/a-pair-of-headphones-sitting-on-top-of-a-table-o64nE3PW2cE – studio-monitors-vs-headphones-small-room-uk
+- 1762342210626-b2ffdefad170 – Federico Garaffi – unsplash.com/photos/a-black-studio-monitor-speaker-with-yellow-accents-lX7UoLYtZmM – studio-monitors-vs-headphones-small-room-uk
+- 1531104985437-603d6490e6d4 – Paul Esch-Laurent – unsplash.com/photos/black-speaker-on-table-YU-OA2TvQRQ – studio-monitors-vs-headphones-small-room-uk
+- (reused, already credited above) 1785061383238-d58f5ca983ba – ddj-flx4-vs-numark-mixtrack-platinum-fx
