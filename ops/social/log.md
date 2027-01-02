@@ -6,11 +6,12 @@
 | 14 Dec 2026 | 2 | 2 | 2 | 1 | 2 |
 | 21 Dec 2026 | 1 | 1 | 3 | 1 | 0 |
 | 28 Dec 2026 | 1 | 1 | 1 | 1 | 1 |
-| 4 Jan 2027 | 0 | 0 | 1 | 0 | 0 |
-Order so far (by date): a, b, c, e (all 15 Dec) → b Wed 16 → d Fri 18 → a Sat 19 → e Sun 20. Sat 19 (evening) c → Sun 20 e → Mon 21 c → Tue 22 c → Wed 23 b → Fri 25 c → Sat 26 a → Sun 27 d → Mon 28 c → Wed 30 e → Fri 1 Jan b → Sat 2 Jan a. → Sun 3 Jan d → Mon 4 Jan c. Next: Wed 6 Jan e (community), Fri 8 b (transition), Sat 9 a (humour), Sun 10 d, Mon 11 c (home-studio-500 carousel ready).
+| 4 Jan 2027 | 0 | 1 | 1 | 0 | 1 |
+Order so far (by date): a, b, c, e (all 15 Dec) → b Wed 16 → d Fri 18 → a Sat 19 → e Sun 20. Sat 19 (evening) c → Sun 20 e → Mon 21 c → Tue 22 c → Wed 23 b → Fri 25 c → Sat 26 a → Sun 27 d → Mon 28 c → Wed 30 e → Fri 1 Jan b → Sat 2 Jan a. → Sun 3 Jan d → Mon 4 Jan c → Wed 6 Jan e (flx4-vs-platinum-fx vote) → Fri 8 b (loop out). Next: Sat 9 a (humour), Sun 10 d (tips), Mon 11 c (home-studio-500, midi-keyboards, home-microphones ready; monitors-vs-headphones once live 3 Jan).
 15 Dec 2026 (afternoon run): the 4 IG posts + 2 FB posts queued this morning for 16–19 Dec were all PUBLISHED on 15 Dec between 11:31 and 12:38 UTC (Buffer shows status sent; the humour post as shareNow). Dylan published them himself to fill the empty page (not a fault; L-18 closed). Their times below are what was planned, not what happened. Only FB Sun 20 Dec stayed queued.
 Metrics (read 29 Dec 2026, Buffer, IG reach per post; likes/saves/shares 0 on every Buffer post): 15 Dec launch batch 31–41 each (all pillars). Since then – humour 27 (train-wreck), 6 (Boxing Day); gear 19, 19, 13, 10, 0 (28 Dec, too new); tips 18, 12; transition 14, 11; community 9. The 3 posts made in the IG app (17–18 Dec, 15 Dec) reached 45–54.
 Lean: numbers are too small to separate pillars; keep the even rotation. Small lean towards humour and photo-led gear (top two after launch). Re-read on Sat 2 Jan / Tue 5 Jan.
+Metrics (read 2 Jan 2027, IG reach per post, 21 Dec – 2 Jan): gear 19, 17 (Numark, the only post with likes: 2), 18, 12; tips 14; community 14; transition 12, 7 (1 Jan, new); humour 7, 2 (2 Jan, new). No saves, shares or follows on any. Lean: gear/photo-led posts keep the top spot, humour has dropped to the bottom – keep one humour a week but try a photo-led or single-image humour post next time; keep 2 gear-linked posts a week.
 
 ## Queued posts
 One line per queued post: date queued · channel · pillar · guide slug · scheduled time (Europe/London) · Buffer post id.
@@ -92,3 +93,13 @@ Note (extra run): actual send times in Buffer for this morning's batch – IG hu
 - 29 Dec 2026 · Pinterest · DJ Gear for Beginners (Ad) · best-beginner-dj-controllers-uk (numbered/paper/inter) · Wed 6 Jan 14:12 · 6b33d4cff825697b224d1e88
   Queues after this run: IG 5 (Wed 30 → Mon 4 Jan), FB 5 (Wed 30 → Wed 6 Jan), Pinterest 7 (Tue 29 → Wed 6 Jan). Nothing over 10.
   Next run (Sat 2 Jan): IG Wed 6 (e Community, New Year "learn to DJ"), Fri 8 (b Transition), Sat 9 (a Humour), Sun 10 (d), Mon 11 early (c, home-studio-500 carousel ready); any new guides from Wed 30 Dec (MIDI keyboards, microphones) first on FB/Pinterest. FB link posts now carry metadata.facebook.linkAttachment with the guide URL.
+- 2 Jan 2027 (Sat run) · queues checked – IG 2 (Sun 3, Mon 4), FB 2 (Mon 4, Wed 6), Pinterest 3 (Sun 3, Mon 4, Wed 6). Sat 2 Jan IG humour and FB sent.
+- 2 Jan 2027 · Instagram · e Community (FLX4 v Platinum FX – which would you pick?, #ad) · ddj-flx4-vs-numark-mixtrack-platinum-fx · Wed 6 Jan 18:39 · 6b391ad24ded4d9c9198c4ac
+- 2 Jan 2027 · Instagram · b Transition (loop out, new carousel loop-out) · – · Fri 8 Jan 18:20 · 6b391ad285d68a419cdbfb14
+- 2 Jan 2027 · Facebook · guide link (Ad) · ddj-flx4-vs-numark-mixtrack-platinum-fx · Fri 8 Jan 12:10 · 6b391ad34ded4d9c9198c695
+- 2 Jan 2027 · Pinterest · DJ Gear for Beginners (Ad) · ddj-flx4-vs-numark-mixtrack-platinum-fx (split/amber/manrope7) · Tue 5 Jan 20:10 · 6b391ad45871fb99d511988f
+- 2 Jan 2027 · Pinterest · Music Production Tips (Ad) · midi-keyboards-for-beginners-uk (frame/teal/inter) · Thu 7 Jan 20:55 · 6b391ad45871fb99d51198eb
+- 2 Jan 2027 · Pinterest · Home Studio Setup (Ad) · best-microphone-home-vocals-podcasts-uk (overlay/graphite/manrope) · Fri 8 Jan 16:55 · 6b391ad557624d7ef765c1b9
+  Fix: make_pins.py split/overlay label pill was dark text on a dark pill with the amber palette – now light text there.
+  Queues after this run: IG 4 (Sun 3 → Fri 8), FB 3 (Mon 4, Wed 6, Fri 8 – 3 this week), Pinterest 6 (Sun 3 → Fri 8). Nothing over 10.
+  Next run (Tue 5 Jan): IG Sat 9 (a Humour – try a single image), Sun 10 (d Tips), Mon 11 early (c – home-studio-500 or midi-keyboards carousel, ready); FB/Pinterest for 9–12 Jan: studio-monitors-vs-headphones-small-room-uk first (live from 3 Jan; its IG carousel monitors-vs-headphones is ready too).
